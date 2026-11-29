@@ -1,0 +1,2371 @@
+<!DOCTYPE html>
+<html lang="bo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>བོད་ཡིག་སློབ་སྦྱོང་རྩེད་ཆས།</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans Tibetan & Jomolhari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jomolhari&family=Noto+Sans+Tibetan:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lapis: {
+                            950: '#0b132b',
+                            900: '#1c2541',
+                            800: '#273459',
+                            700: '#3a506b',
+                            600: '#4a6fa5',
+                        },
+                        saffron: {
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        },
+                        coral: {
+                            400: '#f87171',
+                            500: '#ef4444',
+                            600: '#dc2626',
+                        },
+                        parchment: {
+                            50: '#fdfbf7',
+                            100: '#f7f1e3',
+                            200: '#efe3c8',
+                        },
+                        jade: {
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                        }
+                    },
+                    fontFamily: {
+                        tibetan: ['"Noto Sans Tibetan"', '"Jomolhari"', 'sans-serif'],
+                        traditional: ['"Jomolhari"', '"Noto Sans Tibetan"', 'serif'],
+                        monlam: ['"Monlam Uni OuChan2"', '"Noto Sans Tibetan"', 'serif'],
+                    },
+                    animation: {
+                        'bounce-short': 'bounceShort 0.4s ease-in-out',
+                        'shake': 'shake 0.45s cubic-bezier(.36,.07,.19,.97) both',
+                        'fade-in': 'fadeIn 0.25s ease-out forwards',
+                        'pop-in': 'popIn 0.28s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+                    },
+                    keyframes: {
+                        bounceShort: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-6px)' },
+                        },
+                        shake: {
+                            '10%, 90%': { transform: 'translate3d(-2px, 0, 0)' },
+                            '20%, 80%': { transform: 'translate3d(4px, 0, 0)' },
+                            '30%, 50%, 70%': { transform: 'translate3d(-6px, 0, 0)' },
+                            '40%, 60%': { transform: 'translate3d(6px, 0, 0)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(8px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        popIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.92)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Monlam Uni OuChan2 Font */
+        @font-face {
+            font-family: 'Monlam Uni OuChan2';
+            src: url('https://ai.tibet-corner.ch/fonts/MonlamUniOuChan2.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        body {
+            font-family: 'Noto Sans Tibetan', 'Jomolhari', sans-serif;
+            background-color: #0b132b;
+            background-image: 
+                radial-gradient(at 15% 15%, rgba(58, 80, 107, 0.35) 0px, transparent 50%),
+                radial-gradient(at 85% 85%, rgba(217, 119, 6, 0.14) 0px, transparent 50%);
+            color: #fdfbf7;
+            line-height: 1.85;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        .bg-tibetan-pattern {
+            background-image: radial-gradient(rgba(251, 191, 36, 0.08) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+
+        /* Day / Light Theme Overrides (ཉིན་མོའི་པར་ངོས་དཀར་པོ།) */
+        html.theme-light body {
+            background-color: #f4efe6;
+            background-image: 
+                radial-gradient(at 15% 15%, rgba(251, 191, 36, 0.16) 0px, transparent 50%),
+                radial-gradient(at 85% 85%, rgba(58, 80, 107, 0.10) 0px, transparent 50%);
+            color: #1c2541;
+        }
+        html.theme-light .bg-tibetan-pattern {
+            background-image: radial-gradient(rgba(180, 83, 9, 0.09) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        html.theme-light header {
+            background-color: rgba(253, 251, 247, 0.92) !important;
+            border-bottom-color: rgba(217, 119, 6, 0.25) !important;
+        }
+        html.theme-light .glass-card {
+            background: rgba(255, 253, 249, 0.92);
+            border: 1px solid rgba(217, 119, 6, 0.22);
+            box-shadow: 0 10px 28px -8px rgba(28, 37, 65, 0.12);
+        }
+        html.theme-light .text-parchment-50,
+        html.theme-light .text-parchment-100 {
+            color: #1c2541 !important;
+        }
+        html.theme-light .text-parchment-200,
+        html.theme-light .text-parchment-200\/90,
+        html.theme-light .text-parchment-200\/85,
+        html.theme-light .text-parchment-200\/80,
+        html.theme-light .text-parchment-200\/75,
+        html.theme-light .text-parchment-200\/70,
+        html.theme-light .text-parchment-200\/65 {
+            color: #475569 !important;
+        }
+        html.theme-light .text-saffron-300,
+        html.theme-light .text-saffron-400,
+        html.theme-light .text-saffron-300\/90,
+        html.theme-light .text-saffron-300\/85,
+        html.theme-light .text-saffron-200\/95 {
+            color: #b45309 !important;
+        }
+        html.theme-light .text-jade-400,
+        html.theme-light .text-jade-300,
+        html.theme-light .text-jade-200,
+        html.theme-light .text-jade-100 {
+            color: #047857 !important;
+        }
+        html.theme-light .text-coral-400,
+        html.theme-light .text-coral-300,
+        html.theme-light .text-coral-200,
+        html.theme-light .text-coral-100 {
+            color: #b91c1c !important;
+        }
+        html.theme-light .text-sky-400,
+        html.theme-light .text-sky-200 {
+            color: #0369a1 !important;
+        }
+        html.theme-light .text-amber-300 {
+            color: #b45309 !important;
+        }
+        html.theme-light .bg-lapis-950\/90,
+        html.theme-light .bg-lapis-950\/85,
+        html.theme-light .bg-lapis-950\/80,
+        html.theme-light .bg-lapis-950\/75,
+        html.theme-light .bg-lapis-950\/70,
+        html.theme-light .bg-lapis-950\/60,
+        html.theme-light .bg-lapis-950 {
+            background-color: #f1ebe0 !important;
+        }
+        html.theme-light .bg-lapis-900\/90,
+        html.theme-light .bg-lapis-900\/70,
+        html.theme-light .bg-lapis-900,
+        html.theme-light .bg-lapis-800\/80,
+        html.theme-light .bg-lapis-800 {
+            background-color: #e6decb !important;
+        }
+        html.theme-light .hover\:bg-lapis-800:hover,
+        html.theme-light .hover\:bg-lapis-700:hover {
+            background-color: #dcd1b8 !important;
+        }
+        html.theme-light .border-white\/10,
+        html.theme-light .border-white\/15,
+        html.theme-light .border-white\/20,
+        html.theme-light .border-white\/25,
+        html.theme-light .border-white\/5 {
+            border-color: rgba(28, 37, 65, 0.14) !important;
+        }
+        html.theme-light .text-white\/20,
+        html.theme-light .text-white\/15 {
+            color: rgba(28, 37, 65, 0.22) !important;
+        }
+
+        .tibetan-text {
+            line-height: 1.95;
+            padding-top: 0.15em;
+            padding-bottom: 0.15em;
+        }
+
+        .font-traditional-mode {
+            font-family: 'Jomolhari', 'Noto Sans Tibetan', serif;
+        }
+
+        .font-monlam-mode {
+            font-family: 'Monlam Uni OuChan2', 'Noto Sans Tibetan', serif;
+        }
+
+        html.text-scale-normal { font-size: 16px; }
+        html.text-scale-large { font-size: 18.5px; }
+        html.text-scale-xlarge { font-size: 21px; }
+
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: rgba(11, 19, 43, 0.4); }
+        ::-webkit-scrollbar-thumb { background: rgba(251, 191, 36, 0.3); border-radius: 9999px; }
+
+        .glass-card {
+            background: rgba(28, 37, 65, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(251, 191, 36, 0.2);
+            box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.5);
+        }
+
+        .tile-btn {
+            transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .tile-btn:active:not(:disabled) {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col bg-tibetan-pattern overflow-x-hidden">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-lapis-950/90 backdrop-blur-md border-b border-saffron-400/20 px-3 sm:px-6 py-2.5">
+        <div class="max-w-3xl mx-auto flex items-center justify-between gap-2">
+            <!-- Brand / Home Trigger -->
+            <button onclick="goHome()" class="flex items-center gap-2.5 text-left group focus:outline-none">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-saffron-400 to-coral-600 flex items-center justify-center shadow-md shadow-saffron-500/20 group-hover:scale-105 transition-transform shrink-0">
+                    <span class="text-lapis-950 font-bold text-lg sm:text-xl leading-none">ཀ</span>
+                </div>
+                <div>
+                    <h1 class="text-base sm:text-lg font-bold text-parchment-50 tracking-wide leading-tight">
+                        བོད་ཡིག་སློབ་སྦྱོང་རྩེད་ཆས།
+                    </h1>
+                    <p class="text-[11px] sm:text-xs text-saffron-300/90 leading-tight">
+                        རྒན་ཞན་བར་མ་ཚང་མས་རྩེད་རིན་ཡོད་པ།
+                    </p>
+                </div>
+            </button>
+
+            <!-- Compact Stats & Drawer Action Buttons -->
+            <div class="flex items-center gap-1.5 sm:gap-2">
+                <div class="flex items-center gap-1 bg-lapis-900/90 border border-saffron-400/25 px-2.5 py-1 rounded-full text-xs sm:text-sm font-semibold text-saffron-300" title="བསྡོམས་པའི་སྐར་གྲངས།">
+                    <span>★</span>
+                    <span id="global-score-display">0</span>
+                </div>
+
+                <!-- Quick Day/Night Theme Toggle Button -->
+                <button onclick="toggleTheme()" id="header-theme-btn" class="p-2 sm:px-3 sm:py-1.5 rounded-xl bg-lapis-800/80 hover:bg-lapis-700 border border-saffron-400/20 text-parchment-100 text-xs sm:text-sm flex items-center gap-1.5 transition" aria-label="ཉིན་མཚན་པར་ངོས་བརྗེ་བ།" title="ཉིན་མོ་དང་མཚན་མོའི་པར་ངོས་བརྗེ་བ།">
+                    <span id="header-theme-icon" class="text-sm leading-none">☀️</span>
+                    <span id="header-theme-label" class="hidden md:inline">ཉིན་མོ།</span>
+                </button>
+
+                <!-- Reference Chart Button -->
+                <button onclick="openModal('chart-modal')" class="p-2 sm:px-3 sm:py-1.5 rounded-xl bg-lapis-800/80 hover:bg-lapis-700 border border-saffron-400/20 text-parchment-100 text-xs sm:text-sm flex items-center gap-1.5 transition" aria-label="གསལ་བྱེད་རེའུ་མིག">
+                    <svg class="w-4 h-4 text-saffron-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                    </svg>
+                    <span class="hidden md:inline">གསལ་བྱེད་རེའུ་མིག</span>
+                </button>
+
+                <!-- Settings & Info Button -->
+                <button onclick="openModal('settings-modal')" class="p-2 sm:px-3 sm:py-1.5 rounded-xl bg-lapis-800/80 hover:bg-lapis-700 border border-saffron-400/20 text-parchment-100 text-xs sm:text-sm flex items-center gap-1.5 transition" aria-label="སྒྲིག་བཀོད།">
+                    <svg class="w-4 h-4 text-saffron-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                    <span class="hidden md:inline">སྒྲིག་བཀོད།</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="flex-1 w-full max-w-3xl mx-auto px-3 sm:px-6 py-4 sm:py-6 flex flex-col justify-between">
+        
+        <!-- ==================== VIEW 1: HOME SCREEN ==================== -->
+        <section id="home-view" class="space-y-5 animate-fade-in">
+            
+            <!-- Welcome Banner & High Score Summary -->
+            <div class="glass-card rounded-2xl p-4 sm:p-6 relative overflow-hidden">
+                <div class="absolute -right-6 -top-6 w-28 h-28 rounded-full bg-saffron-400/10 blur-xl pointer-events-none"></div>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-saffron-400/15 text-saffron-300 text-xs font-medium mb-1">
+                            བཀྲ་ཤིས་བདེ་ལེགས། • ཐེངས་རེར་དྲི་བ་ ༢༠ དང་ཁྱོན་དྲི་བ་ ༦༠༠
+                        </span>
+                        <h2 class="text-xl sm:text-2xl font-bold text-parchment-50 tibetan-text">
+                            རྩེད་མོའི་རིགས་དང་དཀའ་ཚད་འདེམས་རོགས།
+                        </h2>
+                    </div>
+                    <div class="flex items-center gap-3 bg-lapis-950/70 px-3.5 py-2 rounded-xl border border-saffron-400/20 self-start sm:self-center">
+                        <div class="text-center">
+                            <div class="text-[11px] text-parchment-200/70">སྐར་གྲངས་མཐོ་ཤོས།</div>
+                            <div id="home-high-score" class="text-lg font-bold text-saffron-400">0</div>
+                        </div>
+                        <div class="h-7 w-px bg-saffron-400/20"></div>
+                        <div class="text-center">
+                            <div class="text-[11px] text-parchment-200/70">སྐར་མ་བསགས་པ།</div>
+                            <div id="home-total-stars" class="text-lg font-bold text-amber-300">0 ★</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Difficulty Selector Pills -->
+                <div class="mt-4 pt-4 border-t border-saffron-400/15">
+                    <label class="block text-xs text-parchment-200/80 mb-2">དཀའ་ཚད་རིམ་པ་འདེམས་པ།</label>
+                    <div class="grid grid-cols-3 gap-2" role="group" aria-label="དཀའ་ཚད་རིམ་པ།">
+                        <button type="button" onclick="setDifficulty('beginner')" id="diff-btn-beginner"
+                            class="diff-btn py-2.5 px-2 rounded-xl border text-center transition font-semibold text-sm sm:text-base flex flex-col items-center justify-center gap-0.5">
+                            <span>གཞི་རིམ།</span>
+                            <span class="text-[11px] opacity-80 font-normal">བྱིས་པ་དང་ལས་དང་པོ་བ།</span>
+                        </button>
+                        <button type="button" onclick="setDifficulty('intermediate')" id="diff-btn-intermediate"
+                            class="diff-btn py-2.5 px-2 rounded-xl border text-center transition font-semibold text-sm sm:text-base flex flex-col items-center justify-center gap-0.5">
+                            <span>འབྲིང་རིམ།</span>
+                            <span class="text-[11px] opacity-80 font-normal">སློབ་མ་དང་གཞོན་ནུ།</span>
+                        </button>
+                        <button type="button" onclick="setDifficulty('advanced')" id="diff-btn-advanced"
+                            class="diff-btn py-2.5 px-2 rounded-xl border text-center transition font-semibold text-sm sm:text-base flex flex-col items-center justify-center gap-0.5">
+                            <span>མཐོ་རིམ།</span>
+                            <span class="text-[11px] opacity-80 font-normal">མཁས་པ་དང་དར་མ།</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Core Gameplay Mode Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 sm:gap-4">
+                
+                <!-- Mode 1: Consonant & Vowel Builder -->
+                <button onclick="startGame('syllable')" class="glass-card rounded-2xl p-4 sm:p-5 text-left hover:border-saffron-400/60 hover:-translate-y-0.5 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2.5">
+                            <span class="w-11 h-11 rounded-xl bg-saffron-400/15 border border-saffron-400/30 flex items-center justify-center text-2xl font-bold text-saffron-300 group-hover:scale-105 transition-transform">
+                                ཀི
+                            </span>
+                            <span id="seen-badge-syllable" class="text-xs px-2.5 py-1 rounded-full bg-lapis-900/90 text-saffron-300 border border-saffron-400/20">
+                                ༠ / ༥༠ རྩེད་ཟིན།
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-parchment-50 group-hover:text-saffron-300 transition-colors tibetan-text">
+                            ༡. གསལ་བྱེད་དང་དབྱངས་སྦྱོར་བ།
+                        </h3>
+                        <p class="text-xs sm:text-sm text-parchment-200/80 mt-1 leading-relaxed">
+                            མིང་གཞི་དང་སྔོན་རྗེས་མགོ་འདོགས་དབྱངས་བཞི་བཅས་སྦྱར་ནས་ཚིག་འབྲུ་སྒྲིག་པ་དང་སྒྲ་གདངས་ངོས་འཛིན།
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-xs text-saffron-400 font-medium">
+                        <span>རྩེད་མོ་འགོ་འཛུགས། (དྲི་བ་ ༢༠)</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </button>
+
+                <!-- Mode 2: Vocabulary & Meaning Match -->
+                <button onclick="startGame('vocab')" class="glass-card rounded-2xl p-4 sm:p-5 text-left hover:border-jade-400/60 hover:-translate-y-0.5 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2.5">
+                            <span class="w-11 h-11 rounded-xl bg-jade-500/15 border border-jade-400/30 flex items-center justify-center text-2xl font-bold text-jade-400 group-hover:scale-105 transition-transform">
+                                མིང་
+                            </span>
+                            <span id="seen-badge-vocab" class="text-xs px-2.5 py-1 rounded-full bg-lapis-900/90 text-jade-400 border border-jade-400/20">
+                                ༠ / ༥༠ རྩེད་ཟིན།
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-parchment-50 group-hover:text-jade-400 transition-colors tibetan-text">
+                            ༢. ཚིག་མཛོད་དོན་སྦྱོར།
+                        </h3>
+                        <p class="text-xs sm:text-sm text-parchment-200/80 mt-1 leading-relaxed">
+                            རྒྱུན་སྤྱོད་ཐ་སྙད་དང་ཞེ་ས། མངོན་བརྗོད་དང་དོན་གཅིག་མིང་གི་རྣམ་གྲངས་བཅས་ཀྱི་གོ་དོན་སྦྱོར་བ།
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-xs text-jade-400 font-medium">
+                        <span>རྩེད་མོ་འགོ་འཛུགས། (དྲི་བ་ ༢༠)</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </button>
+
+                <!-- Mode 3: Orthography & Spelling Challenge -->
+                <button onclick="startGame('spelling')" class="glass-card rounded-2xl p-4 sm:p-5 text-left hover:border-coral-400/60 hover:-translate-y-0.5 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2.5">
+                            <span class="w-11 h-11 rounded-xl bg-coral-500/15 border border-coral-400/30 flex items-center justify-center text-2xl font-bold text-coral-400 group-hover:scale-105 transition-transform">
+                                དག
+                            </span>
+                            <span id="seen-badge-spelling" class="text-xs px-2.5 py-1 rounded-full bg-lapis-900/90 text-coral-400 border border-coral-400/20">
+                                ༠ / ༥༠ རྩེད་ཟིན།
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-parchment-50 group-hover:text-coral-400 transition-colors tibetan-text">
+                            ༣. དག་ཡིག་འགྲན་བསྡུར།
+                        </h3>
+                        <p class="text-xs sm:text-sm text-parchment-200/80 mt-1 leading-relaxed">
+                            སྒྲ་འདྲ་དོན་གཞན་གྱི་ཐ་སྙད་དང་སྔོན་རྗེས་ཀྱི་འཇུག་ཚུལ། བརྡ་དག་གི་ཁྱད་པར་འབྱེད་པའི་འགྲན་བསྡུར།
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-xs text-coral-400 font-medium">
+                        <span>རྩེད་མོ་འགོ་འཛུགས། (དྲི་བ་ ༢༠)</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </button>
+
+                <!-- Mode 4: Proverbs & Sentence Ordering -->
+                <button onclick="startGame('proverb')" class="glass-card rounded-2xl p-4 sm:p-5 text-left hover:border-sky-400/60 hover:-translate-y-0.5 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2.5">
+                            <span class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-2xl font-bold text-sky-400 group-hover:scale-105 transition-transform">
+                                གཏམ
+                            </span>
+                            <span id="seen-badge-proverb" class="text-xs px-2.5 py-1 rounded-full bg-lapis-900/90 text-sky-400 border border-sky-400/20">
+                                ༠ / ༥༠ རྩེད་ཟིན།
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-bold text-parchment-50 group-hover:text-sky-400 transition-colors tibetan-text">
+                            ༤. གཏམ་དཔེ་དང་བརྗོད་པ་སྒྲིག་པ།
+                        </h3>
+                        <p class="text-xs sm:text-sm text-parchment-200/80 mt-1 leading-relaxed">
+                            གོ་དོན་འགྲེལ་བཤད་ལ་བརྟེན་ནས་འཁྲུགས་པའི་ཚིག་དུམ་རྣམས་བརྡ་སྤྲོད་ཀྱི་གོ་རིམ་ལྟར་སྒྲིག་པ།
+                        </p>
+                    </div>
+                    <div class="mt-4 pt-2.5 border-t border-white/5 flex items-center justify-between text-xs text-sky-400 font-medium">
+                        <span>རྩེད་མོ་འགོ་འཛུགས། (དྲི་བ་ ༢༠)</span>
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- ==================== VIEW 2: ACTIVE GAMEPLAY SCREEN ==================== -->
+        <section id="game-view" class="hidden space-y-4 animate-fade-in">
+            
+            <!-- Top Game Status Bar -->
+            <div class="glass-card rounded-2xl px-3.5 py-2.5 flex items-center justify-between gap-2">
+                <button onclick="goHome()" class="px-2.5 py-1.5 rounded-xl bg-lapis-900/90 hover:bg-lapis-800 text-parchment-100 text-xs sm:text-sm flex items-center gap-1 border border-white/10 transition">
+                    <span>←</span>
+                    <span>ཕྱིར་ལོག</span>
+                </button>
+
+                <!-- Progress Bar & Question Counter -->
+                <div class="flex-1 max-w-[190px] sm:max-w-[260px] mx-2">
+                    <div class="flex justify-between text-[11px] text-parchment-200/80 mb-1">
+                        <span id="game-mode-badge" class="font-medium text-saffron-300 truncate">རྩེད་མོ།</span>
+                        <span id="question-counter" class="font-bold">༡ / ༢༠</span>
+                    </div>
+                    <div class="w-full h-2 bg-lapis-950 rounded-full overflow-hidden border border-white/10">
+                        <div id="progress-bar" class="h-full bg-gradient-to-r from-saffron-400 to-coral-500 transition-all duration-300" style="width: 5%"></div>
+                    </div>
+                </div>
+
+                <!-- Round Score & Streak -->
+                <div class="flex items-center gap-2">
+                    <div id="streak-badge" class="hidden px-2 py-1 rounded-lg bg-coral-500/20 border border-coral-400/40 text-coral-300 text-xs font-bold animate-bounce-short">
+                        🔥 <span id="streak-count">0</span>
+                    </div>
+                    <div class="px-2.5 py-1 rounded-lg bg-saffron-400/15 border border-saffron-400/30 text-saffron-300 text-xs sm:text-sm font-bold">
+                        <span id="round-score">0</span> སྐར།
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dynamic Question Arena -->
+            <div id="question-card" class="glass-card rounded-2xl p-4 sm:p-6 space-y-5">
+                <!-- Prompt Header -->
+                <div class="space-y-2 text-center">
+                    <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-lapis-900/90 border border-saffron-400/25 text-xs text-saffron-300">
+                        <span id="question-category-tag">དྲི་བ།</span>
+                    </div>
+                    <h2 id="question-prompt" class="text-lg sm:text-xl font-bold text-parchment-50 tibetan-text"></h2>
+                    <div id="question-subprompt" class="text-sm sm:text-base text-parchment-200/85 tibetan-text"></div>
+                </div>
+
+                <!-- Interactive Workspace -->
+                <div id="game-workspace" class="space-y-4"></div>
+
+                <!-- Instant Feedback & Grammar Explanation Drawer -->
+                <div id="feedback-box" class="hidden rounded-xl p-3.5 sm:p-4 border transition-all animate-pop-in">
+                    <div class="flex items-start gap-3">
+                        <div id="feedback-icon" class="w-8 h-8 rounded-full flex items-center justify-center text-lg font-bold shrink-0 mt-0.5"></div>
+                        <div class="flex-1 space-y-1">
+                            <h4 id="feedback-title" class="font-bold text-base"></h4>
+                            <p id="feedback-explanation" class="text-xs sm:text-sm opacity-95 leading-relaxed tibetan-text"></p>
+                        </div>
+                    </div>
+                    <div class="mt-3.5 flex justify-end">
+                        <button id="next-btn" onclick="nextQuestion()" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-saffron-400 to-saffron-500 hover:from-saffron-300 hover:to-saffron-400 text-lapis-950 font-bold text-sm shadow-lg shadow-saffron-500/20 transition">
+                            རྗེས་མ་དེར་འགྲོ། →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== VIEW 3: ROUND SUMMARY SCREEN ==================== -->
+        <section id="summary-view" class="hidden animate-pop-in">
+            <div class="glass-card rounded-2xl p-6 sm:p-8 text-center space-y-5">
+                <div class="inline-block px-3 py-1 rounded-full bg-saffron-400/15 text-saffron-300 text-xs font-semibold">
+                    དྲི་བ་ ༢༠ མཇུག་སྒྲིལ་བ།
+                </div>
+                
+                <h2 id="summary-title" class="text-2xl sm:text-3xl font-bold text-parchment-50 tibetan-text">
+                    ལེགས་སོ། ངོ་མཚར་ཆེ།
+                </h2>
+
+                <!-- 3 Star Rating -->
+                <div id="summary-stars" class="flex items-center justify-center gap-3 text-4xl sm:text-5xl py-2">
+                    <span class="text-saffron-400">★</span>
+                    <span class="text-saffron-400">★</span>
+                    <span class="text-saffron-400">★</span>
+                </div>
+
+                <!-- Score Breakdown -->
+                <div class="grid grid-cols-3 gap-2.5 max-w-md mx-auto">
+                    <div class="bg-lapis-950/70 p-3 rounded-xl border border-white/10">
+                        <div class="text-xs text-parchment-200/70">ཐོབ་པའི་སྐར་གྲངས།</div>
+                        <div id="summary-score" class="text-xl font-bold text-saffron-400 mt-0.5">0</div>
+                    </div>
+                    <div class="bg-lapis-950/70 p-3 rounded-xl border border-white/10">
+                        <div class="text-xs text-parchment-200/70">འགྲིག་ཚད།</div>
+                        <div id="summary-accuracy" class="text-xl font-bold text-jade-400 mt-0.5">0%</div>
+                    </div>
+                    <div class="bg-lapis-950/70 p-3 rounded-xl border border-white/10">
+                        <div class="text-xs text-parchment-200/70">མཐུད་མར་འགྲིག་གྲངས།</div>
+                        <div id="summary-max-streak" class="text-xl font-bold text-coral-400 mt-0.5">0</div>
+                    </div>
+                </div>
+
+                <!-- 50-Question Pool Progress Indicator -->
+                <div class="max-w-md mx-auto bg-lapis-950/75 p-3.5 rounded-xl border border-saffron-400/20 space-y-2">
+                    <div class="flex items-center justify-between text-xs text-parchment-200">
+                        <span>དྲི་བ་ ༥༠ ལས་རྩེད་ཟིན་པའི་གྲངས་ཚད།</span>
+                        <span id="pool-progress-text" class="font-bold text-saffron-300">༢༠ / ༥༠</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-lapis-900 rounded-full overflow-hidden border border-white/10">
+                        <div id="pool-progress-bar" class="h-full bg-gradient-to-r from-jade-400 to-saffron-400 transition-all duration-500" style="width: 40%"></div>
+                    </div>
+                    <p id="pool-progress-hint" class="text-[11px] text-parchment-200/70">
+                        ད་དུང་སྔར་མ་མཐོང་བའི་དྲི་བ་གསར་པ་ ༣༠ ལྷག་ཡོད།
+                    </p>
+                </div>
+
+                <p id="summary-message" class="text-sm text-parchment-200/90 max-w-md mx-auto tibetan-text">
+                    མུ་མཐུད་ནས་སྦྱོང་བརྡར་བྱས་ན་བོད་ཡིག་གི་ཆུ་ཚད་ཇེ་མཐོར་འགྲོ་ངེས་ཡིན།
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+                    <button id="continue-new-btn" onclick="restartCurrentGame()" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-saffron-400 to-saffron-500 hover:from-saffron-300 hover:to-saffron-400 text-lapis-950 font-bold text-sm sm:text-base shadow-lg shadow-saffron-500/20 transition">
+                        དྲི་བ་གསར་པ་ ༢༠ མུ་མཐུད་རྩེད་པ།
+                    </button>
+                    <button id="reset-pool-btn" onclick="resetCurrentPoolAndPlay()" class="hidden w-full sm:w-auto px-6 py-3 rounded-xl bg-jade-500 hover:bg-jade-400 text-lapis-950 font-bold text-sm sm:text-base shadow-lg transition">
+                        དྲི་བ་ ༥༠ བསྐྱར་སྒྲིག་གིས་རྩེད་པ།
+                    </button>
+                    <button onclick="goHome()" class="w-full sm:w-auto px-6 py-3 rounded-xl bg-lapis-800 hover:bg-lapis-700 text-parchment-50 font-semibold text-sm sm:text-base border border-white/15 transition">
+                        རྩེད་མོ་གཞན་འདེམས་པ།
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Minimalist Footer -->
+        <footer class="mt-6 pt-3 border-t border-white/10 text-center text-xs text-parchment-200/65 flex flex-col sm:flex-row items-center justify-between gap-1.5">
+            <span>བོད་ཡིག་སློབ་སྦྱོང་རྩེད་ཆས། • རྒན་ཞན་བར་མ་ཚང་མས་རྩེད་རིན་ཡོད་པ།</span>
+            <span class="text-saffron-300/85 font-medium">བཟོ་སྐྲུན་པ། བེ་རི་བ་ནོར་བུ།</span>
+        </footer>
+    </main>
+
+    <!-- ==================== MODAL 1: CONSONANT & VOWEL REFERENCE CHART ==================== -->
+    <div id="chart-modal" class="fixed inset-0 z-50 hidden bg-lapis-950/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+        <div class="glass-card rounded-2xl w-full max-w-2xl max-h-[88vh] flex flex-col overflow-hidden animate-pop-in">
+            <div class="px-4 py-3.5 border-b border-white/10 flex items-center justify-between bg-lapis-900/90">
+                <h3 class="text-base sm:text-lg font-bold text-saffron-300">
+                    གསལ་བྱེད་སུམ་ཅུ་དང་དབྱངས་བཞིའི་རེའུ་མིག
+                </h3>
+                <button onclick="closeModal('chart-modal')" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-parchment-50">
+                    ✕
+                </button>
+            </div>
+            
+            <div class="p-4 overflow-y-auto space-y-5">
+                <!-- 4 Vowels -->
+                <div>
+                    <h4 class="text-xs font-bold text-saffron-400 uppercase tracking-wider mb-2">དབྱངས་བཞི། (Four Vowels)</h4>
+                    <div class="grid grid-cols-4 gap-2">
+                        <div class="bg-lapis-950/80 border border-saffron-400/20 rounded-xl p-2.5 text-center">
+                            <div class="text-2xl font-bold text-saffron-300">ཀི</div>
+                            <div class="text-xs text-parchment-200/80 mt-0.5">གི་གུ། (i)</div>
+                        </div>
+                        <div class="bg-lapis-950/80 border border-saffron-400/20 rounded-xl p-2.5 text-center">
+                            <div class="text-2xl font-bold text-saffron-300">ཀུ</div>
+                            <div class="text-xs text-parchment-200/80 mt-0.5">ཞབས་ཀྱུ། (u)</div>
+                        </div>
+                        <div class="bg-lapis-950/80 border border-saffron-400/20 rounded-xl p-2.5 text-center">
+                            <div class="text-2xl font-bold text-saffron-300">ཀེ</div>
+                            <div class="text-xs text-parchment-200/80 mt-0.5">འགྲེང་བུ། (e)</div>
+                        </div>
+                        <div class="bg-lapis-950/80 border border-saffron-400/20 rounded-xl p-2.5 text-center">
+                            <div class="text-2xl font-bold text-saffron-300">ཀོ</div>
+                            <div class="text-xs text-parchment-200/80 mt-0.5">ན་རོ། (o)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 30 Consonants -->
+                <div>
+                    <h4 class="text-xs font-bold text-saffron-400 uppercase tracking-wider mb-2">གསལ་བྱེད་སུམ་ཅུ། (Thirty Consonants - སྡེ་པ་ཕྱེད་དང་བརྒྱད།)</h4>
+                    <div id="consonant-grid" class="grid grid-cols-4 gap-2"></div>
+                </div>
+
+                <!-- Grammar Structural Key -->
+                <div class="bg-lapis-950/60 rounded-xl p-3.5 border border-white/10 text-xs sm:text-sm space-y-1.5 text-parchment-200/90">
+                    <p><strong class="text-saffron-300">སྔོན་འཇུག་ལྔ།</strong> ག ད། བ། མ། འ།</p>
+                    <p><strong class="text-saffron-300">རྗེས་འཇུག་བཅུ།</strong> ག ང་། ད། ན། བ། མ། འ། ར། ལ། ས།</p>
+                    <p><strong class="text-saffron-300">ཡང་འཇུག་གཉིས།</strong> ད། ས།</p>
+                    <p><strong class="text-saffron-300">མགོ་ཅན་གསུམ།</strong> ར་མགོ ལ་མགོ ས་མགོ</p>
+                    <p><strong class="text-saffron-300">འདོགས་ཅན་བཞི།</strong> ཡ་བཏགས། ར་བཏགས། ལ་བཏགས། ཝ་ཟུར།</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== MODAL 2: SETTINGS, RULES & ABOUT ==================== -->
+    <div id="settings-modal" class="fixed inset-0 z-50 hidden bg-lapis-950/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5">
+        <div class="glass-card rounded-2xl w-full max-w-md overflow-hidden animate-pop-in">
+            <div class="px-4 py-3.5 border-b border-white/10 flex items-center justify-between bg-lapis-900/90">
+                <h3 class="text-base sm:text-lg font-bold text-saffron-300">
+                    སྒྲིག་བཀོད་དང་རྩེད་མོའི་ངོ་སྤྲོད།
+                </h3>
+                <button onclick="closeModal('settings-modal')" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-parchment-50">
+                    ✕
+                </button>
+            </div>
+            
+            <div class="p-4 sm:p-5 space-y-4">
+                <!-- Day / Night Theme Toggle -->
+                <div>
+                    <label class="block text-xs font-semibold text-parchment-200/80 mb-2">པར་ངོས་དཀར་ནག་སྒྲིག་འགོད། (ཉིན་མོ་ / མཚན་མོ།)</label>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="setTheme('light')" id="theme-btn-light" class="theme-btn py-2 px-3 rounded-xl border text-xs sm:text-sm font-medium transition flex items-center justify-center gap-1.5">
+                            <span>☀️</span>
+                            <span>ཉིན་མོ། (དཀར་པོ།)</span>
+                        </button>
+                        <button onclick="setTheme('dark')" id="theme-btn-dark" class="theme-btn py-2 px-3 rounded-xl border text-xs sm:text-sm font-medium transition flex items-center justify-center gap-1.5">
+                            <span>🌙</span>
+                            <span>མཚན་མོ། (ནག་པོ།)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Font Size Toggle -->
+                <div>
+                    <label class="block text-xs font-semibold text-parchment-200/80 mb-2">ཡིག་གཟུགས་ཆེ་ཆུང་། (Font Size)</label>
+                    <div class="grid grid-cols-3 gap-2">
+                        <button onclick="setFontSize('normal')" id="font-size-normal" class="font-size-btn py-2 px-3 rounded-xl border text-xs sm:text-sm font-medium transition">
+                            འབྲིང་བ།
+                        </button>
+                        <button onclick="setFontSize('large')" id="font-size-large" class="font-size-btn py-2 px-3 rounded-xl border text-xs sm:text-sm font-medium transition">
+                            ཆེ་བ།
+                        </button>
+                        <button onclick="setFontSize('xlarge')" id="font-size-xlarge" class="font-size-btn py-2 px-3 rounded-xl border text-xs sm:text-sm font-medium transition">
+                            ཆེ་ཤོས།
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Font Style Toggle -->
+                <div>
+                    <label class="block text-xs font-semibold text-parchment-200/80 mb-2">ཡིག་གཟུགས་ཀྱི་རྣམ་པ། (Typeface)</label>
+                    <div class="grid grid-cols-3 gap-2">
+                        <button onclick="setFontFamily('modern')" id="font-style-modern" class="font-style-btn py-2 px-2 rounded-xl border text-xs font-medium transition">
+                            དེང་རབས་དབུ་ཅན།
+                        </button>
+                        <button onclick="setFontFamily('traditional')" id="font-style-traditional" class="font-style-btn py-2 px-2 rounded-xl border text-xs font-medium transition font-traditional">
+                            ཇོ་མོ་ལྷ་རི།
+                        </button>
+                        <button onclick="setFontFamily('monlam')" id="font-style-monlam" class="font-style-btn py-2 px-2 rounded-xl border text-xs font-medium transition font-monlam">
+                            སྨོན་ལམ་དབུ་ཅན།
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sound Effects Toggle -->
+                <div class="flex items-center justify-between bg-lapis-950/60 p-3 rounded-xl border border-white/10">
+                    <div>
+                        <div class="text-sm font-semibold text-parchment-50">རྩེད་མོའི་སྒྲ་སྐད།</div>
+                        <div class="text-xs text-parchment-200/70">ལན་འགྲིག་ནོར་གྱི་སྒྲ་གདངས་འབྱིན་པ།</div>
+                    </div>
+                    <button id="sound-toggle-btn" onclick="toggleSound()" class="px-4 py-1.5 rounded-xl font-bold text-xs sm:text-sm transition">
+                        ཡོད།
+                    </button>
+                </div>
+
+                <!-- Game Rules & Instructions -->
+                <div class="bg-lapis-950/60 p-3.5 rounded-xl border border-white/10 space-y-1.5 text-xs text-parchment-200/85 leading-relaxed">
+                    <div class="font-bold text-saffron-300">རྩེད་ཚུལ་མདོར་བསྡུས།</div>
+                    <p>• རྩེད་ཐེངས་རེར་དྲི་བ་ ༢༠ རེ་ཡོད་ཅིང་། རྩེད་མོ་དང་རིམ་པ་རེར་མི་འདྲ་བའི་དྲི་བ་ ༥༠ རེ་（ཁྱོན་ ༦༠༠）ཡོད།</p>
+                    <p>• ལན་མཐུད་མར་འགྲིག་ན་སྐར་གྲངས་འཕར་མ་ཐོབ་ཅིང་། དྲི་བ་གསར་པ་རྣམས་རིམ་བཞིན་འཆར།</p>
+                </div>
+
+                <!-- Reset Progress & Creator Credit -->
+                <div class="pt-2 border-t border-white/10 flex items-center justify-between text-xs">
+                    <span class="text-saffron-300 font-semibold">བཟོ་སྐྲུན་པ། བེ་རི་བ་ནོར་བུ།</span>
+                    <button onclick="resetProgress()" class="text-coral-400 hover:text-coral-300 underline">
+                        སྐར་གྲངས་དང་དྲི་བ་བསྐྱར་སྒྲིག
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
+    <script>
+        /* -------------------------------------------------------------------------- */
+        /* 1. TIBETAN ALPHABET & COMPACT STRUCTURED 600-QUESTION BANK                 */
+        /* -------------------------------------------------------------------------- */
+
+        const TIBETAN_DIGITS = ['༠', '༡', '༢', '༣', '༤', '༥', '༦', '༧', '༨', '༩'];
+        function toTibetanNum(num) {
+            return String(num).split('').map(d => TIBETAN_DIGITS[parseInt(d, 10)] ?? d).join('');
+        }
+
+        const CONSONANTS_30 = [
+            { char: 'ཀ', wylie: 'ka' }, { char: 'ཁ', wylie: 'kha' }, { char: 'ག', wylie: 'ga' }, { char: 'ང', wylie: 'nga' },
+            { char: 'ཅ', wylie: 'ca' }, { char: 'ཆ', wylie: 'cha' }, { char: 'ཇ', wylie: 'ja' }, { char: 'ཉ', wylie: 'nya' },
+            { char: 'ཏ', wylie: 'ta' }, { char: 'ཐ', wylie: 'tha' }, { char: 'ད', wylie: 'da' }, { char: 'ན', wylie: 'na' },
+            { char: 'པ', wylie: 'pa' }, { char: 'ཕ', wylie: 'pha' }, { char: 'བ', wylie: 'ba' }, { char: 'མ', wylie: 'ma' },
+            { char: 'ཙ', wylie: 'tsa' }, { char: 'ཚ', wylie: 'tsha' }, { char: 'ཛ', wylie: 'dza' }, { char: 'ཝ', wylie: 'wa' },
+            { char: 'ཞ', wylie: 'zha' }, { char: 'ཟ', wylie: 'za' }, { char: 'འ', wylie: '\'a' }, { char: 'ཡ', wylie: 'ya' },
+            { char: 'ར', wylie: 'ra' }, { char: 'ལ', wylie: 'la' }, { char: 'ཤ', wylie: 'sha' }, { char: 'ས', wylie: 'sa' },
+            { char: 'ཧ', wylie: 'ha' }, { char: 'ཨ', wylie: 'a' }
+        ];
+
+        /* Compact Data Definitions (Each array expands cleanly to exactly 50 unique questions) */
+
+        // MODE 1: Syllable Builder & Phonetics (50 per level = 150)
+        // Format for assembly: [category, clue, slotsArray, answerSeqArray, extraPiecesArray, resultWord, explanation]
+        // Format for choice: [category, prompt, subprompt, optionsArray, answerIndex, explanation]
+        const SYLLABLE_RAW = {
+            beginner: [
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🐱 བྱི་ལ། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','འདོགས་ཅན།','དབྱངས།'], ['བ','ྱ','ི'], ['ུ','ྲ'], 'བྱི', 'མིང་གཞི་「བ」ལ་ཡ་བཏགས་「ྱ」དང་གི་གུ་「ི」སྦྱར་ན་「བྱི」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '💧 འཐུང་རྒྱུའི་ཆུ།', ['མིང་གཞི།','དབྱངས།'], ['ཆ','ུ'], ['ཅ','ོ'], 'ཆུ', 'མིང་གཞི་「ཆ」ལ་ཞབས་ཀྱུ་「ུ」སྦྱར་ན་「ཆུ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '📖 ཀློག་རྒྱུའི་དེབ།', ['མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['ད','ེ','བ'], ['པ','ོ'], 'དེབ', 'མིང་གཞི་「ད」ལ་འགྲེང་བུ་「ེ」དང་རྗེས་འཇུག་「བ」སྦྱར་བས་「དེབ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '👑 ཇོ་བོ། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','དབྱངས།'], ['ཇ','ོ'], ['ཅ','ེ'], 'ཇོ', 'མིང་གཞི་「ཇ」ལ་ན་རོ་「ོ」སྦྱར་བས་「ཇོ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🔥 མེ་འབར་བ།', ['མིང་གཞི།','དབྱངས།'], ['མ','ེ'], ['ན','ི'], 'མེ', 'མིང་གཞི་「མ」ལ་འགྲེང་བུ་「ེ」སྦྱར་བས་「མེ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🏔️ རི་བོ། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','དབྱངས།'], ['ར','ི'], ['ལ','ུ'], 'རི', 'མིང་གཞི་「ར」ལ་གི་གུ་「ི」སྦྱར་བས་「རི」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🌲 ཤིང་སྡོང་། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['ཤ','ི','ང'], ['ས','ེ'], 'ཤིང', 'མིང་གཞི་「ཤ」ལ་གི་གུ་「ི」དང་རྗེས་འཇུག་「ང」སྦྱར་བས་「ཤིང」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '☀️ ཉི་མ། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','དབྱངས།'], ['ཉ','ི'], ['ན','ོ'], 'ཉི', 'མིང་གཞི་「ཉ」ལ་གི་གུ་「ི」སྦྱར་བས་「ཉི」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🌸 མེ་ཏོག (ཚིག་འབྲུ་གཉིས་པ།)', ['མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['ཏ','ོ','ག'], ['ཐ','ུ'], 'ཏོག', 'མིང་གཞི་「ཏ」ལ་ན་རོ་「ོ」དང་རྗེས་འཇུག་「ག」སྦྱར་བས་「ཏོག」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🏠 ཁང་པ། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','རྗེས་འཇུག'], ['ཁ','ང'], ['ཀ','མ'], 'ཁང', 'མིང་གཞི་「ཁ」ལ་རྗེས་འཇུག་「ང」སྦྱར་བས་「ཁང」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🐑 ལུག་གུ (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['ལ','ུ','ག'], ['ར','ོ'], 'ལུག', 'མིང་གཞི་「ལ」ལ་ཞབས་ཀྱུ་「ུ」དང་རྗེས་འཇུག་「ག」སྦྱར་བས་「ལུག」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🐟 ཉ་མོ། (ཚིག་འབྲུ་གཉིས་པ།)', ['མིང་གཞི།','དབྱངས།'], ['མ','ོ'], ['པ','ུ'], 'མོ', 'མིང་གཞི་「མ」ལ་ན་རོ་「ོ」སྦྱར་བས་「མོ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🕊️ བྱ་ཕྲུག (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','འདོགས་ཅན།'], ['བ','ྱ'], ['པ','ྲ'], 'བྱ', 'མིང་གཞི་「བ」ལ་ཡ་བཏགས་「ྱ」སྦྱར་བས་「བྱ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🌾 གྲོ་ཞིང་། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','འདོགས་ཅན།','དབྱངས།'], ['ག','ྲ','ོ'], ['ཀ','ུ'], 'གྲོ', 'མིང་གཞི་「ག」ལ་ར་བཏགས་「ྲ」དང་ན་རོ་「ོ」སྦྱར་བས་「གྲོ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🥣 ཕོར་པ། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['ཕ','ོ','ར'], ['པ','ལ'], 'ཕོར', 'མིང་གཞི་「ཕ」ལ་ན་རོ་「ོ」དང་རྗེས་འཇུག་「ར」སྦྱར་བས་「ཕོར」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🧣 ཁ་བཏགས། (ཚིག་འབྲུ་གཉིས་པ།)', ['སྔོན་འཇུག','མིང་གཞི།','རྗེས་འཇུག','ཡང་འཇུག'], ['བ','ཏ','ག','ས'], ['ད'], 'བཏགས', 'སྔོན་འཇུག་「བ」མིང་གཞི་「ཏ」རྗེས་འཇུག་「ག」ཡང་འཇུག་「ས」བཅས་སྦྱར་བས་「བཏགས」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '🍵 ཇ་འཐུང་། (ཚིག་འབྲུ་གཉིས་པ།)', ['སྔོན་འཇུག','མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['འ','ཐ','ུ','ང'], ['མ'], 'འཐུང', 'སྔོན་འཇུག་「འ」མིང་གཞི་「ཐ」ཞབས་ཀྱུ་「ུ」རྗེས་འཇུག་「ང」སྦྱར་བས་「འཐུང」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '👃 སྣ་ཁུང་། (ཚིག་འབྲུ་དང་པོ།)', ['མགོ་ཅན།','མིང་གཞི།'], ['ས','ྣ'], ['ར','ྨ'], 'སྣ', 'ས་མགོ་「ས」ལ་མིང་གཞི་「ྣ」བཏགས་པས་「སྣ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '👂 རྣ་བ། (ཚིག་འབྲུ་དང་པོ།)', ['མགོ་ཅན།','མིང་གཞི།'], ['ར','ྣ'], ['ས','ླ'], 'རྣ', 'ར་མགོ་「ར」ལ་མིང་གཞི་「ྣ」བཏགས་པས་「རྣ」འགྲུབ།'],
+                ['ཚིག་འབྲུ་སྒྲིག་པ།', '👁️ མིག་གཉིས། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['མ','ི','ག'], ['བ','ེ'], 'མིག', 'མིང་གཞི་「མ」ལ་གི་གུ་「ི」དང་རྗེས་འཇུག་「ག」སྦྱར་བས་「མིག」འགྲུབ།'],
+                // 30 Phonetic & Basic Vowel Questions covering all 30 consonants systematically
+                ...CONSONANTS_30.map((c, idx) => {
+                    const distractors = CONSONANTS_30.filter((_, i) => i !== idx).sort(() => 0.5 - Math.random()).slice(0, 3).map(x => x.wylie);
+                    const opts = [c.wylie, ...distractors];
+                    return [
+                        'གསལ་བྱེད་སུམ་ཅུའི་སྒྲ་གདངས།',
+                        `གསལ་བྱེད་「${c.char}」ཞེས་པའི་སྒྲ་གདངས་ (Wylie) གང་ཡིན་ནམ།`,
+                        `${c.char}`,
+                        opts,
+                        0,
+                        `「${c.char}」ནི་གསལ་བྱེད་སུམ་ཅུའི་ཨང་ ${toTibetanNum(idx + 1)} པ་སྟེ་སྒྲ་གདངས་ ${c.wylie} ཡིན།`
+                    ];
+                })
+            ],
+            intermediate: [
+                ['མགོ་ཅན་དང་རྗེས་འཇུག', '⭐ ནམ་མཁའི་སྐར་མ། (ཚིག་འབྲུ་དང་པོ།)', ['མགོ་ཅན།','མིང་གཞི།','རྗེས་འཇུག'], ['ས','ྐ','ར'], ['ལ','ྒ'], 'སྐར', 'ས་མགོ་「ས」ལ་མིང་གཞི་「ྐ」དང་རྗེས་འཇུག་「ར」སྦྱར་བས་「སྐར」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་འདོགས་ཅན།', '🏵️ བཀྲ་ཤིས། (ཚིག་འབྲུ་དང་པོ།)', ['སྔོན་འཇུག','མིང་གཞི།','འདོགས་ཅན།'], ['བ','ཀ','ྲ'], ['ག','ྱ'], 'བཀྲ', 'སྔོན་འཇུག་「བ」མིང་གཞི་「ཀ」ར་བཏགས་「ྲ」སྦྱར་བས་「བཀྲ」འགྲུབ།'],
+                ['མགོ་འདོགས་དབྱངས་གསུམ།', '🎓 སློབ་སྦྱོང་། (ཚིག་འབྲུ་དང་པོ།)', ['མགོ་ཅན།','མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['ས','ླ','ོ','བ'], ['ལ'], 'སློབ', 'ས་མགོ་ལ་ལ་བཏགས་「སླ」ལ་ན་རོ་「ོ」དང་རྗེས་འཇུག་「བ」སྦྱར་བས་「སློབ」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་དབྱངས།', '🌊 རྒྱ་མཚོ། (ཚིག་འབྲུ་གཉིས་པ།)', ['སྔོན་འཇུག','མིང་གཞི།','དབྱངས།'], ['མ','ཚ','ོ'], ['འ','ེ'], 'མཚོ', 'སྔོན་འཇུག་「མ」མིང་གཞི་「ཚ」ན་རོ་「ོ」སྦྱར་བས་「མཚོ」འགྲུབ།'],
+                ['མགོ་འདོགས་རྗེས་འཇུག', '🦁 སེང་གེ (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','དབྱངས།','རྗེས་འཇུག'], ['ས','ེ','ང'], ['ཤ','ི'], 'སེང', 'མིང་གཞི་「ས」ལ་འགྲེང་བུ་「ེ」དང་རྗེས་འཇུག་「ང」སྦྱར་བས་「སེང」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་རྗེས་འཇུག', '❄️ གངས་རི། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','རྗེས་འཇུག','ཡང་འཇུག'], ['ག','ང','ས'], ['ད','ག'], 'གངས', 'མིང་གཞི་「ག」རྗེས་འཇུག་「ང」ཡང་འཇུག་「ས」བཅས་སྦྱར་བས་「གངས」འགྲུབ།'],
+                ['མགོ་ཅན་དང་དབྱངས།', '🐎 རྟ་མཆོག (ཚིག་འབྲུ་དང་པོ།)', ['མགོ་ཅན།','མིང་གཞི།'], ['ར','ྟ'], ['ས','ླ'], 'རྟ', 'ར་མགོ་「ར」ལ་མིང་གཞི་「ྟ」བཏགས་པས་「རྟ」འགྲུབ།'],
+                ['འདོགས་ཅན་དང་དབྱངས།', '🐉 འབྲུག་སྒྲ། (ཚིག་འབྲུ་དང་པོ།)', ['སྔོན་འཇུག','མིང་གཞི།','འདོགས་ཅན།','དབྱངས།','རྗེས་འཇུག'], ['འ','བ','ྲ','ུ','ག'], ['ག'], 'འབྲུག', 'འ་འཕུལ་「འ」བ་ལ་ར་བཏགས་ཞབས་ཀྱུ་ག་རྗེས་འཇུག་སྦྱར་བས་「འབྲུག」འགྲུབ།'],
+                ['མགོ་ཅན་དང་རྗེས་འཇུག', '⚡ གློག་འོད། (ཚིག་འབྲུ་དང་པོ།)', ['མིང་གཞི།','འདོགས་ཅན།','དབྱངས།','རྗེས་འཇུག'], ['ག','ླ','ོ','ག'], ['བ'], 'གློག', 'མིང་གཞི་「ག」ལ་ལ་བཏགས་「ླ」ན་རོ་「ོ」རྗེས་འཇུག་「ག」སྦྱར་བས་「གློག」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་མགོ་ཅན།', '🕊️ བསམ་བློ། (ཚིག་འབྲུ་དང་པོ།)', ['སྔོན་འཇུག','མིང་གཞི།','རྗེས་འཇུག'], ['བ','ས','མ'], ['ག','ང'], 'བསམ', 'སྔོན་འཇུག་「བ」མིང་གཞི་「ས」རྗེས་འཇུག་「མ」སྦྱར་བས་「བསམ」འགྲུབ།'],
+                ['མགོ་ཅན་དང་དབྱངས།', '🌿 ལྗང་ཁུ། (ཚིག་འབྲུ་དང་པོ།)', ['མགོ་ཅན།','མིང་གཞི།','རྗེས་འཇུག'], ['ལ','ྗ','ང'], ['ར','ཇ'], 'ལྗང', 'ལ་མགོ་「ལ」ལ་མིང་གཞི་「ྗ」བཏགས་ཤིང་རྗེས་འཇུག་「ང」སྦྱར་བས་「ལྗང」འགྲུབ།'],
+                ['འདོགས་ཅན་དང་དབྱངས།', '🐅 སྟག་གཟིག (ཚིག་འབྲུ་དང་པོ།)', ['མགོ་ཅན།','མིང་གཞི།','རྗེས་འཇུག'], ['ས','ྟ','ག'], ['ར','ད'], 'སྟག', 'ས་མགོ་「ས」ལ་མིང་གཞི་「ྟ」བཏགས་ཤིང་རྗེས་འཇུག་「ག」སྦྱར་བས་「སྟག」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་དབྱངས།', '🌕 ཟླ་བ་དཀར་པོ། (ཚིག་འབྲུ་དང་པོ།)', ['སྔོན་འཇུག','མིང་གཞི།','རྗེས་འཇུག'], ['ད','ཀ','ར'], ['བ','ག'], 'དཀར', 'སྔོན་འཇུག་「ད」མིང་གཞི་「ཀ」རྗེས་འཇུག་「ར」སྦྱར་བས་「དཀར」འགྲུབ།'],
+                ['མགོ་ཅན་དང་འདོགས་ཅན།', '☁️ སྤྲིན་པ། (ཚིག་འབྲུ་དང་པོ།)', ['མགོ་ཅན།','མིང་གཞི།','འདོགས་ཅན།','དབྱངས།','རྗེས་འཇུག'], ['ས','ྤ','ྲ','ི','ན'], ['བ'], 'སྤྲིན', 'ས་མགོ་པ་ལ་ར་བཏགས་གི་གུ་ན་རྗེས་འཇུག་སྦྱར་བས་「སྤྲིན」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་འདོགས་ཅན།', '🏔️ མཐོ་སྒང་། (ཚིག་འབྲུ་དང་པོ།)', ['སྔོན་འཇུག','མིང་གཞི།','དབྱངས།'], ['མ','ཐ','ོ'], ['འ','ཏ'], 'མཐོ', 'སྔོན་འཇུག་「མ」མིང་གཞི་「ཐ」ན་རོ་「ོ」སྦྱར་བས་「མཐོ」འགྲུབ།'],
+                // 35 Grammar & Structure Multiple Choice Questions
+                ...([
+                    ['བསྒྲུབས', 'ག', ['ག','བ','ས','ར'], '「བསྒྲུབས」ལ་བ་སྔོན་འཇུག ས་མགོ ག་མིང་གཞི། ར་བཏགས། ཞབས་ཀྱུ། བ་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['བརྩོན', 'ཙ', ['ཙ','བ','ར','ན'], '「བརྩོན」ལ་བ་སྔོན་འཇུག ར་མགོ ཙ་མིང་གཞི། ན་རོ། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['དབྱངས', 'བ', ['བ','ད','ཡ','ང'], '「དབྱངས」ལ་ད་སྔོན་འཇུག བ་མིང་གཞི། ཡ་བཏགས། ང་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['བསླབས', 'ལ', ['ལ','བ','ས','ར'], '「བསླབས」ལ་བ་སྔོན་འཇུག ས་མགོ ལ་མིང་གཞི། བ་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['འཁྲུངས', 'ཁ', ['ཁ','འ','ར','ང'], '「འཁྲུངས」ལ་འ་སྔོན་འཇུག ཁ་མིང་གཞི། ར་བཏགས། ཞབས་ཀྱུ། ང་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['བརླབས', 'ལ', ['ལ','བ','ར','ས'], '「བརླབས」ལ་བ་སྔོན་འཇུག ར་མགོ ལ་མིང་གཞི། བ་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['བསྐྱངས', 'ཀ', ['ཀ','བ','ས','ཡ'], '「བསྐྱངས」ལ་བ་སྔོན་འཇུག ས་མགོ ཀ་མིང་གཞི། ཡ་བཏགས། ང་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['མཁྱེན', 'ཁ', ['ཁ','མ','ཡ','ན'], '「མཁྱེན」ལ་མ་སྔོན་འཇུག ཁ་མིང་གཞི། ཡ་བཏགས། འགྲེང་བུ། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['དགོངས', 'ག', ['ག','ད','ང','ས'], '「དགོངས」ལ་ད་སྔོན་འཇུག ག་མིང་གཞི། ན་རོ། ང་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['འགྲེལ', 'ག', ['ག','འ','ར','ལ'], '「འགྲེལ」ལ་འ་སྔོན་འཇུག ག་མིང་གཞི། ར་བཏགས། འགྲེང་བུ། ལ་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བསྟན', 'ཏ', ['ཏ','བ','ས','ན'], '「བསྟན」ལ་བ་སྔོན་འཇུག ས་མགོ ཏ་མིང་གཞི། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བརྟེན', 'ཏ', ['ཏ','བ','ར','ན'], '「བརྟེན」ལ་བ་སྔོན་འཇུག ར་མགོ ཏ་མིང་གཞི། འགྲེང་བུ། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བསྡུས', 'ད', ['ད','བ','ས','ར'], '「བསྡུས」ལ་བ་སྔོན་འཇུག ས་མགོ ད་མིང་གཞི། ཞབས་ཀྱུ། ས་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['མཛེས', 'ཛ', ['ཛ','མ','ཟ','ས'], '「མཛེས」ལ་མ་སྔོན་འཇུག ཛ་མིང་གཞི། འགྲེང་བུ། ས་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བཞུགས', 'ཞ', ['ཞ','བ','ག','ས'], '「བཞུགས」ལ་བ་སྔོན་འཇུག ཞ་མིང་གཞི། ཞབས་ཀྱུ། ག་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['གཟིགས', 'ཟ', ['ཟ','ག','ས','ར'], '「གཟིགས」ལ་ག་སྔོན་འཇུག ཟ་མིང་གཞི། གི་གུ། ག་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['བརྗོད', 'ཇ', ['ཇ','བ','ར','ད'], '「བརྗོད」ལ་བ་སྔོན་འཇུག ར་མགོ ཇ་མིང་གཞི། ན་རོ། ད་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['དཔྱད', 'པ', ['པ','ད','ཡ','ད'], '「དཔྱད」ལ་ད་སྔོན་འཇུག པ་མིང་གཞི། ཡ་བཏགས། ད་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བསྒྱུར', 'ག', ['ག','བ','ས','ར'], '「བསྒྱུར」ལ་བ་སྔོན་འཇུག ས་མགོ ག་མིང་གཞི། ཡ་བཏགས། ཞབས་ཀྱུ། ར་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['འཕྲིན', 'ཕ', ['ཕ','འ','ར','ན'], '「འཕྲིན」ལ་འ་སྔོན་འཇུག ཕ་མིང་གཞི། ར་བཏགས། གི་གུ། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བསྐྲུན', 'ཀ', ['ཀ','བ','ས','ན'], '「བསྐྲུན」ལ་བ་སྔོན་འཇུག ས་མགོ ཀ་མིང་གཞི། ར་བཏགས། ཞབས་ཀྱུ། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['མཆོད', 'ཆ', ['ཆ','མ','ཅ','ད'], '「མཆོད」ལ་མ་སྔོན་འཇུག ཆ་མིང་གཞི། ན་རོ། ད་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བརྙན', 'ཉ', ['ཉ','བ','ར','ན'], '「བརྙན」ལ་བ་སྔོན་འཇུག ར་མགོ ཉ་མིང་གཞི། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བསྙེན', 'ཉ', ['ཉ','བ','ས','ན'], '「བསྙེན」ལ་བ་སྔོན་འཇུག ས་མགོ ཉ་མིང་གཞི། འགྲེང་བུ། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བརྡ', 'ད', ['ད','བ','ར','ཏ'], '「བརྡ」ལ་བ་སྔོན་འཇུག ར་མགོ ད་མིང་གཞི་བཅས་ཡོད།'],
+                    ['བསྣམས', 'ན', ['ན','བ','ས','མ'], '「བསྣམས」ལ་བ་སྔོན་འཇུག ས་མགོ ན་མིང་གཞི། མ་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['དབེན', 'བ', ['བ','ད','ན','ེ'], '「དབེན」ལ་ད་སྔོན་འཇུག བ་མིང་གཞི། འགྲེང་བུ། ན་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['འབྱོར', 'བ', ['བ','འ','ཡ','ར'], '「འབྱོར」ལ་འ་སྔོན་འཇུག བ་མིང་གཞི། ཡ་བཏགས། ན་རོ། ར་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བསྩལ', 'ཙ', ['ཙ','བ','ས','ལ'], '「བསྩལ」ལ་བ་སྔོན་འཇུག ས་མགོ ཙ་མིང་གཞི། ལ་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བརྩེགས', 'ཙ', ['ཙ','བ','ར','ག'], '「བརྩེགས」ལ་བ་སྔོན་འཇུག ར་མགོ ཙ་མིང་གཞི། འགྲེང་བུ། ག་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['གཞུང', 'ཞ', ['ཞ','ག','ང','ུ'], '「གཞུང」ལ་ག་སྔོན་འཇུག ཞ་མིང་གཞི། ཞབས་ཀྱུ། ང་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['བཟོད', 'ཟ', ['ཟ','བ','ད','ོ'], '「བཟོད」ལ་བ་སྔོན་འཇུག ཟ་མིང་གཞི། ན་རོ། ད་རྗེས་འཇུག་བཅས་ཡོད།'],
+                    ['གཤེགས', 'ཤ', ['ཤ','ག','ས','ར'], '「གཤེགས」ལ་ག་སྔོན་འཇུག ཤ་མིང་གཞི། འགྲེང་བུ། ག་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['བསྲུངས', 'ས', ['ས','བ','ར','ང'], '「བསྲུངས」ལ་བ་སྔོན་འཇུག ས་མིང་གཞི། ར་བཏགས། ཞབས་ཀྱུ། ང་རྗེས་འཇུག ས་ཡང་འཇུག་བཅས་ཡོད།'],
+                    ['ལྷག', 'ལ', ['ལ','ཧ','ག','ར'], '「ལྷག」ལ་ལ་མགོ་ཧ་བཏགས་པའི་མིང་གཞི་「ལྷ」དང་རྗེས་འཇུག་「ག」བཅས་ཡོད།']
+                ].map(([word, root, opts, exp]) => [
+                    'མིང་གཞི་ངོས་འཛིན།',
+                    `「${word}」ཞེས་པའི་ཚིག་འབྲུ་འདིའི་མིང་གཞི་གང་ཡིན་ནམ།`,
+                    word,
+                    opts,
+                    0,
+                    exp
+                ]))
+            ],
+            advanced: [
+                ['ཡི་གེའི་ཆ་ཤས་ཆ་ཚང་།', '🧩 གོ་རིམ་ལྟར་བསྒྲིགས་ཟིན་པ།', ['སྔོན་འཇུག','མགོ་ཅན།','མིང་གཞི།','འདོགས་ཅན།','དབྱངས།','རྗེས་འཇུག','ཡང་འཇུག'], ['བ','ས','ྒ','ྲ','ི','ག','ས'], [], 'བསྒྲིགས', 'བོད་ཡིག་གི་ཚིག་འབྲུ་གཅིག་ལ་ཆ་ཤས་བདུན་ཀ་ཚང་བའི་དཔེ་མཚོན་ནི་「བསྒྲིགས」ཡིན།'],
+                ['ཡི་གེའི་ཆ་ཤས་ཆ་ཚང་།', '🏆 དོན་ཆེན་བསྒྲུབས་པ།', ['སྔོན་འཇུག','མགོ་ཅན།','མིང་གཞི།','འདོགས་ཅན།','དབྱངས།','རྗེས་འཇུག','ཡང་འཇུག'], ['བ','ས','ྒ','ྲ','ུ','བ','ས'], [], 'བསྒྲུབས', '「བསྒྲུབས」ཞེས་པར་སྔོན་རྗེས་ཡང་འཇུག་མགོ་འདོགས་དབྱངས་བཅས་ཆ་ཤས་བདུན་ཀ་ཚང་ཡོད།'],
+                ['འཕུལ་རྟེན་མགོ་འདོགས།', '🎵 དབྱངས་བཞི་དང་གླུ་དབྱངས།', ['སྔོན་འཇུག','མིང་གཞི།','འདོགས་ཅན།','རྗེས་འཇུག','ཡང་འཇུག'], ['ད','བ','ྱ','ང','ས'], [], 'དབྱངས', 'ད་འཕུལ་བ་ལ་ཡ་བཏགས་ང་རྗེས་འཇུག་དང་ས་ཡང་འཇུག་སྦྱར་བས་「དབྱངས」འགྲུབ།'],
+                ['མགོ་ཅན་དང་ཡང་འཇུག', '💡 གནས་ལུགས་རྟོགས་པ།', ['མགོ་ཅན།','མིང་གཞི།','དབྱངས།','རྗེས་འཇུག','ཡང་འཇུག'], ['ར','ྟ','ོ','ག','ས'], [], 'རྟོགས', 'ར་མགོ་ཏ་ལ་ན་རོ་དང་ག་རྗེས་འཇུག་ས་ཡང་འཇུག་སྦྱར་བས་「རྟོགས」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་ཡང་འཇུག', '📜 མཁྱེན་རབ་ཡངས་པ།', ['སྔོན་འཇུག','མགོ་ཅན།','མིང་གཞི།','འདོགས་ཅན།','རྗེས་འཇུག','ཡང་འཇུག'], ['བ','ས','ྐ','ྱ','ང','ས'], [], 'བསྐྱངས', 'བ་འཕུལ་ས་མགོ་ཀ་ལ་ཡ་བཏགས་ང་རྗེས་འཇུག་དང་ས་ཡང་འཇུག་སྦྱར་བས་「བསྐྱངས」འགྲུབ།'],
+                ['འཕུལ་རྟེན་འདོགས་ཅན།', '🌱 མྱུ་གུ་འཁྲུངས་པ།', ['སྔོན་འཇུག','མིང་གཞི།','འདོགས་ཅན།','དབྱངས།','རྗེས་འཇུག','ཡང་འཇུག'], ['འ','ཁ','ྲ','ུ','ང','ས'], [], 'འཁྲུངས', 'འ་འཕུལ་ཁ་ལ་ར་བཏགས་ཞབས་ཀྱུ་ང་རྗེས་འཇུག་དང་ས་ཡང་འཇུག་སྦྱར་བས་「འཁྲུངས」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་མགོ་ཅན།', '📚 ཡོན་ཏན་བསླབས་པ།', ['སྔོན་འཇུག','མགོ་ཅན།','མིང་གཞི།','རྗེས་འཇུག','ཡང་འཇུག'], ['བ','ས','ླ','བ','ས'], [], 'བསླབས', 'བ་འཕུལ་ས་མགོ་ལ་བཏགས་བ་རྗེས་འཇུག་དང་ས་ཡང་འཇུག་སྦྱར་བས་「བསླབས」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་དབྱངས།', '🙏 ཐུགས་ལ་དགོངས་པ།', ['སྔོན་འཇུག','མིང་གཞི།','དབྱངས།','རྗེས་འཇུག','ཡང་འཇུག'], ['ད','ག','ོ','ང','ས'], [], 'དགོངས', 'ད་འཕུལ་ག་ལ་ན་རོ་དང་ང་རྗེས་འཇུག་ས་ཡང་འཇུག་སྦྱར་བས་「དགོངས」འགྲུབ།'],
+                ['སྔོན་འཇུག་དང་རྗེས་འཇུག', '🏛️ བཞུགས་གནས།', ['སྔོན་འཇུག','མིང་གཞི།','དབྱངས།','རྗེས་འཇུག','ཡང་འཇུག'], ['བ','ཞ','ུ','ག','ས'], [], 'བཞུགས', 'བ་འཕུལ་ཞ་ལ་ཞབས་ཀྱུ་ག་རྗེས་འཇུག་དང་ས་ཡང་འཇུག་སྦྱར་བས་「བཞུགས」འགྲུབ།'],
+                ['འཕུལ་རྟེན་འདོགས་ཅན།', '💎 འབྱོར་ཕྱུག', ['སྔོན་འཇུག','མིང་གཞི།','འདོགས་ཅན།','དབྱངས།','རྗེས་འཇུག'], ['འ','བ','ྱ','ོ','ར'], [], 'འབྱོར', 'འ་འཕུལ་བ་ལ་ཡ་བཏགས་ན་རོ་དང་ར་རྗེས་འཇུག་སྦྱར་བས་「འབྱོར」འགྲུབ།'],
+                // 40 Advanced Grammar & Rtags 'jug Questions
+                ...([
+                    ['སྔོན་འཇུག་ལྔ་ཡི་「བ」ཡིག་གི་རྟགས་ཀྱི་དབྱེ་བ་གང་ཡིན་ནམ།', 'སྔོན་འཇུག་ལྔ།', ['ཕོ།','མ་ནིང་།','མོ།','ཤིན་ཏུ་མོ།'], 'སྔོན་འཇུག་ལྔ་ཡི་「བ」ཕོ་དང་། 「ག ད」མ་ནིང་། 「འ」མོ། 「མ」ཤིན་ཏུ་མོ་ཡིན།'],
+                    ['སྔོན་འཇུག་「ག ད」གཉིས་ཀྱི་རྟགས་ཀྱི་དབྱེ་བ་གང་ཡིན་ནམ།', 'སྔོན་འཇུག་ལྔ།', ['མ་ནིང་།','ཕོ།','མོ།','ཤིན་ཏུ་མོ།'], 'སྔོན་འཇུག་「ག ད」གཉིས་ནི་མ་ནིང་གི་ཡི་གེ་ཡིན།'],
+                    ['སྔོན་འཇུག་「འ」ཡིག་གི་རྟགས་ཀྱི་དབྱེ་བ་གང་ཡིན་ནམ།', 'སྔོན་འཇུག་ལྔ།', ['མོ།','ཕོ།','མ་ནིང་།','ཤིན་ཏུ་མོ།'], 'སྔོན་འཇུག་「འ」ནི་མོ་དང་「མ」ནི་ཤིན་ཏུ་མོ་ཡིན།'],
+                    ['སྔོན་འཇུག་「མ」ཡིག་གི་རྟགས་ཀྱི་དབྱེ་བ་གང་ཡིན་ནམ།', 'སྔོན་འཇུག་ལྔ།', ['ཤིན་ཏུ་མོ།','ཕོ།','མ་ནིང་།','མོ།'], 'སྔོན་འཇུག་「མ」ཡིག་ནི་ཤིན་ཏུ་མོ་སྟེ་མིང་གཞི་ཕོ་མོ་མ་ནིང་ཀུན་ལ་འཇུག'],
+                    ['རྗེས་འཇུག་བཅུ་ལས་ཡང་འཇུག་「ས」འཇུག་པའི་རྗེས་འཇུག་བཞི་གང་དག་ཡིན་ནམ།', 'ཡང་འཇུག་ས།', ['ག ང་། བ། མ།','ན། ར། ལ། ས།','ད། ན། བ། མ།','ག ད། བ། འ།'], 'རྗེས་འཇུག་「ག ང་། བ། མ」བཞིའི་རྗེས་སུ་ཡང་འཇུག་「ས」འཇུག་པ་ཡིན།'],
+                    ['རྗེས་འཇུག་གང་དག་གི་རྗེས་སུ་ཡང་འཇུག་「ད」འམ་ད་དྲག་འཇུག་པ་ཡིན་ནམ།', 'ཡང་འཇུག་ད།', ['ན། ར། ལ།','ག ང་། བ། མ།','ད། ས། འ།','ཀ ཏ། པ། ཙ།'], 'རྗེས་འཇུག་「ན། ར། ལ」གསུམ་གྱི་རྗེས་སུ་སྔོན་ཚེ་ད་དྲག་འཇུག་པ་ཡིན།'],
+                    ['「ལ་མགོ」འཇུག་ཏུ་རུང་བའི་གསལ་བྱེད་བཅུ་ལས་གང་ཞིག་འགྲིག་གམ།', 'ལ་མགོ་ཅན་བཅུ།', ['ཅ','ཉ','ཚ','ཟ'], 'ལ་མགོ་ཅན་བཅུ་ནི། ལྐ ལྒ ལྔ ལྕ ལྗ ལྟ ལྡ ལྤ ལྦ ལྷ བཅས་ཡིན།'],
+                    ['「ར་མགོ」འཇུག་ཏུ་རུང་བའི་གསལ་བྱེད་བཅུ་གཉིས་ལས་གང་ཞིག་འགྲིག་གམ།', 'ར་མགོ་ཅན་བཅུ་གཉིས།', ['ཛ','ཅ','ཆ','ཞ'], 'ར་མགོ་ཅན་བཅུ་གཉིས་ནི། རྐ རྒ རྔ རྗ རྙ རྟ རྡ རྣ རྦ རྨ རྩ རྫ བཅས་ཡིན།'],
+                    ['「ས་མགོ」འཇུག་ཏུ་རུང་བའི་གསལ་བྱེད་བཅུ་གཅིག་ལས་གང་ཞིག་འགྲིག་གམ།', 'ས་མགོ་ཅན་བཅུ་གཅིག', ['ཙ','ཅ','ཇ','ཛ'], 'ས་མགོ་ཅན་བཅུ་གཅིག་ནི། སྐ སྒ སྔ སྙ སྟ སྡ སྣ སྤ སྦ སྨ སྩ བཅས་ཡིན།'],
+                    ['「ཡ་བཏགས」འཇུག་པའི་གསལ་བྱེད་བདུན་གང་དག་ཡིན་ནམ།', 'ཡ་བཏགས་ཅན་བདུན།', ['ཀ ཁ། ག པ། ཕ། བ། མ།','ཀ ཁ། ག ཏ། ཐ། ད། ན།','ཙ ཚ། ཛ། ཞ། ཟ། འ། ཡ།','ཅ ཆ། ཇ། ཉ། ཤ ས། ཧ།'], 'ཡ་བཏགས་ཅན་བདུན་ནི་ ཀྱ ཁྱ གྱ པྱ ཕྱ བྱ མྱ བཅས་ཡིན།'],
+                    ['རྗེས་འཇུག་「ག ང་」གཉིས་ཀྱི་རྗེས་སུ་སླར་བསྡུ་གང་འཇུག་དགོས་སམ།', 'སླར་བསྡུའི་ཕྲད།', ['གོ ངོ་།','ཀོ ངོ་།','ཏོ། ངོ་།','དོ། ངོ་།'], 'སླར་བསྡུ་ནི་རྗེས་འཇུག་རང་འདྲར་ན་རོ་སྦྱར་བ་སྟེ་「གོ ངོ་」ཞེས་འཇུག'],
+                    ['རྗེས་འཇུག་「ད། བ། ས」གསུམ་གྱི་རྗེས་སུ་ལྷག་བཅས་གང་འཇུག་དགོས་སམ།', 'ལྷག་བཅས་ཀྱི་ཕྲད།', ['ཏེ།','སྟེ།','དེ།','ཀྱེ།'], 'རྗེས་འཇུག་「ད། བ། ས」གསུམ་གྱི་རྗེས་སུ་ལྷག་བཅས་「ཏེ」འཇུག'],
+                    ['རྗེས་འཇུག་「ན། ར། ལ། ས」བཞིའི་རྗེས་སུ་འབྲེལ་སྒྲ་གང་འཇུག་དགོས་སམ།', 'འབྲེལ་སྒྲའི་ཕྲད།', ['གྱི།','ཀྱི།','གི','འི།'], 'སུམ་ཅུ་པ་ལས། ན་མ་ར་ལ་བཞི་ཡི་རྗེས་སུ་「གྱི」འཇུག་དགོས། (དེང་སང་ས་ཡི་རྗེས་སུ་ཀྱི།)'],
+                    ['རྗེས་འཇུག་「ད། བ། ས」གསུམ་གྱི་རྗེས་སུ་བྱེད་སྒྲ་གང་འཇུག་དགོས་སམ།', 'བྱེད་སྒྲའི་ཕྲད།', ['ཀྱིས།','གིས།','གྱིས།','ཡིས།'], 'ད་བ་ས་གསུམ་གྱི་རྗེས་སུ་བྱེད་སྒྲ་「ཀྱིས」འཇུག་དགོས།'],
+                    ['མིང་མཐའ་རྗེས་འཇུག་མེད་པའམ་「འ」མཐའི་རྗེས་སུ་འབྲེལ་སྒྲ་གང་འཇུག་གམ།', 'འབྲེལ་སྒྲའི་ཕྲད།', ['འི་དང་ཡི།','གི','ཀྱི།','གྱི།'], 'རྗེས་འཇུག་མེད་པ་དང་འ་མཐའ་ཅན་ལ་ཚིག་རྐང་སྐོང་མི་སྐོང་གིས་「འི」དང་「ཡི」འཇུག'],
+                    ['རྗེས་འཇུག་「ག ད། བ། ས」བཞིའི་རྗེས་སུ་འབྱེད་སྡུད་གང་འཇུག་དགོས་སམ།', 'འབྱེད་སྡུད་ཀྱི་ཕྲད།', ['གམ། དམ། བམ། སམ།','ཀམ། ཏམ། པམ། སམ།','འམ། ཡམ། རམ། ལམ།','ངམ། ནམ། མམ། རམ།'], 'འབྱེད་སྡུད་ནི་རྗེས་འཇུག་བཅུ་པོ་རང་འདྲར་མ་ཡིག་སྦྱར་བ་ཡིན།'],
+                    ['གསལ་བྱེད་སུམ་ཅུའི་「ཕོ」ཡིག་གི་གྲངས་ཀ་ག་ཚོད་ཡོད་དམ།', 'རྟགས་འཇུག་གི་ཕོ་ཡིག', ['ལྔ། (ཀ ཅ། ཏ། པ། ཙ།)','བཞི།','བདུན།','བརྒྱད།'], 'རྟགས་འཇུག་ལས་མིང་གཞི་ཕོ་ཡིག་ལྔ་ནི་ ཀ ཅ། ཏ། པ། ཙ བཅས་ཡིན།'],
+                    ['གསལ་བྱེད་སུམ་ཅུའི་「མ་ནིང་」གི་ཡི་གེ་ལྔ་གང་དག་ཡིན་ནམ།', 'རྟགས་འཇུག་གི་མ་ནིང་།', ['ཁ། ཆ། ཐ། ཕ། ཚ།','ཀ ཅ། ཏ། པ། ཙ།','ག ཇ། ད། བ། ཛ།','ང། ཉ། ན། མ། ཝ།'], 'མིང་གཞི་མ་ནིང་ལྔ་ནི་སྡེ་པ་དང་པོ་ལྔའི་གཉིས་པ་ ཁ། ཆ། ཐ། ཕ། ཚ བཅས་ཡིན།'],
+                    ['སྔོན་འཇུག་「ག」ཡིག་མིང་གཞི་གང་དག་ལ་འཇུག་པ་ཡིན་ནམ།', 'སྔོན་འཇུག་གི་འཇུག་ཡུལ།', ['ཅ ཉ། ཏ། ད། ན། ཙ། ཞ། ཟ། ཡ། ཤ ས།','ཀ ཁ། ག ང། པ། ཕ། བ། མ།','ཀ ག ང། ཇ། ཉ། ཏ། ད། ན།','ཁ ག ཆ། ཇ། ཐ། ད། ཕ། བ།'], 'སྔོན་འཇུག་「ག」ནི་ ཅ ཉ། ཏ། ད། ན། ཙ། ཞ། ཟ། ཡ། ཤ ས བཅས་བཅུ་གཅིག་ལ་འཇུག'],
+                    ['སྔོན་འཇུག་「ད」ཡིག་མིང་གཞི་གང་དག་ལ་འཇུག་པ་ཡིན་ནམ།', 'སྔོན་འཇུག་གི་འཇུག་ཡུལ།', ['ཀ ག ང། པ། བ། མ།','ཅ ཉ། ཏ། ད། ན། ཙ།','ཁ ཆ། ཐ། ཕ། ཚ། ཞ།','ཀ ཁ། ག ང། ཅ། ཆ།'], 'སྔོན་འཇུག་「ད」ནི་ ཀ ག ང། པ། བ། མ བཅས་དྲུག་ཁོ་ནར་འཇུག'],
+                    ['「ར་བཏགས」འཇུག་པའི་གསལ་བྱེད་བཅུ་གཅིག་ལས་གང་ཞིག་འགྲིག་གམ།', 'ར་བཏགས་ཅན་བཅུ་གཅིག', ['ཧྲ','ཅྲ','ཉྲ','ཟྲ'], 'ར་བཏགས་ཅན་ནི་ ཀྲ ཁྲ གྲ ཏྲ ཐྲ དྲ པྲ ཕྲ བྲ མྲ སྲ ཧྲ བཅས་ཡིན།'],
+                    ['「ལ་བཏགས」འཇུག་པའི་གསལ་བྱེད་དྲུག་གང་དག་ཡིན་ནམ།', 'ལ་བཏགས་ཅན་དྲུག', ['ཀླ གླ བླ ཟླ རླ སླ','ཀླ ཁླ གླ པླ ཕླ བླ','ཙླ ཚླ ཛླ ཞླ ཟླ འླ','ཏླ ཐླ དླ ནླ ཤླ སླ'], 'ལ་བཏགས་ཅན་དྲུག་ནི་ ཀླ གླ བླ ཟླ རླ སླ བཅས་ཡིན།'],
+                    ['「ཝ་ཟུར」འཇུག་ཏུ་རུང་བའི་ཡི་གེ་གང་ཡིན་ནམ།', 'ཝ་ཟུར་ཅན།', ['རྭ','པྭ','མྭ','ཨྭ'], 'ཝ་ཟུར་ནི་ ཀྭ ཁྭ གྭ ཉྭ དྭ ཚྭ ཞྭ ཟྭ རྭ ལྭ ཤྭ སྭ ཧྭ བཅས་ལ་འཇུག'],
+                    ['སུམ་ཅུ་པའི་「ལ་དོན」གྱི་ཕྲད་བདུན་གང་དག་ཡིན་ནམ།', 'ལ་དོན་བདུན།', ['སུ། རུ། ར། དུ། ན། ལ། ཏུ།','གི ཀྱི། གྱི། འི། ཡི། སུ། རུ།','ནས། ལས། ཏེ། སྟེ། དེ། ན། ལ།','ཀྱེ། ཀྭ་ཡེ། ཨོ། སུ། ར། དུ། ན།'], 'ལ་དོན་བདུན་ནི་ སུ། རུ། ར། དུ། ན། ལ། ཏུ བཅས་ཡིན།'],
+                    ['རྗེས་འཇུག་「ས」ཡིག་གི་རྗེས་སུ་ལ་དོན་གང་འཇུག་དགོས་སམ།', 'ལ་དོན་གྱི་སྦྱོར་ཚུལ།', ['སུ།','ཏུ།','དུ།','རུ།'], 'རྗེས་འཇུག་「ས」ཡིག་གི་རྗེས་སུ་ལ་དོན་「སུ」འཇུག་དགོས། (དཔེར་ན། རྗེས་སུ།)'],
+                    ['རྗེས་འཇུག་「ག བ」གཉིས་ཀྱི་རྗེས་སུ་ལ་དོན་གང་འཇུག་དགོས་སམ།', 'ལ་དོན་གྱི་སྦྱོར་ཚུལ།', ['ཏུ།','དུ།','སུ།','རུ།'], 'ག་བ་དང་ད་དྲག་ཅན་གྱི་རྗེས་སུ་ལ་དོན་「ཏུ」འཇུག་དགོས། (དཔེར་ན། རྟག་ཏུ།)'],
+                    ['རྗེས་འཇུག་「ང། ད། ན། མ། ར། ལ」དྲུག་གི་རྗེས་སུ་ལ་དོན་གང་འཇུག་དགོས་སམ།', 'ལ་དོན་གྱི་སྦྱོར་ཚུལ།', ['དུ།','ཏུ།','སུ།','རུ།'], 'ང་ད་ན་མ་ར་ལ་དྲུག་གི་རྗེས་སུ་ལ་དོན་「དུ」འཇུག་དགོས།'],
+                    ['「བྱ་བ་བྱེད་མཁན་」སྟོན་པའི་སྒྲ་ལ་བརྡ་སྤྲོད་དུ་གང་ཟེར་རམ།', 'རྣམ་དབྱེ་གསུམ་པ།', ['བྱེད་སྒྲ།','འབྲེལ་སྒྲ།','ལ་དོན།','འབྱུང་ཁུངས།'], 'རྣམ་དབྱེ་གསུམ་པ་བྱེད་སྒྲས་བྱ་བ་བྱེད་པ་པོ་སྟོན་པ་ཡིན།'],
+                    ['「དགོས་ཆེད་」སྟོན་པའི་རྣམ་དབྱེ་དེ་རྣམ་དབྱེ་གང་ཡིན་ནམ།', 'རྣམ་དབྱེ་བཞི་པ།', ['དགོས་ཆེད།','བྱ་ཡུལ།','རྟེན་གནས།','འབྱུང་ཁུངས།'], 'རྣམ་དབྱེ་བཞི་པ་དགོས་ཆེད་ཀྱིས་བྱ་བ་གང་ཞིག་ཅིའི་ཕྱིར་བྱེད་པའི་དགོས་པ་སྟོན།'],
+                    ['「བདག་པོ་དང་ཡུལ་གྱི་འབྲེལ་བ་」སྟོན་པའི་རྣམ་དབྱེ་གང་ཡིན་ནམ།', 'རྣམ་དབྱེ་དྲུག་པ།', ['འབྲེལ་སྒྲ།','བྱེད་སྒྲ།','འབོད་སྒྲ།','ལས་སུ་བྱ་བ།'], 'རྣམ་དབྱེ་དྲུག་པ་འབྲེལ་སྒྲས་རྟེན་དང་བརྟེན་པ་སོགས་ཀྱི་འབྲེལ་བ་སྟོན།'],
+                    ['「ནས་དང་ལས་」གཉིས་ནི་རྣམ་དབྱེ་གང་གི་ཕྲད་ཡིན་ནམ།', 'རྣམ་དབྱེ་ལྔ་པ།', ['འབྱུང་ཁུངས།','རྟེན་གནས།','དགོས་ཆེད།','བྱེད་སྒྲ།'], '「ནས་དང་ལས་」གཉིས་ནི་རྣམ་དབྱེ་ལྔ་པ་འབྱུང་ཁུངས་ཀྱི་ཕྲད་ཡིན།'],
+                    ['སྔོན་འཇུག་「བ」ཡིག་གི་འཇུག་ཡུལ་མིང་གཞི་བཅུ་ལས་གང་ཞིག་འགྲིག་གམ།', 'སྔོན་འཇུག་གི་འཇུག་ཡུལ།', ['ར','ཕ','བ','མ'], 'སྔོན་འཇུག་「བ」ནི་ ཀ ག ཅ། ཏ། ད། ཙ། ཞ། ཟ། ར། ཤ ས བཅས་ལ་འཇུག'],
+                    ['སྔོན་འཇུག་「འ」ཡིག་མིང་གཞི་གང་དག་ལ་འཇུག་པ་ཡིན་ནམ།', 'སྔོན་འཇུག་གི་འཇུག་ཡུལ།', ['མོ་དང་མ་ནིང་བཅུ། (ཁ ག ཆ ཇ ཐ ད ཕ བ ཚ ཛ)','ཕོ་ཡིག་ལྔ།','ཤིན་ཏུ་མོ་བཞི།','སྡེ་པ་བརྒྱད་པ།'], 'སྔོན་འཇུག་「འ」ནི་སྡེ་པ་དང་པོ་ལྔའི་གཉིས་པ་དང་གསུམ་པ་བཅུ་ལ་འཇུག'],
+                    ['མིང་གཞི་「ཨ」ཡིག་གི་རྟགས་ཀྱི་དབྱེ་བ་གང་ཡིན་ནམ།', 'རྟགས་འཇུག', ['མོ་གཤམ།','ཕོ།','མ་ནིང་།','ཤིན་ཏུ་མོ།'], '「ཨ」ཡིག་ནི་མོ་གཤམ་གྱི་ཡི་གེ་སྟེ་སྔོན་རྗེས་མགོ་འདོགས་གང་ཡང་མི་འཇུག'],
+                    ['རྗེས་འཇུག་「བཅུ་」ཡི་ནང་ནས་ཕོ་ཡིག་བཞི་གང་དག་ཡིན་ནམ།', 'རྗེས་འཇུག་གི་རྟགས།', ['ག ད། བ། ས།','ང། ན། མ། འ།','ར། ལ། ན། མ།','ག ང། བ། མ།'], 'རྗེས་འཇུག་ཕོ་ཡིག་བཞི་ནི་ ག ད། བ། ས བཅས་ཡིན།'],
+                    ['རྗེས་འཇུག་「ང། ན། མ། འ། ར། ལ」དྲུག་ནི་རྟགས་གང་ཡིན་ནམ།', 'རྗེས་འཇུག་གི་རྟགས།', ['མོ་དང་མ་ནིང་།','ཕོ་ཡིག','མོ་གཤམ།','ཤིན་ཏུ་ཕོ།'], 'རྗེས་འཇུག་「ང། ན། མ། འ། ར། ལ」དྲུག་ནི་མོ་ཡིག་ཡིན། (རྟགས་འཇུག་ལུགས་གཅིག་ལ་ཕོ་མོ་མ་ནིང་གསུམ་དུ་ཕྱེ།)'],
+                    ['「བདག་གཞན་」གྱི་དབྱེ་བ་ནི་ཚིག་གི་རིགས་གང་ལ་འཇུག་པ་ཡིན་ནམ།', 'རྟགས་འཇུག་གི་བདག་གཞན།', ['བྱ་བྱེད་ཐ་དད་པའི་ལས་ཚིག','བྱ་བྱེད་ཐ་མི་དད་པ།','རྒྱན་ཚིག','འབོད་སྒྲ།'], 'བདག་གཞན་གྱི་དབྱེ་བ་ནི་བྱེད་པ་པོ་དང་བྱ་བའི་ཡུལ་ཐ་དད་དུ་ཡོད་པའི་ལས་ཚིག་ལ་འཇུག'],
+                    ['「འགྲོ་བ」དང་「འཕུར་བ」ལྟ་བུ་ལས་ཚིག་གང་གི་ཁོངས་སུ་གཏོགས་སམ།', 'བྱ་བྱེད་ཐ་མི་དད་པ།', ['བྱ་བྱེད་ཐ་མི་དད་པ།','བྱ་བྱེད་ཐ་དད་པ།','བདག་སྒྲ།','དགག་སྒྲ།'], 'བྱེད་པ་པོ་དང་བྱ་བའི་ཡུལ་ཐ་དད་དུ་མེད་པའི་བྱ་ཚིག་ལ་བྱ་བྱེད་ཐ་མི་དད་པ་ཟེར།'],
+                    ['「ཅིང་། ཞིང་། ཤིང་」གསུམ་ནི་ཕྲད་གང་གི་ཁོངས་སུ་གཏོགས་སམ།', 'ཚིག་ཕྲད།', ['སྡུད་པ་དང་མཚམས་སྦྱོར་གྱི་ཕྲད།','འབྱུང་ཁུངས།','འབོད་སྒྲ།','དགག་སྒྲ།'], '「ཅིང་། ཞིང་། ཤིང་」གསུམ་ནི་བྱ་བ་དང་ཡོན་ཏན་སོགས་མཚམས་སྦྱོར་བའི་ཕྲད་ཡིན།'],
+                    ['「མ་དང་མི་」གཉིས་ནི་བོད་ཀྱི་བརྡ་སྤྲོད་དུ་ཕྲད་གང་ཡིན་ནམ།', 'དགག་སྒྲ།', ['དགག་སྒྲའི་ཕྲད།','བདག་སྒྲའི་ཕྲད།','སླར་བསྡུ།','ལྷག་བཅས།'], '「མ་དང་མི་」གཉིས་ནི་བྱ་བ་དང་དངོས་པོ་འགོག་པའི་དགག་སྒྲའི་ཕྲད་ཡིན།']
+                ].map(([prompt, sub, opts, exp]) => [
+                    'སུམ་རྟགས་བརྡ་སྤྲོད།',
+                    prompt,
+                    sub,
+                    opts,
+                    0,
+                    exp
+                ]))
+            ]
+        };
+
+        // MODE 2: Vocabulary, Honorifics & Synonyms (50 per level = 150)
+        // Format: [category, prompt, subprompt, optionsArray (index 0 is correct), explanation]
+        const VOCAB_RAW = {
+            beginner: [
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「གཡག」ཅེས་པའི་ཐ་སྙད་འདི་གང་ལ་ཟེར་རམ།', '🐃 གཡག', ['བོད་ཀྱི་མཐོ་སྒང་གི་སྒོ་ཕྱུགས་ཤིག','ནམ་མཁར་འཕུར་བའི་བྱ་ཞིག','ཆུ་ནང་དུ་འཚོ་བའི་ཉ་ཞིག','མེ་ཏོག་གི་རིགས་ཤིག'], '「གཡག」ནི་བོད་ཀྱི་མཐོ་སྒང་དུ་འཚོ་བའི་སྒོ་ཕྱུགས་གལ་ཆེན་ཞིག་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「ཉི་མ」ཞེས་པའི་གོ་དོན་གང་ཡིན་ནམ།', '☀️ ཉི་མ།', ['ཉིན་མོར་འོད་ཟེར་འགྱེད་མཁན་གྱི་སྐར་མ་ཆེན་པོ།','མཚན་མོར་ཤར་བའི་ཟླ་བ།','ནམ་མཁའི་སྤྲིན་པ་དཀར་པོ།','ས་གཞིའི་རི་བོ་མཐོན་པོ།'], '「ཉི་མ」ནི་ཉིན་མོར་འཇིག་རྟེན་ལ་དྲོད་དང་འོད་སྣང་སྟེར་མཁན་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', 'མི་གཞན་གྱིས་རང་ལ་རོགས་རམ་བྱས་ཚེ་གང་ཞེས་བརྗོད་དགོས་སམ།', '🙏 གུས་ཞབས།', ['ཐུགས་རྗེ་ཆེ།','དགོངས་དག','ག་ལེར་ཕེབས།','སྔ་དྲོ་བདེ་ལེགས།'], 'གཞན་གྱིས་རོགས་རམ་བྱས་སྐབས་「ཐུགས་རྗེ་ཆེ」ཞེས་བརྗོད་དགོས།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「སྨྱུ་གུ」ཞེས་པ་གང་ལ་གོ་དགོས་སམ།', '🖊️ སྨྱུ་གུ', ['ཡི་གེ་འབྲི་བྱེད་ཀྱི་ཡོ་བྱད།','ཟ་མ་ཟ་བྱེད་ཀྱི་ཕོར་པ།','གྱོན་རྒྱུའི་གོས་ཆེན།','འགྲོ་བྱེད་ཀྱི་ལྷམ།'], '「སྨྱུ་གུ」ནི་ཤོག་བུའི་སྟེང་དུ་ཡི་གེ་འབྲི་བྱེད་ཀྱི་ཡོ་བྱད་ཅིག་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', 'ནམ་མཁའ་དྭངས་བའི་སྐབས་ཀྱི་ཁ་དོག་ལ་གང་ཟེར་རམ།', '🌌 ཁ་དོག', ['སྔོན་པོ།','དམར་པོ།','སེར་པོ།','ལྗང་ཁུ།'], 'སྤྲིན་མེད་ནམ་མཁའི་ཁ་དོག་ནི་「སྔོན་པོ」ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', 'དེ་རིང་གི་རྗེས་ཀྱི་ཉིན་མོ་དེ་ལ་གང་ཟེར་རམ།', '📅 དུས་ཚོད།', ['སང་ཉིན།','ཁ་སང་།','གནངས་ཉིན།','ན་ནིང་།'], 'སང་ཉིན་ནི་དེ་རིང་གི་རྗེས་ཀྱི་ཉིན་མོ་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「ཟླ་བ」ཞེས་པ་ནམ་ཞིག་ཤར་བ་ཡིན་ནམ།', '🌙 ཟླ་བ།', ['མཚན་མོར།','ཉིན་གུང་ལ།','ཞོགས་པ་སྔ་པོར།','ཕྱི་དྲོར།'], 'ཟླ་བ་ནི་མཚན་མོའི་ནམ་མཁར་ཤར་བའི་འོད་སྣང་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「རྩམ་པ」ཞེས་པ་འབྲུ་རིགས་གང་ལས་བཟོས་པ་ཡིན་ནམ།', '🥣 བོད་ཀྱི་ཟས་མཆོག', ['ནས།','འབྲས།','མ་རྨོས་ལོ་ཏོག','སྲན་མ།'], 'རྩམ་པ་ནི་ནས་བརྔོས་ཏེ་བཏགས་པའི་བོད་མིའི་རྒྱུན་ཟས་གཙོ་བོ་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「དགེ་རྒན」ཞེས་པ་སུ་ལ་ཟེར་རམ།', '👩‍🏫 སློབ་གྲྭ།', ['སློབ་མར་ཡོན་ཏན་སློབ་མཁན།','ནད་པར་སྨན་བཅོས་བྱེད་མཁན།','ཞིང་ཁར་ལོ་ཏོག་འདེབས་མཁན།','ཁང་པ་རྒྱག་མཁན།'], 'དགེ་རྒན་ནི་སློབ་མ་རྣམས་ལ་ཤེས་བྱ་ཡོན་ཏན་སློབ་མཁན་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「སྨན་པ」ཞེས་པའི་ལས་འགན་གཙོ་བོ་གང་ཡིན་ནམ།', '🩺 སྨན་ཁང་།', ['ནད་པར་བརྟག་དཔྱད་དང་སྨན་བཅོས་བྱེད་པ།','རླངས་འཁོར་གཏོང་བ།','གོས་ཆེན་འཚེམ་པ།','ཤིང་ཆས་བཟོ་བ།'], 'སྨན་པས་ནད་པའི་ནད་གཞི་བཅོས་ཏེ་བདེ་ཐང་ཡོང་བར་རོགས་བྱེད།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', 'དགུན་ཁའི་དུས་སུ་ནམ་མཁའ་ནས་འབབ་པའི་དཀར་པོ་དེ་ལ་གང་ཟེར་རམ།', '❄️ དགུན་དུས།', ['ཁ་བ།','ཆར་པ།','སེར་བ།','རླུང་བུ།'], 'དགུན་ཁར་གནམ་གཤིས་གྲང་བས་ནམ་མཁའ་ནས་「ཁ་བ」འབབ།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', 'དབྱར་ཁའི་དུས་སུ་རྩྭ་ཐང་གི་ཁ་དོག་གང་འདྲ་ཡིན་ནམ།', '🌿 དབྱར་དུས།', ['ལྗང་ཁུ།','སེར་པོ།','ནག་པོ།','སྐྱ་བོ།'], 'དབྱར་ཁར་ཆར་ཆུ་འབེལ་བས་རྩྭ་ཐང་ཐམས་ཅད་སྔོ་ལྗང་ལྗང་དུ་འགྱུར།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「ལག་པ」ཞེས་པ་ལུས་ཀྱི་ཆ་ཤས་གང་ཡིན་ནམ།', '✋ ལུས་པོ།', ['དངོས་པོ་འཛིན་བྱེད་ཀྱི་ཡན་ལག','ལམ་དུ་འགྲོ་བྱེད་ཀྱི་རྐང་པ།','སྒྲ་ཉན་བྱེད་ཀྱི་རྣ་བ།','དྲི་སྣོམ་བྱེད་ཀྱི་སྣ་ཁུང་།'], 'ལག་པས་ཡི་གེ་འབྲི་བ་དང་དངོས་པོ་འཛིན་པ་སོགས་བྱེད།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「བྱ་རྒོད」ཅེས་པ་སྲོག་ཆགས་གང་ཡིན་ནམ།', '🦅 སྲོག་ཆགས།', ['ནམ་མཁར་འཕུར་བའི་བྱ་ཆེན་པོ་ཞིག','ཆུ་ནང་གི་སྦལ་པ།','ས་འོག་གི་འབུ་སྲིན།','ནགས་ཚལ་གྱི་སྤྲེའུ།'], 'བྱ་རྒོད་ནི་བོད་ཀྱི་རི་མཐོན་པོར་གནས་པའི་འདབ་ཆགས་ཆེན་པོ་ཞིག་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「གངས་སེང་གེ」ཞེས་པ་གང་ཡིན་ནམ།', '🦁 རིག་གནས།', ['བོད་ཀྱི་གངས་རིའི་རྟགས་མཚན་གྱི་སེང་གེ','རྒྱ་མཚོའི་ཉ་ཆེན།','ནགས་ཀྱི་བྱིའུ།','ཞིང་ཁའི་ལོ་ཏོག'], 'གངས་སེང་གེ་ནི་བོད་ཀྱི་རིག་གནས་ནང་གི་གངས་རིའི་རྟགས་མཚན་ཞིག་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「མེ་ཏོག」ཅེས་པ་གང་ལ་ཟེར་རམ།', '🌺 རྩི་ཤིང་།', ['རྩི་ཤིང་གི་སྟེང་དུ་བཞད་པའི་མཛེས་སྡུག་ཅན།','རི་བོའི་རྡོ་བ།','ཆུ་བོའི་བྱེ་མ།','ནམ་མཁའི་སྐར་མ།'], 'མེ་ཏོག་ནི་དཔྱིད་དབྱར་གྱི་དུས་སུ་བཞད་པའི་རྩི་ཤིང་གི་མཛེས་རྒྱན་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「ལོ་གསར」ཞེས་པ་གང་ལ་ཟེར་རམ།', '🎉 དུས་ཆེན།', ['ལོ་གཅིག་གི་ཐོག་མའི་དགའ་སྟོན་དུས་ཆེན།','དགུན་ཁའི་གྲང་ངར།','ཉིན་རེའི་དགོང་ཟས།','སློབ་གྲྭའི་ཡིག་རྒྱུགས།'], 'བོད་ཀྱི་ལོ་གསར་ནི་བོད་ཟླ་དང་པོའི་ཚེས་གཅིག་ནས་འགོ་འཛུགས་པའི་དུས་ཆེན་ཆེན་པོ་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「ཕ་མ」ཞེས་པ་སུ་ལ་ཟེར་རམ།', '👨‍👩‍👧 ཁྱིམ་ཚང་།', ['རང་ཉིད་སྐྱེད་ཅིང་གསོ་མཁན་གྱི་ཨ་ཕ་དང་ཨ་མ།','སློབ་གྲྭའི་སློབ་གྲོགས།','ཁྱིམ་མཚེས་རྒན་པོ།','ཚོང་ཁང་གི་ཚོང་པ།'], 'ཕ་མ་ནི་རང་ལ་བཀའ་དྲིན་ཆེ་ཤོས་ཀྱི་ཨ་ཕ་དང་ཨ་མ་གཉིས་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「སྤུན་མཆེད」ཅེས་པ་སུ་ལ་གོ་དགོས་སམ།', '👫 གཉེན་ཉེ།', ['ཕ་མ་གཅིག་པའི་གཅེན་གཅུང་དང་གཉེན་ཉེ།','མི་ངོ་མི་ཤེས་པ།','རི་དྭགས་སེམས་ཅན།','ཤིང་ནགས་ཀྱི་ལོ་མ།'], 'ཕ་མ་གཅིག་ལས་སྐྱེས་པའི་གཅེན་པོ་དང་གཅེན་མོ། གཅུང་པོ། གཅུང་མོ་བཅས་ལ་སྤུན་མཆེད་ཟེར།'],
+                ['རྒྱུན་སྤྱོད་ཐ་སྙད།', '「ཁྱིམ་མཚེས」ཞེས་པ་སུ་ལ་ཟེར་རམ།', '🏘️ སྤྱི་ཚོགས།', ['རང་གི་ཁང་པའི་ཉེ་འཁོར་དུ་སྡོད་མཁན།','རྒྱང་རིང་གི་མགྲོན་པོ།','ནགས་ཚལ་གྱི་རྔོན་པ།','མཚོ་ཐོག་གི་གྲུ་པ།'], 'རང་ཁྱིམ་དང་འདབས་འབྲེལ་ནས་སྡོད་པའི་ཁྱིམ་ཚང་ལ་ཁྱིམ་མཚེས་ཟེར།'],
+                ...([
+                    ['རྒྱ་མཚོ', 'ཆུ་གཏེར་ཆེན་པོ་སྟེ་ཆུ་བོ་ཐམས་ཅད་འདུ་ས།', '🌊 རྒྱ་མཚོ།', 'རྒྱ་མཚོ་ནི་ས་གཞིའི་ཆུ་བོ་ཆེ་ཤོས་ཡིན།'],
+                    ['ནགས་ཚལ', 'ཤིང་སྡོང་མང་པོ་སྐྱེས་པའི་ས་ཆ།', '🌲 ནགས་ཚལ།', 'ནགས་ཚལ་ནི་རི་དྭགས་དང་འདབ་ཆགས་ཀྱི་གནས་མལ་ཡིན།'],
+                    ['འབྲོག་པ', 'རྩྭ་ཐང་དུ་ཕྱུགས་ཟོག་འཚོ་སྐྱོང་བྱེད་མཁན།', '⛺ འབྲོག་པ།', 'འབྲོག་པས་གཡག་དང་ལུག་སོགས་འཚོ་སྐྱོང་བྱེད།'],
+                    ['ཞིང་པ', 'ས་ཞིང་བཏབ་ནས་འབྲུ་རིགས་སྐྱེད་མཁན།', '🌾 ཞིང་པ།', 'ཞིང་པས་ནས་དང་གྲོ་སོགས་ལོ་ཏོག་འདེབས་ལས་བྱེད།'],
+                    ['མགྲོན་པོ', 'ཁྱིམ་དུ་ཕེབས་པའི་སྐུ་མགྲོན།', '🍵 མགྲོན་པོ།', 'བོད་མིས་མགྲོན་པོ་ལ་ཇ་དང་ཁ་བཏགས་ཀྱིས་བསུ་བ་བྱེད།'],
+                    ['དགོན་པ', 'དགེ་འདུན་པ་བཞུགས་ནས་ཆོས་སློབ་སྦྱོང་བྱེད་ས།', '🏯 དགོན་པ།', 'དགོན་པ་ནི་ནང་ཆོས་དང་རིག་གནས་སྦྱོང་སའི་གནས་ཡིན།'],
+                    ['ཟམ་པ', 'ཆུ་བོའི་ཕར་ཚུར་སྒྲོལ་བྱེད་ཀྱི་ལམ།', '🌉 ཟམ་པ།', 'ཟམ་པ་བརྒྱུད་ནས་ཆུ་བོ་ཆེན་པོ་སྒྲོལ་ཐུབ།'],
+                    ['མེ་འཁོར', 'ལྕགས་ལམ་ཐོག་འགྲོ་བའི་འགྲིམ་འགྲུལ་ཡོ་བྱད།', '🚂 མེ་འཁོར།', 'མེ་འཁོར་གྱིས་མི་དང་དངོས་ཟོག་མང་པོ་རྒྱང་རིང་དུ་སྐྱེལ་ཐུབ།'],
+                    ['གནམ་གྲུ', 'ནམ་མཁར་འཕུར་བའི་འགྲིམ་འགྲུལ་ཡོ་བྱད།', '✈️ གནམ་གྲུ', 'གནམ་གྲུ་ནི་མགྱོགས་ཚད་མཐོ་ཤོས་ཀྱི་འགྲིམ་འགྲུལ་ཡོ་བྱད་ཡིན།'],
+                    ['རླངས་འཁོར', 'གཞུང་ལམ་ཐོག་འགྲོ་བའི་འཁོར་ལོ།', '🚗 རླངས་འཁོར།', 'རླངས་འཁོར་གྱིས་ལམ་ཐག་རིང་པོར་སྟབས་བདེར་འགྲོ་ཐུབ།'],
+                    ['དཔེ་མཛོད་ཁང་', 'དཔེ་དེབ་མང་པོ་ཉར་ཚགས་དང་ཀློག་སའི་ཁང་པ།', '📚 དཔེ་མཛོད།', 'དཔེ་མཛོད་ཁང་དུ་དེབ་རིགས་འདྲ་མིན་ལྟ་ཀློག་བྱེད་ཆོག'],
+                    ['ལུས་རྩལ', 'ལུས་པོ་བདེ་ཐང་ཡོང་ཆེད་སྦྱོང་བརྡར་བྱེད་པ།', '⚽ ལུས་རྩལ།', 'རྐང་རྩེད་སྤོ་ལོ་དང་རྒྱུག་རྩལ་སོགས་ནི་ལུས་རྩལ་ཡིན།'],
+                    ['གླུ་གཞས', 'སྙན་པོར་ལེན་རྒྱུའི་གླུ་དབྱངས།', '🎶 གླུ་གཞས།', 'གླུ་གཞས་ཀྱིས་སེམས་ལ་དགའ་སྤྲོ་སྟེར།'],
+                    ['ཞབས་བྲོ', 'གླུ་དབྱངས་དང་བསྟུན་ནས་འཁྲབ་པའི་གར།', '💃 ཞབས་བྲོ།', 'བོད་ཀྱི་སྐོར་བྲོ་དང་གཞས་ཆེན་ནི་ཞབས་བྲོ་གྲགས་ཅན་ཡིན།'],
+                    ['རི་མོ', 'ཚོན་དང་སྨྱུ་གུས་བྲིས་པའི་སྣང་བརྙན།', '🎨 རི་མོ།', 'ཐང་ག་དང་ལྡེབས་རིས་ནི་བོད་ཀྱི་རི་མོའི་སྒྱུ་རྩལ་ཡིན།'],
+                    ['ཞོགས་པ', 'ཉི་མ་ཤར་མ་ཐག་པའི་སྔ་དྲོའི་དུས།', '🌅 ཞོགས་པ།', 'ཞོགས་པ་སྔ་པོར་དཔེ་ཆ་བཀླགས་ན་དྲན་པ་གསལ།'],
+                    ['དགོང་མོ', 'ཉི་མ་ནུབ་རྗེས་ཀྱི་ས་སྲོད་དུས།', '🌆 དགོང་མོ།', 'དགོང་མོ་ཉལ་ཁར་སོ་འཁྲུད་དགོས།'],
+                    ['ཆུ་ཚོད', 'དུས་ཚོད་བརྩི་བྱེད་ཀྱི་འཁོར་ལོ།', '⏰ ཆུ་ཚོད།', 'ཆུ་ཚོད་ལ་བལྟས་ནས་དུས་ཚོད་དམ་འཛིན་བྱེད་དགོས།'],
+                    ['སྒེའུ་ཁུང་', 'ཁང་པའི་ནང་འོད་དང་རླུང་འགྲོ་སའི་ཁུང་བུ།', '🪟 སྒེའུ་ཁུང་།', 'སྒེའུ་ཁུང་ཕྱེ་ན་ཁང་པའི་ནང་མཁའ་དབུགས་གཙང་མ་ཡོང་།'],
+                    ['སྒོ་མོ', 'ཁང་པར་འཛུལ་བ་དང་ཕྱིར་འཐོན་སའི་སྒོ།', '🚪 སྒོ་མོ།', 'ཁང་པར་འཛུལ་སྐབས་སྒོ་རྡུང་དགོས།'],
+                    ['མེ་ལོང་', 'རང་གི་གདོང་དང་གཟུགས་བརྙན་མཐོང་བྱེད།', '🪞 མེ་ལོང་།', 'མེ་ལོང་ནང་དུ་རང་གི་གཟུགས་བརྙན་གསལ་པོར་མཐོང་།'],
+                    ['གདུགས', 'ཆར་པ་དང་ཉི་འོད་འགོག་བྱེད་ཀྱི་ཡོ་བྱད།', '☂️ གདུགས།', 'ཆར་པ་འབབ་སྐབས་གདུགས་ཕུབ་ན་གོས་མི་རློན།'],
+                    ['ལྷམ', 'རྐང་པར་གྱོན་རྒྱུའི་ཆ་ལག', '👞 ལྷམ།', 'ཕྱི་རོལ་དུ་འགྲོ་སྐབས་ལྷམ་གྱོན་དགོས།'],
+                    ['ཞྭ་མོ', 'མགོ་བོར་གྱོན་རྒྱུའི་རྒྱན་ཆའམ་དྲོད་ཆས།', '🧢 ཞྭ་མོ།', 'ཉི་འོད་ཚ་བའམ་གྲང་བའི་སྐབས་ཞྭ་མོ་གྱོན།'],
+                    ['འོ་མ', 'བ་ཕྱུགས་དང་འབྲི་ལས་བྱུང་བའི་བཏུང་བ་དཀར་པོ།', '🥛 འོ་མ།', 'འོ་མ་འཐུང་ན་ལུས་སྟོབས་རྒྱས་ཤིང་རུས་པ་སྲ་བར་འགྱུར།'],
+                    ['མར', 'འོ་མ་བསྲུབས་ནས་བྱུང་བའི་བཅུད་ཅན་ཟས།', '🧈 མར།', 'བོད་ཇའི་ནང་དུ་མར་དང་ཚྭ་བཏབ་ནས་བསྲུབས་ན་བོད་ཇ་འགྲུབ།'],
+                    ['ཤིང་ཏོག', 'ཀུ་ཤུ་དང་ཁམ་བུ་སོགས་མངར་མོའི་ཟས།', '🍎 ཤིང་ཏོག', 'ཤིང་ཏོག་ཟོས་ན་ལུས་ལ་འཚོ་བཅུད་མང་པོ་ཐོབ།'],
+                    ['སྔོ་ཚལ', 'ལོ་མ་དང་རྩ་བ་ཟ་རུང་བའི་སྐྱེ་དངོས།', '🥬 སྔོ་ཚལ།', 'སྔོ་ཚལ་མང་པོ་ཟོས་ན་ལུས་ཁམས་བདེ་ཐང་ཡོང་།'],
+                    ['གྲོགས་པོ', 'ཕན་ཚུན་མཛའ་བརྩེ་ལྡན་པའི་བཤེས་གཉེན།', '🤝 གྲོགས་པོ།', 'གྲོགས་པོ་བཟང་པོས་ཕན་ཚུན་ལ་རོགས་རམ་བྱེད།'],
+                    ['བྱམས་བརྩེ', 'སེམས་ཅན་གཞན་ལ་ཕན་འདོགས་པའི་བརྩེ་སེམས།', '❤️ བྱམས་བརྩེ།', 'བྱམས་བརྩེ་དང་སྙིང་རྗེ་ནི་མིའི་ཡོན་ཏན་མཆོག་ཡིན།']
+                ].map(([word, def, sub, exp]) => {
+                    const others = ['རི་བོའི་རྡོ་བ།','ནམ་མཁའི་སྤྲིན་པ།','ཆུ་ནང་གི་ཉ་མོ།','དགུན་ཁའི་ཁ་བ།','ལྕགས་ཀྱི་ཡོ་བྱད།','ཤོག་བུའི་དེབ།'].filter(x => x !== def).slice(0, 3);
+                    return ['རྒྱུན་སྤྱོད་ཐ་སྙད།', `「${word}」ཞེས་པའི་གོ་དོན་གང་ཡིན་ནམ།`, sub, [def, ...others], exp];
+                }))
+            ],
+            intermediate: [
+                ...([
+                    ['ཟ་མ་ཟ་བ', 'ཞལ་ལག་མཆོད་པ།', '「ཟ་མ」ལ་ཞེ་སར་「ཞལ་ལག」དང་「ཟ་བ」ལ་「མཆོད་པ」ཞེས་བརྗོད།'],
+                    ['མིག', 'སྤྱན།', 'མིག་ལ་「སྤྱན」དང་། ཁ་ལ་「ཞལ」། མགོ་ལ་「དབུ」ཞེས་བརྗོད།'],
+                    ['གཉིད་ཉལ་བ', 'གཟིམ་པ།', 'གཉིད་ཉལ་བ་ལ་ཞེ་སར་「གཟིམ་པ」ཞེས་བརྗོད།'],
+                    ['ཁྱིམ་དང་སྡོད་གནས', 'གཟིམ་ཤག', 'བཞུགས་གནས་སམ་ཁྱིམ་ལ་ཞེ་སར་「གཟིམ་ཤག」ཅེས་བརྗོད།'],
+                    ['ལག་པ', 'ཕྱག', 'ལག་པ་ལ་ཞེ་སར་「ཕྱག」དང་རྐང་པ་ལ་「ཞབས」ཞེས་བརྗོད།'],
+                    ['རྐང་པ', 'ཞབས།', 'རྐང་པ་ལ་ཞེ་སར་「ཞབས」དང་ལྷམ་ལ་「ཞབས་ལྷམ」ཞེས་བརྗོད།'],
+                    ['མགོ་བོ', 'དབུ།', 'མགོ་བོ་ལ་ཞེ་སར་「དབུ」དང་སྐྲ་ལ་「དབུ་སྐྲ」ཞེས་བརྗོད།'],
+                    ['ཁ་དང་གདོང་', 'ཞལ།', 'ཁ་དང་གདོང་ལ་ཞེ་སར་「ཞལ」ཞེས་བརྗོད།'],
+                    ['རྣ་བ', 'སྙན།', 'རྣ་བ་ལ་ཞེ་སར་「སྙན」དང་ཉན་པ་ལ་「གསན་པ」ཞེས་བརྗོད།'],
+                    ['སྣ་ཁུང་', 'ཤངས།', 'སྣ་ལ་ཞེ་སར་「ཤངས」ཞེས་བརྗོད།'],
+                    ['ལུས་པོ', 'སྐུ་གཟུགས།', 'ལུས་པོ་ལ་ཞེ་སར་「སྐུ་གཟུགས」ཞེས་བརྗོད།'],
+                    ['སེམས', 'ཐུགས།', 'སེམས་ལ་ཞེ་སར་「ཐུགས」དང་བསམ་བློ་ལ་「ཐུགས་བསམ」ཞེས་བརྗོད།'],
+                    ['སྐད་ཆ་བཤད་པ', 'བཀའ་མོལ་གནང་བ།', 'སྐད་ཆ་བཤད་པ་ལ་ཞེ་སར་「བཀའ་མོལ་གནང་བ」འམ་「གསུང་བ」ཞེས་བརྗོད།'],
+                    ['དེབ་དང་ཡི་གེ', 'ཕྱག་དཔེ།', 'དཔེ་དེབ་ལ་ཞེ་སར་「ཕྱག་དཔེ」ཞེས་བརྗོད།'],
+                    ['སྨྱུ་གུ', 'ཕྱག་སྨྱུག', 'སྨྱུ་གུ་ལ་ཞེ་སར་「ཕྱག་སྨྱུག」ཅེས་བརྗོད།'],
+                    ['ཇ་འཐུང་བ', 'གསོལ་ཇ་མཆོད་པ།', 'ཇ་ལ་「གསོལ་ཇ」དང་འཐུང་བ་ལ་「མཆོད་པ」ཞེས་བརྗོད།'],
+                    ['ནད་ན་བ', 'སྐུ་བསྙུང་བ།', 'ནད་ན་བ་ལ་ཞེ་སར་「སྐུ་བསྙུང་བ」ཞེས་བརྗོད།'],
+                    ['སྨན', 'གསོལ་སྨན།', 'སྨན་ལ་ཞེ་སར་「གསོལ་སྨན」ཞེས་བརྗོད།'],
+                    ['ཡར་ལངས་པ', 'བཞེངས་པ།', 'ཡར་ལངས་པ་ལ་ཞེ་སར་「བཞེངས་པ」ཞེས་བརྗོད།'],
+                    ['མར་སྡོད་པ', 'བཞུགས་པ།', 'སྡོད་པ་ལ་ཞེ་སར་「བཞུགས་པ」ཞེས་བརྗོད།'],
+                    ['འགྲོ་བ་དང་ཡོང་བ', 'ཕེབས་པ།', 'འགྲོ་བ་དང་ཡོང་བ་གཉིས་ཀར་ཞེ་སར་「ཕེབས་པ」ཞེས་བརྗོད།'],
+                    ['ལྟ་བ', 'གཟིགས་པ།', 'མིག་གིས་ལྟ་བ་ལ་ཞེ་སར་「གཟིགས་པ」ཞེས་བརྗོད།'],
+                    ['ཉན་པ', 'གསན་པ།', 'རྣ་བས་ཉན་པ་ལ་ཞེ་སར་「གསན་པ」ཞེས་བརྗོད།'],
+                    ['ཤེས་པ', 'མཁྱེན་པ།', 'ཤེས་པ་ལ་ཞེ་སར་「མཁྱེན་པ」ཞེས་བརྗོད།'],
+                    ['དགའ་པོ་བྱེད་པ', 'ཐུགས་མཉེས་པ།', 'དགའ་བ་ལ་ཞེ་སར་「ཐུགས་མཉེས་པ」ཞེས་བརྗོད།'],
+                    ['ཁོང་ཁྲོ་ཟ་བ', 'ཐུགས་ཁྲོ་བ།', 'ཁོང་ཁྲོ་ཟ་བ་ལ་ཞེ་སར་「ཐུགས་ཁྲོ་བ」ཞེས་བརྗོད།'],
+                    ['སྟེར་བ', 'གནང་བ།', 'གཞན་ལ་སྟེར་བ་ལ་ཞེ་སར་「གནང་བ」ཞེས་བརྗོད།'],
+                    ['ལེན་པ', 'བཞེས་པ།', 'ལེན་པ་ལ་ཞེ་སར་「བཞེས་པ」ཞེས་བརྗོད།'],
+                    ['མིང་', 'མཚན།', 'མིང་ལ་ཞེ་སར་「མཚན」ཞེས་བརྗོད།'],
+                    ['ལོ་ན་', 'དགུང་ལོ།', 'ལོ་ན་ལ་ཞེ་སར་「དགུང་ལོ」ཞེས་བརྗོད།']
+                ].map(([plain, hon, exp]) => {
+                    const pool = ['གཟིམ་པ།','ཕེབས་པ།','བཞུགས་པ།','སྤྱན།','ཞལ།','དབུ།','ཕྱག','ཞབས།','ཐུགས།','མཚན།','གནང་བ།','མཁྱེན་པ།'].filter(x => x !== hon).slice(0, 3);
+                    return ['ཞེ་སའི་ཐ་སྙད།', `ཕལ་སྐད་ཀྱི་「${plain}」ཞེས་པའི་ཞེ་ས་གང་ཡིན་ནམ།`, `${plain} → ཞེ་ས།`, [hon, ...pool], exp];
+                })),
+                ...([
+                    ['བརྩོན་འགྲུས', 'དགེ་བ་དང་ཡོན་ཏན་ལ་སྤྲོ་བས་འབད་པ།', '「བརྩོན་འགྲུས」ནི་ལེགས་པའི་བྱ་བ་ལ་སྤྲོ་བས་འབད་བརྩོན་བྱེད་པའི་དོན་ཡིན།'],
+                    ['བཟོད་པ', 'གནོད་པ་དང་སྡུག་བསྔལ་ལ་མི་འཁྲུག་པར་དང་ལེན་བྱེད་པ།', '「བཟོད་པ」ནི་ཁོང་ཁྲོ་མི་ཟ་བར་བརྟན་པོར་གནས་པའི་ཡོན་ཏན་ཡིན།'],
+                    ['སྙིང་རྗེ', 'སེམས་ཅན་སྡུག་བསྔལ་དང་བྲལ་བར་འདོད་པའི་བློ།', '「སྙིང་རྗེ」ནི་གཞན་གྱི་སྡུག་བསྔལ་མཐོང་སྐབས་སེལ་འདོད་ཀྱི་བརྩེ་སེམས་ཡིན།'],
+                    ['དྲང་པོ', 'གཡོ་སྒྱུ་མེད་པར་བདེན་པའི་ལམ་དུ་གནས་པ།', '「དྲང་པོ」ནི་ཕྱོགས་རིས་དང་གཡོ་སྒྱུ་མེད་པའི་སྤྱོད་པ་བཟང་པོ་ཡིན།'],
+                    ['མཐུན་སྒྲིལ', 'ཕན་ཚུན་སེམས་མཐུན་ཞིང་རྡོག་རྩ་གཅིག་ཏུ་སྒྲིལ་བ།', '「མཐུན་སྒྲིལ」ནི་ཚང་མ་ཕན་ཚུན་རོགས་རེས་དང་མཐུན་པོར་གནས་པ་ཡིན།'],
+                    ['ཡ་རབས', 'ཀུན་སྤྱོད་བཟང་ཞིང་རྒན་བཀུར་གཞོན་བྱམས་ལྡན་པ།', '「ཡ་རབས」ནི་བཟང་པོའི་ལུགས་སྲོལ་དང་ཀུན་སྤྱོད་ལྡན་པའི་མི་ལ་ཟེར།'],
+                    ['བཀའ་དྲིན', 'གཞན་གྱིས་རང་ལ་ཕན་བཏགས་པའི་དྲིན་ཆེན།', 'ཕ་མ་དང་དགེ་རྒན་གྱི་བཀའ་དྲིན་ནམ་ཡང་བརྗེད་མི་རུང་།'],
+                    ['རིག་གནས', 'བཟོ་གསོ་སྒྲ་ཚད་ནང་དོན་སོགས་ཤེས་བྱའི་གནས།', 'བོད་ཀྱི་རིག་གནས་ཆེ་བ་ལྔ་དང་ཆུང་བ་ལྔ་ནི་ཤེས་བྱའི་གཏེར་མཛོད་ཡིན།'],
+                    ['ལོ་རྒྱུས', 'འདས་པའི་དུས་ཀྱི་བྱུང་བ་དངོས་བཀོད་པའི་ཡིག་ཆ།', 'ལོ་རྒྱུས་ལ་སྦྱངས་ན་འདས་པའི་ཉམས་མྱོང་ལས་བླང་དོར་ཤེས་ཐུབ།'],
+                    ['ཁོར་ཡུག', 'རང་བྱུང་ཁམས་ཀྱི་རི་ཆུ་ནགས་གསུམ་དང་མཁའ་དབུགས།', 'རང་བྱུང་ཁོར་ཡུག་སྲུང་སྐྱོང་བྱེད་རྒྱུ་ནི་ཚང་མའི་འགན་འཁྲི་ཡིན།'],
+                    ['དམིགས་ཡུལ', 'མ་འོངས་པར་འགྲུབ་པར་འདོད་པའི་ཕུགས་བསམ།', 'དམིགས་ཡུལ་བརྟན་པོ་ཡོད་ན་སློབ་སྦྱོང་ལ་གྲུབ་འབྲས་ཐོབ།'],
+                    ['ཉམས་མྱོང་', 'ལག་ལེན་དངོས་ཀྱི་ཐོག་ནས་ཐོབ་པའི་ཤེས་རྟོགས།', 'ཉམས་མྱོང་མང་པོ་བསགས་ན་བྱ་བ་གང་ཡང་མཁས་པར་འགྱུར།'],
+                    ['གསར་གཏོད', 'སྔར་མེད་པའི་ལེགས་ཆ་དང་ཐབས་ལམ་གསར་པ་འཚོལ་བ།', 'ཤེས་རབ་དང་གསར་གཏོད་ཀྱིས་སྤྱི་ཚོགས་ཡར་རྒྱས་གཏོང་ཐུབ།'],
+                    ['གུས་ཞབས', 'རྒན་པ་དང་ཡོན་ཏན་ཅན་ལ་བརྩི་བཀུར་ཞུ་བ།', 'གུས་ཞབས་དང་ཞེ་ས་ནི་བོད་མིའི་སྲོལ་རྒྱུན་བཟང་པོ་ཡིན།'],
+                    ['བློ་གྲོས', 'དོན་གྱི་གནད་རྣམས་མྱུར་དུ་རྟོགས་པའི་ཤེས་རབ།', 'དཔེ་ཀློག་མང་པོ་བྱས་ན་བློ་གྲོས་ཀྱི་སྒོ་འབྱེད་ཐུབ།'],
+                    ['བདེན་པ', 'དངོས་ཡོད་གནས་ཚུལ་དང་མཐུན་པའི་གཏམ།', 'བདེན་པ་བཤད་ན་ཀུན་གྱིས་ཡིད་ཆེས་བྱེད།'],
+                    ['ཕན་སེམས', 'གཞན་ལ་བདེ་སྐྱིད་འབྱུང་བར་འདོད་པའི་བསམ་པ།', 'ཕན་སེམས་བཟང་པོ་ཡོད་ན་རང་གཞན་གཉིས་ཀ་བདེ་བར་འགྱུར།'],
+                    ['སྤོབས་པ', 'དཀའ་ངལ་ལ་མི་འཇིགས་པའི་སེམས་ཤུགས།', 'སྤོབས་པ་ཆེན་པོས་སློབ་སྦྱོང་བྱས་ན་དཀའ་གནད་ཀུན་སེལ།'],
+                    ['དུས་ཚོད་དམ་འཛིན', 'དུས་ཚོད་ཆུད་ཟོས་སུ་མི་གཏོང་བར་བེད་སྤྱོད་གཏོང་བ།', 'དུས་ཚོད་ནི་གསེར་ལས་དཀོན་པས་དམ་འཛིན་བྱེད་དགོས།'],
+                    ['རང་ཚུགས', 'གཞན་གྱི་རྗེས་སུ་མི་འབྲང་བར་རང་གི་ལྟ་བ་བརྟན་པོར་འཛིན་པ།', 'རང་ཚུགས་ཐུབ་པའི་མི་ལ་ཀུན་གྱིས་བརྩི་མཐོང་བྱེད།']
+                ].map(([word, def, exp]) => {
+                    const others = ['ལས་ཀ་བྱེད་པར་སྒྱིད་ལུག་པ།','གཞན་ལ་ཕྲག་དོག་བྱེད་པ།','དོན་མེད་པར་ཁོང་ཁྲོ་ཟ་བ།','གཉིད་དང་རྨུགས་པའི་ངང་ཚུལ།'].filter(x => x !== def).slice(0, 3);
+                    return ['རྩོམ་རིག་ཐ་སྙད།', `「${word}」ཞེས་པའི་གོ་དོན་གང་ཡིན་ནམ།`, word, [def, ...others], exp];
+                }))
+            ],
+            advanced: [
+                ...([
+                    ['ཉི་མ', 'རྟ་བདུན་དབང་པོ།', 'ཉི་མ་ལ་「རྟ་བདུན་དབང་པོ」དང་「ཉིན་བྱེད」ཅེས་བརྗོད།'],
+                    ['ཟླ་བ', 'རི་བོང་འཛིན་པ།', 'ཟླ་བ་ལ་མངོན་བརྗོད་དུ་「རི་བོང་འཛིན་པ」དང་「མཚན་བྱེད」ཅེས་བརྗོད།'],
+                    ['མེ་ཏོག་པདྨ', 'འདམ་སྐྱེས།', 'འདམ་ལས་སྐྱེས་ཀྱང་འདམ་གྱིས་མ་གོས་པས་པདྨ་ལ་「འདམ་སྐྱེས」ཞེས་བརྗོད།'],
+                    ['རྒྱ་མཚོ', 'ཆུ་གཏེར།', 'ཆུ་ཐམས་ཅད་འདུ་བའི་གཏེར་ཡིན་པས་རྒྱ་མཚོ་ལ་「ཆུ་གཏེར」ཞེས་བརྗོད།'],
+                    ['རླུང་', 'དྲི་བཞོན།', 'མེ་ཏོག་གི་དྲི་བསུང་འཁྱེར་བས་རླུང་ལ་「དྲི་བཞོན」ཞེས་བརྗོད།'],
+                    ['སྦྲང་མ', 'བུང་བ།', 'མེ་ཏོག་གི་བཅུད་འཐུང་བའི་སྦྲང་མ་ལ་「བུང་བ」འམ་「རྐང་དྲུག་པ」ཞེས་བརྗོད།'],
+                    ['རི་བོ', 'ས་འཛིན།', 'ས་གཞི་བརྟན་པོར་འཛིན་པས་རི་ལ་「ས་འཛིན」ཞེས་བརྗོད།'],
+                    ['ཤིང་སྡོང་', 'རྐང་འཐུང་།', 'རྩ་བའམ་རྐང་པས་ཆུ་འཐུང་བས་ཤིང་ལ་「རྐང་འཐུང」ཞེས་བརྗོད།'],
+                    ['ནམ་མཁའ', 'མཁའ་དབྱིངས།', 'ནམ་མཁའ་ལ་「མཁའ་དབྱིངས」སམ་「བར་སྣང」ཞེས་བརྗོད།'],
+                    ['མེ', 'བྱིན་ཟ།', 'མེ་ལ་མངོན་བརྗོད་དུ་「བྱིན་ཟ」དང་「ནོར་འཛིན་སྲས」ཞེས་བརྗོད།'],
+                    ['ཆུ', 'རླན་བྱེད།', 'ཆུ་ལ་མངོན་བརྗོད་དུ་「རླན་བྱེད」དང་「འཚོ་བྱེད」ཅེས་བརྗོད།'],
+                    ['ས་གཞི', 'ནོར་འཛིན།', 'རིན་པོ་ཆེའི་ནོར་ཀུན་འཛིན་པས་ས་གཞི་ལ་「ནོར་འཛིན」ཞེས་བརྗོད།'],
+                    ['གླང་པོ་ཆེ', 'སྣ་ཞགས་ཅན།', 'སྣ་ཞགས་རིང་པོ་ཡོད་པས་གླང་པོ་ཆེ་ལ་「སྣ་ཞགས་ཅན」ཞེས་བརྗོད།'],
+                    ['རྨ་བྱ', 'མགྲིན་སྔོན།', 'མགྲིན་པ་སྔོན་པོ་ཡོད་པས་རྨ་བྱ་ལ་「མགྲིན་སྔོན」ཞེས་བརྗོད།'],
+                    ['སེང་གེ', 'རི་དྭགས་རྒྱལ་པོ།', 'སེང་གེ་ལ་མངོན་བརྗོད་དུ་「རི་དྭགས་རྒྱལ་པོ」དང་「གདོང་ལྔ་པ」ཞེས་བརྗོད།'],
+                    ['སྦྲུལ', 'ལྟོ་འགྲོ', 'ལྟོ་བས་ས་ལ་འགྲོ་བས་སྦྲུལ་ལ་「ལྟོ་འགྲོ」ཞེས་བརྗོད།'],
+                    ['ཉ་མོ', 'ཆུ་གནས།', 'ཉ་ལ་མངོན་བརྗོད་དུ་「ཆུ་གནས」དང་「མིག་མི་འཛུམ」ཞེས་བརྗོད།'],
+                    ['སྤྲིན་པ', 'ཆུ་འཛིན།', 'ཆར་ཆུ་འཛིན་པས་སྤྲིན་པ་ལ་「ཆུ་འཛིན」ཞེས་བརྗོད།'],
+                    ['འབྲུག་སྒྲ', 'སྤྲིན་གྱི་རྔ་སྒྲ།', 'འབྲུག་སྒྲ་ལ་མངོན་བརྗོད་དུ་「སྤྲིན་གྱི་རྔ་སྒྲ」ཞེས་བརྗོད།'],
+                    ['གློག་འོད', 'སྤྲིན་གྱི་སྒྲོན་མེ།', 'གློག་ལ་མངོན་བརྗོད་དུ་「སྤྲིན་གྱི་སྒྲོན་མེ」ཞེས་བརྗོད།'],
+                    ['མཁས་པ', 'ཤེས་ལྡན།', 'མཁས་པ་ལ་མངོན་བརྗོད་དུ་「ཤེས་ལྡན」དང་「བློ་གྲོས་ཅན」ཞེས་བརྗོད།'],
+                    ['དགེ་རྒན', 'སློབ་དཔོན།', 'དགེ་རྒན་ལ་「སློབ་དཔོན」དང་「བཤེས་གཉེན」ཞེས་བརྗོད།'],
+                    ['སློབ་མ', 'ཉེ་གནས།', 'སློབ་མ་ལ་མངོན་བརྗོད་དུ་「ཉེ་གནས」དང་「སློབ་བུ」ཞེས་བརྗོད།'],
+                    ['རྒྱལ་པོ', 'ས་སྐྱོང་།', 'རྒྱལ་པོ་ལ་མངོན་བརྗོད་དུ་「ས་སྐྱོང」དང་「མི་དབང」ཞེས་བརྗོད།'],
+                    ['བློན་པོ', 'མདུན་ན་འདོན།', 'བློན་པོ་ལ་མངོན་བརྗོད་དུ་「མདུན་ན་འདོན」ཞེས་བརྗོད།'],
+                    ['སྨན་པ', 'འཚོ་བྱེད།', 'སྲོག་འཚོ་བར་བྱེད་པས་སྨན་པ་ལ་「འཚོ་བྱེད」ཅེས་བརྗོད།'],
+                    ['དཔའ་བོ', 'གཡུལ་རྒྱལ།', 'དཔའ་བོ་ལ་མངོན་བརྗོད་དུ་「གཡུལ་རྒྱལ」ཞེས་བརྗོད།'],
+                    ['དགྲ་བོ', 'ཕས་རྒོལ།', 'དགྲ་བོ་ལ་མངོན་བརྗོད་དུ་「ཕས་རྒོལ」ཞེས་བརྗོད།'],
+                    ['མིག', 'འདྲེན་བྱེད།', 'མིག་ལ་མངོན་བརྗོད་དུ་「འདྲེན་བྱེད」ཅེས་བརྗོད།'],
+                    ['རྣ་བ', 'ཐོས་འཛིན།', 'རྣ་བ་ལ་མངོན་བརྗོད་དུ་「ཐོས་འཛིན」ཞེས་བརྗོད།']
+                ].map(([plain, syn, exp]) => {
+                    const pool = ['རྟ་བདུན་དབང་པོ།','རི་བོང་འཛིན་པ།','འདམ་སྐྱེས།','ཆུ་གཏེར།','དྲི་བཞོན།','ས་འཛིན།','རྐང་འཐུང་།','ནོར་འཛིན།','ཆུ་འཛིན།','འཚོ་བྱེད།'].filter(x => x !== syn).slice(0, 3);
+                    return ['མངོན་བརྗོད།', `མངོན་བརྗོད་ལས་「${plain}」ཡི་མིང་གི་རྣམ་གྲངས་གང་ཡིན་ནམ།`, `མངོན་བརྗོད། → ${plain}`, [syn, ...pool], exp];
+                })),
+                ...([
+                    ['སླད་དུ', 'ཆེད་དུ་འམ་དོན་དུ།', 'བརྡ་རྙིང་གི་「སླད་དུ」ནི་དེང་སང་གི་「ཆེད་དུ」ཞེས་པའི་དོན་ཡིན།'],
+                    ['སླར་ཡང་', 'ཡང་བསྐྱར་རམ་སྐྱར་དུ།', 'བརྡ་རྙིང་གི་「སླར་ཡང」ནི་「ཡང་བསྐྱར」ཞེས་པའི་དོན་ཡིན།'],
+                    ['གདོད་ནས', 'ཐོག་མ་ཉིད་ནས།', '「གདོད་ནས」ཞེས་པ་ནི་ཐོག་མའམ་རང་བཞིན་ཉིད་ནས་ཞེས་པའི་དོན་ཡིན།'],
+                    ['དེང་སང་', 'ད་ལྟའི་དུས་འདིར།', '「དེང་སང」ནི་ད་ལྟའི་དུས་སྐབས་ལ་ཟེར།'],
+                    ['སྔོན་ཚེ', 'སྔ་མོའི་དུས་སུ།', '「སྔོན་ཚེ」ནི་འདས་པའི་དུས་སྔ་མོ་ལ་ཟེར།'],
+                    ['ཕྱིས་སུ', 'རྗེས་སུ་འམ་མ་འོངས་པར།', '「ཕྱིས་སུ」ནི་རྗེས་མའི་དུས་སུ་ཞེས་པའི་དོན་ཡིན།'],
+                    ['ཀུན་ནས', 'ཕྱོགས་ཐམས་ཅད་ནས།', '「ཀུན་ནས」ནི་ཕྱོགས་ཡོངས་སམ་ཐམས་ཅད་ནས་ཞེས་པའི་དོན་ཡིན།'],
+                    ['རབ་ཏུ', 'ཤིན་ཏུ་འམ་མཆོག་ཏུ།', '「རབ་ཏུ」ནི་ཚད་མཐོ་བ་དང་ཤིན་ཏུ་ཞེས་པའི་དོན་ཡིན།'],
+                    ['མྱུར་དུ', 'མགྱོགས་པོར།', '「མྱུར་དུ」ནི་འཕྲལ་དུ་འམ་མགྱོགས་པོར་ཞེས་པའི་དོན་ཡིན།'],
+                    ['དལ་བུར', 'ག་ལེར་རམ་བྲེལ་བ་མེད་པར།', '「དལ་བུར」ནི་ཞི་ཞིང་དལ་བའི་ངང་ནས་ཞེས་པའི་དོན་ཡིན།'],
+                    ['བླང་དོར', 'བླང་བྱའི་དགེ་བ་དང་དོར་བྱའི་སྐྱོན།', 'ལེགས་པ་དང་ལེན་བྱེད་པ་དང་ཉེས་པ་སྤོང་བ་ལ་「བླང་དོར」ཟེར།'],
+                    ['ཐོས་བསམ', 'དཔེ་ཆ་ཉན་པ་དང་དོན་ལ་བསམ་བློ་གཏོང་བ།', 'ཐོས་བསམ་སྒོམ་གསུམ་ནི་ཤེས་རབ་སྐྱེད་པའི་རིམ་པ་གསུམ་ཡིན།'],
+                    ['དྲན་ཤེས', 'དགེ་བ་མི་བརྗེད་པའི་དྲན་པ་དང་རང་སེམས་བརྟག་པའི་ཤེས་བཞིན།', 'དྲན་པ་དང་ཤེས་བཞིན་གཉིས་ལ་བསྡུས་ནས་「དྲན་ཤེས」ཟེར།'],
+                    ['ལེགས་བཤད', 'དོན་ཟབ་ཅིང་ཚིག་སྙན་པའི་བསླབ་བྱ།', 'ས་སྐྱ་ལེགས་བཤད་ལྟ་བུ་ལེགས་པར་བཤད་པའི་གསུང་ལ་ཟེར།'],
+                    ['གདམས་ངག', 'ཉམས་མྱོང་ལས་བྱུང་བའི་མན་ངག་གམ་བསླབ་བྱ།', 'བླ་མ་དང་མཁས་པས་བསྩལ་བའི་ལམ་སྟོན་ལ་「གདམས་ངག」ཟེར།'],
+                    ['མཛད་རྗེས', 'སྤྱི་ཚོགས་དང་འགྲོ་བར་ཕན་པའི་བྱ་བ་རླབས་ཆེན།', 'མེས་པོ་དམ་པ་རྣམས་ཀྱི་མཛད་རྗེས་ལ་རྗེས་དྲན་ཞུ་དགོས།'],
+                    ['ཕུགས་བསམ', 'རྒྱང་རིང་གི་དམིགས་ཡུལ་བཟང་པོ།', 'གཞོན་ནུ་རྣམས་ལ་ཕུགས་བསམ་བཟང་པོ་དང་སྙིང་སྟོབས་དགོས།'],
+                    ['བརྟན་བརླིང་', 'གཡོ་འགུལ་མེད་པར་བརྟན་པོར་གནས་པ།', 'བློ་གྲོས་བརྟན་བརླིང་ལྡན་ན་དཀའ་ངལ་གྱིས་མི་འགྱུར།'],
+                    ['ཡངས་པ', 'རྒྱ་ཆེ་ཞིང་གུ་ཡངས་པ།', 'ཤེས་རྒྱ་ཡངས་པ་ནི་མཐོང་ཐོས་མང་བའི་ཡོན་ཏན་ཡིན།'],
+                    ['ཟབ་མོ', 'གཏིང་ཟབ་ཅིང་རྟོགས་དཀའ་བའི་གནས་ལུགས།', 'ནང་དོན་རིག་པའི་གཞུང་ལུགས་ནི་གཏིང་ཟབ་ཅིང་རྒྱ་ཆེ།']
+                ].map(([term, def, exp]) => {
+                    const others = ['མགྱོགས་པོར།','ཕྱིར་ལོག་པ།','རྩ་བ་ནས།','གཉིད་ཉལ་བ།','ཁོང་ཁྲོ་ཟ་བ།'].filter(x => x !== def).slice(0, 3);
+                    return ['བརྡ་རྙིང་དང་བརྡ་དོན།', `「${term}」ཞེས་པའི་དོན་གང་ཡིན་ནམ།`, term, [def, ...others], exp];
+                }))
+            ]
+        };
+
+        // MODE 3: Orthography & Spelling Contest (50 per level = 150)
+        // Format: [category, prompt, subprompt, optionsArray (index 0 is correct), explanation]
+        const SPELLING_RAW = {
+            beginner: [
+                ['བྱ་རྒོད།', ['བྱ་རྒོད།','བྱ་དགོད།','བྱ་མགོད།','བྱ་འགོད།'], '🦅 ནམ་མཁའི་བྱ་རྒྱལ།', 'བྱ་རྒྱལ་རྒོད་པོ་ལ་ར་མགོ་ཅན་གྱི་「བྱ་རྒོད」ཅེས་འབྲི་དགོས།'],
+                ['བཀྲ་ཤིས་བདེ་ལེགས།', ['བཀྲ་ཤིས་བདེ་ལེགས།','བཀྲ་ཤིས་སྡེ་ལེགས།','དཀྲ་ཤིས་བདེ་ལེགས།','བཀྲ་ཤིས་བདེ་ལེག'], '🙏 འཚམས་འདྲི།', 'བ་འཕུལ་「བཀྲ」དང་བ་འཕུལ་「བདེ」། ས་ཡང་འཇུག་ཅན་གྱི་「ལེགས」བཅས་འབྲི་དགོས།'],
+                ['དྲིན་ཆེན།', ['དྲིན་ཆེན།','གྲིན་ཆེན།','བྲིན་ཆེན།','སྲིན་ཆེན།'], '👨‍👩‍👧 དྲིན་ཆེན་ཕ་མ།', 'བཀའ་དྲིན་ཆེ་བའི་དོན་ལ་ད་ལ་ར་བཏགས་པའི་「དྲིན་ཆེན」ཞེས་འབྲི།'],
+                ['སློབ་གྲྭ།', ['སློབ་གྲྭ།','སློབ་གྲ།','བསློབ་གྲྭ།','སློབ་དགྲ།'], '🏫 ཡོན་ཏན་སྦྱོང་ས།', 'ཡོན་ཏན་སྦྱོང་སའི་གནས་ལ་ཝ་ཟུར་ཅན་གྱི་「སློབ་གྲྭ」ཞེས་འབྲི་དགོས།'],
+                ['གངས་རི།', ['གངས་རི།','གང་རི།','དགངས་རི།','འགངས་རི།'], '🏔️ ཁ་བའི་རི་བོ།', 'ཁ་བ་ཆགས་པའི་རི་བོ་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「གངས་རི」ཞེས་འབྲི།'],
+                ['གྲོགས་པོ།', ['གྲོགས་པོ།','གྲོག་པོ།','དགྲོགས་པོ།','གྲོགས་བོ།'], '🤝 མཛའ་བཤེས།', 'མཛའ་བཤེས་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「གྲོགས་པོ」འབྲི་དགོས།'],
+                ['རྒྱ་མཚོ།', ['རྒྱ་མཚོ།','རྒྱ་ཚོ།','བརྒྱ་མཚོ།','སྒྱ་མཚོ།'], '🌊 ཆུ་གཏེར་ཆེན་པོ།', 'ཆུ་གཏེར་རྒྱ་མཚོ་ལ་མ་འཕུལ་ཅན་གྱི་「རྒྱ་མཚོ」ཞེས་འབྲི།'],
+                ['ནམ་མཁའ།', ['ནམ་མཁའ།','ནམ་ཁའ།','གནམ་མཁའ།','ནམ་འཁའ།'], '🌌 བར་སྣང་།', 'ནམ་མཁའ་ལ་མ་འཕུལ་དང་འ་རྗེས་འཇུག་ཅན་གྱི་「ནམ་མཁའ」ཞེས་འབྲི།'],
+                ['མེ་ཏོག', ['མེ་ཏོག','མེ་དོག','དམེ་ཏོག','མེ་ཏོགས།'], '🌸 མཛེས་པའི་མེ་ཏོག', 'རྩི་ཤིང་གི་མེ་ཏོག་ལ་「མེ་ཏོག」ཅེས་འབྲི།'],
+                ['རྩམ་པ།', ['རྩམ་པ།','བརྩམ་པ།','སྩམ་པ།','ཚམ་པ།'], '🥣 ནས་ཀྱི་རྩམ་པ།', 'བོད་ཀྱི་ཟས་རྩམ་པ་ལ་ར་མགོ་ཅན་གྱི་「རྩམ་པ」ཞེས་འབྲི།'],
+                ['སེང་གེ', ['སེང་གེ','སེངས་གེ','གསེང་གེ','བསེང་གེ'], '🦁 གངས་སེང་གེ', 'སེང་གེ་ལ་ས་ཡང་འཇུག་མེད་པར་「སེང་གེ」ཞེས་འབྲི།'],
+                ['འབྲུག་སྒྲ།', ['འབྲུག་སྒྲ།','བྲུག་སྒྲ།','འབྲུག་གྲ།','དབྲུག་སྒྲ།'], '🐉 ནམ་མཁའི་འབྲུག', 'འབྲུག་སྒྲ་ལ་འ་འཕུལ་「འབྲུག」དང་ས་མགོ་「སྒྲ」ཞེས་འབྲི།'],
+                ['སྟག་གཟིག', ['སྟག་གཟིག','རྟག་གཟིག','སྟག་ཟིག','བསྟག་གཟིག'], '🐅 གཅན་གཟན།', 'སྟག་དང་གཟིག་ལ་ས་མགོ་「སྟག」དང་ག་འཕུལ་「གཟིག」ཅེས་འབྲི།'],
+                ['སྤྲིན་པ།', ['སྤྲིན་པ།','དཔྲིན་པ།','སྦྲིན་པ།','བསྤྲིན་པ།'], '☁️ ནམ་མཁའི་སྤྲིན།', 'སྤྲིན་པ་ལ་ས་མགོ་པ་ལ་ར་བཏགས་པའི་「སྤྲིན་པ」ཞེས་འབྲི།'],
+                ['སྐར་མ།', ['སྐར་མ།','དཀར་མ།','བསྐར་མ།','རྐར་མ།'], '⭐ མཚན་མོའི་སྐར་མ།', 'ནམ་མཁའི་སྐར་མ་ལ་ས་མགོ་ཅན་གྱི་「སྐར་མ」ཞེས་འབྲི།'],
+                ['ཟླ་བ།', ['ཟླ་བ།','བཟླ་བ།','སླ་བ།','གཟླ་བ།'], '🌙 དཀར་གསལ་ཟླ་བ།', 'ནམ་མཁའི་ཟླ་བ་ལ་ཟ་ལ་ལ་བཏགས་པའི་「ཟླ་བ」ཞེས་འབྲི།'],
+                ['ཁ་བཏགས།', ['ཁ་བཏགས།','ཁ་རྟགས།','ཁ་སྟགས།','ཁ་གཏགས།'], '🧣 བཀྲ་ཤིས་ཁ་བཏགས།', 'གུས་ཞབས་མཚོན་བྱེད་ལ་བ་འཕུལ་ཅན་གྱི་「ཁ་བཏགས」ཞེས་འབྲི།'],
+                ['དགེ་རྒན།', ['དགེ་རྒན།','འགེ་རྒན།','དགེ་སྒན།','བགེ་རྒན།'], '👩‍🏫 སློབ་གྲྭའི་དགེ་རྒན།', 'དགེ་རྒན་ལ་ད་འཕུལ་「དགེ」དང་ར་མགོ་「རྒན」ཞེས་འབྲི།'],
+                ['སློབ་མ།', ['སློབ་མ།','བསློབ་མ།','རློབ་མ།','སློབས་མ།'], '🎒 སློབ་གྲྭའི་སློབ་མ།', 'ཡོན་ཏན་སྦྱོང་མཁན་ལ་「སློབ་མ」ཞེས་འབྲི།'],
+                ['དཔེ་དེབ།', ['དཔེ་དེབ།','སྤེ་དེབ།','དཔེ་འདེབ།','བཔེ་དེབ།'], '📚 ཀློག་རྒྱུའི་དཔེ་དེབ།', 'དཔེ་དེབ་ལ་ད་འཕུལ་「དཔེ」དང་「དེབ」ཅེས་འབྲི།'],
+                ['སྨྱུ་གུ', ['སྨྱུ་གུ','རྨྱུ་གུ','དམྱུ་གུ','བསྨྱུ་གུ'], '🖊️ ཡི་གེ་འབྲི་བྱེད།', 'སྨྱུ་གུ་ལ་ས་མགོ་མ་ལ་ཡ་བཏགས་པའི་「སྨྱུ་གུ」ཞེས་འབྲི།'],
+                ['ལྗང་ཁུ།', ['ལྗང་ཁུ།','རྗང་ཁུ།','འཇང་ཁུ།','ལྗངས་ཁུ།'], '🌿 རྩྭ་ཐང་གི་ཁ་དོག', 'ཁ་དོག་ལྗང་ཁུ་ལ་ལ་མགོ་ཅན་གྱི་「ལྗང་ཁུ」ཞེས་འབྲི།'],
+                ['དམར་པོ།', ['དམར་པོ།','སྨར་པོ།','རྨར་པོ།','འམར་པོ།'], '🔴 ཁ་དོག་དམར་པོ།', 'ཁ་དོག་དམར་པོ་ལ་ད་འཕུལ་ཅན་གྱི་「དམར་པོ」ཞེས་འབྲི།'],
+                ['སྔོན་པོ།', ['སྔོན་པོ།','རྔོན་པོ།','དངོན་པོ།','བསྔོན་པོ།'], '🔵 ནམ་མཁའི་ཁ་དོག', 'ཁ་དོག་སྔོན་པོ་ལ་ས་མགོ་ཅན་གྱི་「སྔོན་པོ」ཞེས་འབྲི།'],
+                ['དཀར་པོ།', ['དཀར་པོ།','སྐར་པོ།','བཀར་པོ།','རྐར་པོ།'], '⚪ ཁ་བའི་ཁ་དོག', 'ཁ་དོག་དཀར་པོ་ལ་ད་འཕུལ་ཅན་གྱི་「དཀར་པོ」ཞེས་འབྲི།'],
+                ['མགྱོགས་པོ།', ['མགྱོགས་པོ།','འགྱོགས་པོ།','མགྱོག་པོ།','རྒྱོགས་པོ།'], '⚡ མྱུར་པོ།', 'མགྱོགས་པོ་ལ་མ་འཕུལ་དང་ས་ཡང་འཇུག་ཅན་གྱི་「མགྱོགས་པོ」ཞེས་འབྲི།'],
+                ['སྙན་པོ།', ['སྙན་པོ།','རྙན་པོ།','བསྙན་པོ།','གཉན་པོ།'], '🎶 གླུ་དབྱངས་སྙན་པོ།', 'སྒྲ་སྙན་པོ་ལ་ས་མགོ་ཅན་གྱི་「སྙན་པོ」ཞེས་འབྲི།'],
+                ['མཛེས་པོ།', ['མཛེས་པོ།','འཛེས་པོ།','རྫེས་པོ།','བཛེས་པོ།'], '🌺 མེ་ཏོག་མཛེས་པོ།', 'ཡིད་དུ་འོང་བ་ལ་མ་འཕུལ་ཅན་གྱི་「མཛེས་པོ」ཞེས་འབྲི།'],
+                ['བདེ་ཐང་།', ['བདེ་ཐང་།','སྡེ་ཐང་།','ལྡེ་ཐང་།','རྡེ་ཐང་།'], '💪 ལུས་སེམས་བདེ་ཐང་།', 'ལུས་ཁམས་བདེ་བ་ལ་བ་འཕུལ་ཅན་གྱི་「བདེ་ཐང་」ཞེས་འབྲི།'],
+                ['འཛུམ་མདངས།', ['འཛུམ་མདངས།','མཛུམ་མདངས།','འཛུམ་དངས།','རྫུམ་མདངས།'], '😊 བཞིན་གྱི་འཛུམ་མདངས།', 'དགའ་བའི་འཛུམ་ལ་འ་འཕུལ་「འཛུམ」དང་མ་འཕུལ་「མདངས」འབྲི།'],
+                ['སྐད་ཆ།', ['སྐད་ཆ།','དཀད་ཆ།','བསྐད་ཆ།','རྐད་ཆ།'], '🗣️ གཏམ་གླེང་།', 'སྐད་ཆ་ལ་ས་མགོ་ཅན་གྱི་「སྐད་ཆ」ཞེས་འབྲི།'],
+                ['ལག་རྟགས།', ['ལག་རྟགས།','ལག་སྟགས།','ལག་བཏགས།','ལག་གཏགས།'], '🎁 མཛའ་བརྩེའི་ལེགས་སྐྱེས།', 'ལག་རྟགས་ལ་ར་མགོ་ཅན་གྱི་「ལག་རྟགས」ཞེས་འབྲི།'],
+                ['སྒྲུང་གཏམ།', ['སྒྲུང་གཏམ།','བསྒྲུང་གཏམ།','སྒྲུང་བཏམ།','དགྲུང་གཏམ།'], '📖 བྱིས་པའི་སྒྲུང་།', 'སྒྲུང་གཏམ་ལ་ས་མགོ་「སྒྲུང」དང་ག་འཕུལ་「གཏམ」འབྲི།'],
+                ['རྩེད་མོ།', ['རྩེད་མོ།','བརྩེད་མོ།','སྩེད་མོ།','ཚེད་མོ།'], '🎮 སྤྲོ་སྣང་ལྡན་པའི་རྩེད་མོ།', 'རྩེད་མོ་ལ་ར་མགོ་དང་ད་རྗེས་འཇུག་ཅན་གྱི་「རྩེད་མོ」ཞེས་འབྲི།'],
+                ['གླུ་དབྱངས།', ['གླུ་དབྱངས།','བླུ་དབྱངས།','གླུ་འབྱངས།','རླུ་དབྱངས།'], '🎵 སྙན་པའི་གླུ་དབྱངས།', 'གླུ་དབྱངས་ལ་ལ་བཏགས་「གླུ」དང་ད་འཕུལ་「དབྱངས」འབྲི།'],
+                ['ཞབས་བྲོ།', ['ཞབས་བྲོ།','ཞབ་བྲོ།','གཞབས་བྲོ།','ཞབས་དྲོ།'], '💃 དགའ་སྟོན་ཞབས་བྲོ།', 'ཞབས་བྲོ་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「ཞབས་བྲོ」ཞེས་འབྲི།'],
+                ['གཟའ་ཉི་མ།', ['གཟའ་ཉི་མ།','བཟའ་ཉི་མ།','ཟའ་ཉི་མ།','གཟའ་གཉི་མ།'], '☀️ གཟའ་འཁོར་གྱི་ཉིན་མོ།', 'གཟའ་འཁོར་གྱི་གཟའ་ལ་ག་འཕུལ་「གཟའ」ཞེས་འབྲི།'],
+                ['གཟའ་ཟླ་བ།', ['གཟའ་ཟླ་བ།','གཟའ་བཟླ་བ།','བཟའ་ཟླ་བ།','གཟའ་སླ་བ།'], '🌙 གཟའ་འཁོར་གྱི་ཉིན་མོ།', 'གཟའ་ཟླ་བ་ལ་ག་འཕུལ་「གཟའ」དང་「ཟླ་བ」འབྲི།'],
+                ['དཔྱིད་ཀ', ['དཔྱིད་ཀ','སྤྱིད་ཀ','དཔྱིད་ཁ།','བཔྱིད་ཀ'], '🌱 ལོ་གཅིག་གི་དུས་བཞི།', 'དཔྱིད་ཀ་ལ་ད་འཕུལ་དང་ད་རྗེས་འཇུག་ཅན་གྱི་「དཔྱིད་ཀ」ཞེས་འབྲི།'],
+                ['དབྱར་ཁ།', ['དབྱར་ཁ།','འབྱར་ཁ།','དབྱར་ཀ','གཡར་ཁ།'], '🌿 ལོ་གཅིག་གི་དུས་བཞི།', 'དབྱར་ཁ་ལ་ད་འཕུལ་བ་ལ་ཡ་བཏགས་པའི་「དབྱར་ཁ」ཞེས་འབྲི།'],
+                ['སྟོན་ཀ', ['སྟོན་ཀ','རྟོན་ཀ','སྟོན་ཁ།','བསྟོན་ཀ'], '🍂 ལོ་གཅིག་གི་དུས་བཞི།', 'སྟོན་ཀ་ལ་ས་མགོ་ཅན་གྱི་「སྟོན་ཀ」ཞེས་འབྲི།'],
+                ['དགུན་ཁ།', ['དགུན་ཁ།','འགུན་ཁ།','དགུན་ཀ','བགུན་ཁ།'], '❄️ ལོ་གཅིག་གི་དུས་བཞི།', 'དགུན་ཁ་ལ་ད་འཕུལ་ཅན་གྱི་「དགུན་ཁ」ཞེས་འབྲི།'],
+                ['མགྲོན་པོ།', ['མགྲོན་པོ།','འགྲོན་པོ།','བགྲོན་པོ།','དགྲོན་པོ།'], '🍵 སྐུ་མགྲོན།', 'སྐུ་མགྲོན་ལ་མ་འཕུལ་ཅན་གྱི་「མགྲོན་པོ」ཞེས་འབྲི།'],
+                ['འཁོར་ལོ།', ['འཁོར་ལོ།','མཁོར་ལོ།','འཁོར་རོ།','བཁོར་ལོ།'], '☸️ བཀྲ་ཤིས་འཁོར་ལོ།', 'འཁོར་ལོ་ལ་འ་འཕུལ་ཅན་གྱི་「འཁོར་ལོ」ཞེས་འབྲི།'],
+                ['རྒྱལ་མཚན།', ['རྒྱལ་མཚན།','རྒྱལ་ཚན།','བརྒྱལ་མཚན།','རྒྱལ་འཚན།'], '🚩 བཀྲ་ཤིས་རྟགས་བརྒྱད།', 'རྒྱལ་མཚན་ལ་མ་འཕུལ་ཅན་གྱི་「རྒྱལ་མཚན」ཞེས་འབྲི།'],
+                ['བུམ་པ།', ['བུམ་པ།','འབུམ་པ།','དབུམ་པ།','བུམས་པ།'], '🏺 བཀྲ་ཤིས་རྟགས་བརྒྱད།', 'གཏེར་གྱི་བུམ་པ་ལ་「བུམ་པ」ཞེས་འབྲི།'],
+                ['པདྨ།', ['པདྨ།','པད་མ།','དཔདྨ།','སྤདྨ།'], '🪷 མེ་ཏོག་པདྨ།', 'མེ་ཏོག་པདྨ་ལ་ད་ལ་མ་བཏགས་པའི་「པདྨ」ཞེས་འབྲི།'],
+                ['དུང་དཀར།', ['དུང་དཀར།','དུང་སྐར།','གདུང་དཀར།','དུངས་དཀར།'], '🐚 ཆོས་དུང་དཀར་པོ།', 'དུང་དཀར་ལ་「དུང་」དང་ད་འཕུལ་「དཀར」ཞེས་འབྲི།'],
+                ['གསེར་ཉ།', ['གསེར་ཉ།','བསེར་ཉ།','སེར་ཉ།','གསེར་གཉ།'], '🐠 བཀྲ་ཤིས་རྟགས་བརྒྱད།', 'རིན་པོ་ཆེ་གསེར་ལ་ག་འཕུལ་ཅན་གྱི་「གསེར་ཉ」ཞེས་འབྲི།'],
+                ['དཔལ་བེའུ།', ['དཔལ་བེའུ།','སྤལ་བེའུ།','དཔལ་འབེའུ།','བཔལ་བེའུ།'], '♾️ བཀྲ་ཤིས་རྟགས་བརྒྱད།', 'དཔལ་བེའུ་ལ་ད་འཕུལ་「དཔལ」དང་「བེའུ」ཞེས་འབྲི།']
+            ].map(([word, opts, sub, exp]) => ['དག་ཡིག་གཞི་རིམ།', `གཤམ་གྱི་ཚིག་རྣམས་ལས་དག་ཆ་འགྲིག་པ་དེ་འདེམས་རོགས།`, sub, opts, exp]),
+
+            intermediate: [
+                ['ཕྱག་འཚལ།', ['ཕྱག་འཚལ།','ཕྱག་འཚལད།','ཕྱག་ཚལ།','ཕྱག་མཚལ།'], '🙏 གུས་ཕྱག་འཚལ་བ།', 'གུས་ཕྱག་འབུལ་བར་འ་འཕུལ་「ཕྱག་འཚལ」དང་། སྔོ་ཚལ་ལ་「ཚལ」འབྲི།'],
+                ['རྩེ་མོ།', ['རྩེ་མོ།','བརྩེ་མོ།','རྩད་མོ།','སྩེ་མོ།'], '🏔️ རི་བོའི་རྩེ་མོ།', 'རི་རྩེ་ལ་「རྩེ་མོ」དང་། བྱམས་བརྩེ་ལ་「བརྩེ་བ」འབྲི་དགོས།'],
+                ['བསྒོམ་པར་བྱ།', ['བསྒོམ་པར་བྱ།','སྒོམ་པར་བྱ།','བསྒོམས་ཟིན།','སྒོམས་ཤིག'], '🧘 མ་འོངས་པ། (སྒོམ་རྒྱག་རྒྱུ།)', 'མ་འོངས་པ་ལ་「བསྒོམ」དང་། ད་ལྟ་བ་ལ་「སྒོམ」། འདས་པ་ལ་「བསྒོམས」འབྲི།'],
+                ['བོད་ཡིག་གི', ['བོད་ཡིག་གི','བོད་ཡིག་ཀྱི།','བོད་ཡིག་གྱི།','བོད་ཡིག་ཡི།'], '🔗 འབྲེལ་སྒྲའི་སྦྱོར་ཚུལ།', 'ག་ང་གཉིས་ཀྱི་རྗེས་སུ་འབྲེལ་སྒྲ་「གི」འཇུག་དགོས།'],
+                ['བར་ཆད།', ['བར་ཆད།','བར་ཚད།','དབར་ཆད།','བར་འཆད།'], '🚧 ལམ་གྱི་བར་ཆད།', 'འགལ་རྐྱེན་དང་གེགས་ལ་「བར་ཆད」ཅེས་འབྲི།'],
+                ['གཏེར་ཁ།', ['གཏེར་ཁ།','སྟེར་ཁ།','བཏེར་ཁ།','རྟེར་ཁ།'], '💎 གསེར་དངུལ་གྱི་གཏེར་ཁ།', 'རིན་པོ་ཆེའི་གཏེར་ལ་ག་འཕུལ་「གཏེར」དང་། སྦྱིན་པ་ལ་「སྟེར」འབྲི།'],
+                ['བསྟོད་བསྔགས།', ['བསྟོད་བསྔགས།','སྟོད་སྔགས།','བསྟོད་སྔགས།','རྟོད་བསྔགས།'], '👏 ཡོན་ཏན་ལ་བསྟོད་པ།', 'བསྟོད་བསྔགས་ལ་བ་འཕུལ་གཉིས་ཀ་ཡོད་པའི་「བསྟོད་བསྔགས」ཞེས་འབྲི།'],
+                ['སྐྱབས་འགྲོ།', ['སྐྱབས་འགྲོ།','སྐྱབ་འགྲོ།','བསྐྱབས་འགྲོ།','དཀྱབས་འགྲོ།'], '🙏 སྐྱབས་སུ་འགྲོ་བ།', 'སྐྱབས་འགྲོ་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「སྐྱབས་འགྲོ」ཞེས་འབྲི།'],
+                ['བསོད་ནམས།', ['བསོད་ནམས།','སོད་ནམས།','བསོད་ནམ།','གསོད་ནམས།'], '✨ དགེ་བའི་བསོད་ནམས།', 'བསོད་ནམས་ལ་བ་འཕུལ་「བསོད」དང་ས་ཡང་འཇུག་「ནམས」འབྲི།'],
+                ['ཡོན་ཏན།', ['ཡོན་ཏན།','ཡོན་བཏན།','གཡོན་ཏན།','ཡོན་སྟན།'], '🎓 ཤེས་བྱ་ཡོན་ཏན།', 'ཡོན་ཏན་ལ་「ཡོན་ཏན」ཞེས་འབྲི། (གཡོན་ཕྱོགས་ལ་ག་འཕུལ་ཡོད།)'],
+                ['ཤེས་རབ།', ['ཤེས་རབ།','ཤེ་རབ།','གཤེས་རབ།','བཤེས་རབ།'], '💡 བློ་གྲོས་ཤེས་རབ།', 'ཤེས་རབ་ལ་ས་རྗེས་འཇུག་ཅན་གྱི་「ཤེས་རབ」ཅེས་འབྲི།'],
+                ['སྙིང་རྗེ།', ['སྙིང་རྗེ།','རྙིང་རྗེ།','བསྙིང་རྗེ།','སྙིངས་རྗེ།'], '❤️ བྱམས་དང་སྙིང་རྗེ།', 'སྙིང་རྗེ་ལ་ས་མགོ་「སྙིང」དང་ར་མགོ་「རྗེ」ཞེས་འབྲི།'],
+                ['བརྩོན་འགྲུས།', ['བརྩོན་འགྲུས།','རྩོན་འགྲུས།','བརྩོན་འགྲུ།','སྩོན་འགྲུས།'], '🔥 སློབ་སྦྱོང་ལ་བརྩོན་འགྲུས།', 'བརྩོན་འགྲུས་ལ་བ་འཕུལ་ར་མགོ་「བརྩོན」དང་འ་འཕུལ་「འགྲུས」འབྲི།'],
+                ['བཟོད་པ།', ['བཟོད་པ།','གཟོད་པ།','ཟོད་པ།','བཟོད་བ།'], '🕊️ བཟོད་སྒོམ།', 'བཟོད་སྒོམ་ལ་བ་འཕུལ་ཅན་གྱི་「བཟོད་པ」ཞེས་འབྲི།'],
+                ['སྦྱིན་པ།', ['སྦྱིན་པ།','སྤྱིན་པ།','བསྦྱིན་པ།','རྦྱིན་པ།'], '🤲 གཞན་ལ་སྦྱིན་པ་གཏོང་བ།', 'སྦྱིན་པ་གཏོང་བར་ས་མགོ་བ་ལ་ཡ་བཏགས་「སྦྱིན་པ」ཞེས་འབྲི།'],
+                ['ཚུལ་ཁྲིམས།', ['ཚུལ་ཁྲིམས།','ཚུལ་ཁྲིམ།','མཚུལ་ཁྲིམས།','ཚུལ་འཁྲིམས།'], '⚖️ ཀུན་སྤྱོད་ཚུལ་ཁྲིམས།', 'ཚུལ་ཁྲིམས་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「ཚུལ་ཁྲིམས」ཞེས་འབྲི།'],
+                ['ཏིང་ངེ་འཛིན།', ['ཏིང་ངེ་འཛིན།','ཏིང་ངེ་མཛིན།','རྟིང་ངེ་འཛིན།','གཏིང་ངེ་འཛིན།'], '🧘 སེམས་རྩེ་གཅིག་པ།', 'ཏིང་ངེ་འཛིན་ལ་འ་འཕུལ་ཅན་གྱི་「འཛིན」ཞེས་འབྲི།'],
+                ['དགེ་འདུན།', ['དགེ་འདུན།','དགེ་མདུན།','འགེ་འདུན།','དགེ་བདུན།'], '🪷 དཀོན་མཆོག་གསུམ།', 'དགེ་འདུན་ལ་ད་འཕུལ་「དགེ」དང་འ་འཕུལ་「འདུན」འབྲི།'],
+                ['སངས་རྒྱས།', ['སངས་རྒྱས།','སང་རྒྱས།','བསངས་རྒྱས།','སངས་བརྒྱས།'], '☸️ སྟོན་པ་སངས་རྒྱས།', 'སངས་རྒྱས་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「སངས་རྒྱས」ཞེས་འབྲི།'],
+                ['བླ་མ།', ['བླ་མ།','ལ་མ།','གླ་མ།','རླ་མ།'], '🙏 རྩ་བའི་བླ་མ།', 'བླ་མ་ལ་བ་ལ་ལ་བཏགས་པའི་「བླ་མ」ཞེས་འབྲི།'],
+                ['ཆོས་ལུགས།', ['ཆོས་ལུགས།','ཆོས་ལུག','མཆོས་ལུགས།','ཆོད་ལུགས།'], '📜 རིག་གཞུང་ཆོས་ལུགས།', 'ལུགས་སྲོལ་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「ལུགས」ཞེས་འབྲི།'],
+                ['ལོ་རྒྱུས།', ['ལོ་རྒྱུས།','ལོ་བརྒྱུས།','ལོ་རྒྱུ།','ལོ་སྒྱུས།'], '🏛️ བོད་ཀྱི་ལོ་རྒྱུས།', 'ལོ་རྒྱུས་ལ་ར་མགོ་ཅན་གྱི་「རྒྱུས」དང་། བརྒྱུད་རིམ་ལ་「བརྒྱུད」འབྲི།'],
+                ['རིག་གནས།', ['རིག་གནས།','རིགས་གནས།','རིག་ནས།','རིག་བནས།'], '🎨 སྲོལ་རྒྱུན་རིག་གནས།', 'ཤེས་བྱ་རིག་གནས་ལ་「རིག་གནས」དང་། རིགས་རུས་ལ་「རིགས」འབྲི།'],
+                ['འཛམ་གླིང་།', ['འཛམ་གླིང་།','མཛམ་གླིང་།','འཛམ་བླིང་།','འཛམས་གླིང་།'], '🌍 འཛམ་བུ་གླིང་།', 'འཛམ་གླིང་ལ་འ་འཕུལ་「འཛམ」དང་ལ་བཏགས་「གླིང」འབྲི།'],
+                ['རྒྱལ་ཁབ།', ['རྒྱལ་ཁབ།','བརྒྱལ་ཁབ།','རྒྱལ་ཁབས།','སྒྱལ་ཁབ།'], '🗺️ རྒྱལ་ཁབ་དང་མི་རིགས།', 'རྒྱལ་ཁབ་ལ་「རྒྱལ་ཁབ」ཅེས་འབྲི།'],
+                ['སྤྱི་ཚོགས།', ['སྤྱི་ཚོགས།','དཔྱི་ཚོགས།','སྤྱི་འཚོགས།','སྤྱི་ཚོག'], '👥 མིའི་སྤྱི་ཚོགས།', 'སྤྱི་ཚོགས་ལ་ས་མགོ་「སྤྱི」དང་ས་ཡང་འཇུག་「ཚོགས」འབྲི།'],
+                ['དཔལ་འབྱོར།', ['དཔལ་འབྱོར།','སྤལ་འབྱོར།','དཔལ་སྦྱོར།','དཔལ་བྱོར།'], '💰 དཔལ་འབྱོར་འཕེལ་རྒྱས།', 'དཔལ་འབྱོར་ལ་ད་འཕུལ་「དཔལ」དང་འ་འཕུལ་「འབྱོར」འབྲི།'],
+                ['ཚན་རིག', ['ཚན་རིག','མཚན་རིག','ཚན་རིགས།','འཚན་རིག'], '🔬 དེང་རབས་ཚན་རིག', 'ཚན་རིག་ལ་「ཚན་རིག」ཅེས་འབྲི།'],
+                ['ཁོར་ཡུག', ['ཁོར་ཡུག','འཁོར་ཡུག','ཁོར་གཡུག','མཁོར་ཡུག'], '🌲 རང་བྱུང་ཁོར་ཡུག', 'རང་བྱུང་ཁོར་ཡུག་ལ་སྔོན་འཇུག་མེད་པར་「ཁོར་ཡུག」ཅེས་འབྲི།'],
+                ['བདེ་སྐྱིད།', ['བདེ་སྐྱིད།','སྡེ་སྐྱིད།','བདེ་དཀྱིད།','བདེ་བསྐྱིད།'], '🌈 ཞི་བདེ་དང་བདེ་སྐྱིད།', 'བདེ་སྐྱིད་ལ་བ་འཕུལ་「བདེ」དང་ས་མགོ་「སྐྱིད」འབྲི།'],
+                ['མཛའ་བརྩེ།', ['མཛའ་བརྩེ།','འཛའ་བརྩེ།','མཛའ་རྩེ།','མཛའ་སྩེ།'], '🤝 མཛའ་བརྩེ་མཐུན་སྒྲིལ།', 'མཛའ་བརྩེ་ལ་མ་འཕུལ་「མཛའ」དང་བ་འཕུལ་ར་མགོ་「བརྩེ」འབྲི།'],
+                ['གུས་ཞབས།', ['གུས་ཞབས།','དགུས་ཞབས།','གུས་ཞབ།','བགུས་ཞབས།'], '🙇 རྒན་པར་གུས་ཞབས།', 'གུས་ཞབས་ལ་ས་རྗེས་འཇུག་「གུས」དང་ས་ཡང་འཇུག་「ཞབས」འབྲི།'],
+                ['ཐུགས་རྗེ་ཆེ།', ['ཐུགས་རྗེ་ཆེ།','ཐུག་རྗེ་ཆེ།','མཐུགས་རྗེ་ཆེ།','ཐུགས་ལྗེ་ཆེ།'], '🙏 བཀའ་དྲིན་ཆེ།', 'ཐུགས་རྗེ་ཆེ་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「ཐུགས」ཞེས་འབྲི།'],
+                ['དགོངས་དག', ['དགོངས་དག','དགོང་དག','འགོངས་དག','བགོངས་དག'], '🙏 བཟོད་གསོལ།', 'དགོངས་དག་ལ་ད་འཕུལ་དང་ས་ཡང་འཇུག་ཅན་གྱི་「དགོངས་དག」ཅེས་འབྲི།'],
+                ['བཀྲ་ཤིས།', ['བཀྲ་ཤིས།','དཀྲ་ཤིས།','སྐྲ་ཤིས།','བཀྲ་གཤིས།'], '🏵️ བཀྲ་ཤིས་རྟགས་མཚན།', 'བཀྲ་ཤིས་ལ་བ་འཕུལ་ཅན་གྱི་「བཀྲ་ཤིས」ཞེས་འབྲི།'],
+                ['ཕུན་སུམ་ཚོགས།', ['ཕུན་སུམ་ཚོགས།','འཕུན་སུམ་ཚོགས།','ཕུན་གསུམ་ཚོགས།','ཕུན་སུམ་ཚོག'], '✨ བཀྲ་ཤིས་ཕུན་སུམ་ཚོགས།', 'ཕུན་སུམ་ཚོགས་ལ་「ཕུན་སུམ」དང་ས་ཡང་འཇུག་「ཚོགས」འབྲི།'],
+                ['ལྷག་བསམ།', ['ལྷག་བསམ།','ལྷགས་བསམ།','ལྷག་སམ།','ལྷག་གསམ།'], '💖 ལྷག་བསམ་རྣམ་དག', 'ལྷག་བསམ་ལ་「ལྷག」དང་བ་འཕུལ་「བསམ」འབྲི།'],
+                ['རྣམ་དག', ['རྣམ་དག','སྣམ་དག','རྣམས་དག','བརྣམ་དག'], '💎 དག་གཙང་རྣམ་དག', 'རྣམ་དག་ལ་ར་མགོ་ཅན་གྱི་「རྣམ་དག」ཅེས་འབྲི།'],
+                ['གསལ་བཤད།', ['གསལ་བཤད།','བསལ་བཤད།','གསལ་ཤད།','གསལ་འཤད།'], '📢 དོན་གྱི་གསལ་བཤད།', 'གསལ་བཤད་ལ་ག་འཕུལ་「གསལ」དང་བ་འཕུལ་「བཤད」འབྲི།'],
+                ['འགྲེལ་བཤད།', ['འགྲེལ་བཤད།','མགྲེལ་བཤད།','འགྲེལ་ཤད།','བགྲེལ་བཤད།'], '📖 ཚིག་དོན་འགྲེལ་བཤད།', 'འགྲེལ་བཤད་ལ་འ་འཕུལ་「འགྲེལ」དང་བ་འཕུལ་「བཤད」འབྲི།'],
+                ['བསམ་འཆར།', ['བསམ་འཆར།','སམ་འཆར།','བསམ་ཆར།','བསམས་འཆར།'], '💭 དགོངས་འཆར།', 'བསམ་འཆར་ལ་བ་འཕུལ་「བསམ」དང་འ་འཕུལ་「འཆར」འབྲི།'],
+                ['གྲོས་བསྡུར།', ['གྲོས་བསྡུར།','གྲོས་སྡུར།','བགྲོས་བསྡུར།','གྲོད་བསྡུར།'], '🗣️ གྲོས་མོལ་བསྡུར་བ།', 'གྲོས་བསྡུར་ལ་「གྲོས」དང་བ་འཕུལ་ས་མགོ་「བསྡུར」འབྲི།'],
+                ['ཐག་གཅོད།', ['ཐག་གཅོད།','ཐག་བཅོད།','མཐག་གཅོད།','ཐག་སྤྱོད།'], '⚖️ དོན་གནད་ཐག་གཅོད།', 'ཐག་གཅོད་ལ་「ཐག」དང་ག་འཕུལ་「གཅོད」འབྲི།'],
+                ['ལག་ལེན།', ['ལག་ལེན།','ལགས་ལེན།','ལག་བླེན།','ལག་རླེན།'], '🛠️ དངོས་སུ་ལག་ལེན་བསྟར་བ།', 'ལག་ལེན་ལ་「ལག་ལེན」ཞེས་འབྲི།'],
+                ['གྲུབ་འབྲས།', ['གྲུབ་འབྲས།','བསྒྲུབ་འབྲས།','གྲུབ་སྦྲས།','འགྲུབ་འབྲས།'], '🏆 སློབ་སྦྱོང་གི་གྲུབ་འབྲས།', 'གྲུབ་འབྲས་ལ་「གྲུབ」དང་འ་འཕུལ་「འབྲས」འབྲི།'],
+                ['ཡར་རྒྱས།', ['ཡར་རྒྱས།','ཡར་བརྒྱས།','གཡར་རྒྱས།','ཡར་སྒྱས།'], '📈 གོང་འཕེལ་ཡར་རྒྱས།', 'ཡར་རྒྱས་ལ་「ཡར」དང་ར་མགོ་「རྒྱས」འབྲི།'],
+                ['སྲུང་སྐྱོབ།', ['སྲུང་སྐྱོབ།','བསྲུང་སྐྱོབ།','སྲུང་བསྐྱོབ།','སྲུངས་སྐྱོབ།'], '🛡️ ཁོར་ཡུག་སྲུང་སྐྱོབ།', 'སྲུང་སྐྱོབ་ལ་「སྲུང་སྐྱོབ」ཅེས་འབྲི།'],
+                ['རོགས་རམ།', ['རོགས་རམ།','རོག་རམ།','རོགས་རམས།','གྲོགས་རམ།'], '🤝 ཕན་ཚུན་རོགས་རམ།', 'རོགས་རམ་ལ་ས་ཡང་འཇུག་ཅན་གྱི་「རོགས」དང་「རམ」འབྲི།'],
+                ['དཀའ་ངལ།', ['དཀའ་ངལ།','སྐའ་ངལ།','བཀའ་ངལ།','དཀའ་མངལ།'], '⛰️ དཀའ་ངལ་ཁྱད་བསད།', 'དཀའ་ངལ་ལ་ད་འཕུལ་དང་འ་རྗེས་འཇུག་ཅན་གྱི་「དཀའ་ངལ」ཞེས་འབྲི།'],
+                ['རྒྱལ་ཁ།', ['རྒྱལ་ཁ།','བརྒྱལ་ཁ།','རྒྱལ་ཀ','སྒྱལ་ཁ།'], '🏅 འགྲན་བསྡུར་གྱི་རྒྱལ་ཁ།', 'རྒྱལ་ཁ་ལ་「རྒྱལ་ཁ」ཞེས་འབྲི།']
+            ].map(([word, opts, sub, exp]) => ['དག་ཡིག་འབྲིང་རིམ།', `གཤམ་གྱི་ཚིག་རྣམས་ལས་དག་ཆ་འགྲིག་པ་དེ་འདེམས་རོགས།`, sub, opts, exp]),
+
+            advanced: [
+                ['བསྐྱལ།', ['བསྐྱལ།','སྐྱལ།','བསྐྱལད།','བཀྱལ།'], '⏳ མི་ཚེ་དོན་ལྡན་དུ་བསྐྱལ་བ། (འདས་ཚིག)', 'སྐྱེལ་ད་ལྟ་བ་དང་། བསྐྱལ་འདས་པ་དང་མ་འོངས་པ། སྐྱོལ་སྐུལ་ཚིག་ཡིན།'],
+                ['ཐོས་བསམ།', ['ཐོས་བསམ།','ཐོས་སམ།','མཐོས་བསམ།','ཐོས་གསམ།'], '📚 ཐོས་བསམ་སྒོམ་གསུམ།', 'རྣ་བས་ཐོས་ཤིང་བློས་བསམ་པ་ལ་བ་འཕུལ་「ཐོས་བསམ」ཞེས་འབྲི།'],
+                ['བརྟན་པར་ཤོག', ['བརྟན་པར་ཤོག','སྟན་པར་ཤོག','གཏན་པར་ཤོག','རྟན་པར་ཤོག'], '🙏 སྐུ་ཚེ་ཞབས་པད་བརྟན་པར་ཤོག', 'མི་འགྱུར་བར་བརྟན་པ་ལ་「བརྟན」དང་། འདིང་བྱེད་ཀྱི་སྟན་ལ་「སྟན」འབྲི།'],
+                ['དྭངས།', ['དྭངས།','དངས།','གདངས།','བདངས།'], '💧 ཆུ་དང་ནམ་མཁའ་དྭངས་བ།', 'རྙོག་མ་མེད་པར་དྭངས་བ་ལ་ཝ་ཟུར་ཅན་གྱི་「དྭངས」འབྲི།'],
+                ['བྲིས།', ['བྲིས།','འབྲིས།','དྲིས།','བྲི།'], '✍️ ཡི་གེ་ལེགས་པར་བྲིས་ཟིན།', 'འབྲི་ད་ལྟ་བ། བྲིས་འདས་པ། བྲི་མ་འོངས་པ། བྲིས་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྒྲུབས།', ['བསྒྲུབས།','སྒྲུབས།','བསྒྲུབ།','འགྲུབས།'], '🏆 དོན་ཆེན་ལེགས་པར་བསྒྲུབས་ཟིན།', 'སྒྲུབ་ད་ལྟ་བ། བསྒྲུབས་འདས་པ། བསྒྲུབ་མ་འོངས་པ། སྒྲུབས་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྟན།', ['བསྟན།','སྟན།','བསྟནད།','རྟན།'], '📜 ལམ་བཟང་གསལ་བར་བསྟན་ཟིན།', 'སྟོན་ད་ལྟ་བ། བསྟན་འདས་པ་དང་མ་འོངས་པ། སྟོན་སྐུལ་ཚིག་ཡིན།'],
+                ['བསླབས།', ['བསླབས།','སླབས།','བསླབ།','རླབས།'], '🎓 རིག་པའི་གནས་ལ་བསླབས་ཟིན།', 'སློབ་ད་ལྟ་བ། བསླབས་འདས་པ། བསླབ་མ་འོངས་པ། སློབས་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྐྱངས།', ['བསྐྱངས།','སྐྱངས།','བསྐྱང་།','དཀྱངས།'], '🕊️ འགྲོ་བ་བྱམས་པས་བསྐྱངས་ཟིན།', 'སྐྱོང་ད་ལྟ་བ། བསྐྱངས་འདས་པ། བསྐྱང་མ་འོངས་པ། སྐྱོངས་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྩལ།', ['བསྩལ།','སྩལ།','བསྩལད།','རྩལ།'], '🎁 བཀའ་དྲིན་དང་གཟེངས་རྟགས་བསྩལ།', 'སྩོལ་ད་ལྟ་བ། བསྩལ་འདས་པ་དང་མ་འོངས་པ། སྩོལ་སྐུལ་ཚིག་ཡིན།'],
+                ['བཀླགས།', ['བཀླགས།','ཀླགས།','བཀླག','སྐླགས།'], '📖 གསུང་རབ་དཔེ་ཆ་བཀླགས་ཟིན།', 'ཀློག་ད་ལྟ་བ། བཀླགས་འདས་པ། བཀླག་མ་འོངས་པ། ཀློགས་སྐུལ་ཚིག་ཡིན།'],
+                ['བརླབས།', ['བརླབས།','རླབས།','བརླབ།','སླབས།'], '✨ བྱིན་གྱིས་བརླབས་པ།', 'རློབ་ད་ལྟ་བ། བརླབས་འདས་པ། བརླབ་མ་འོངས་པ། རློབས་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྲུངས།', ['བསྲུངས།','སྲུངས།','བསྲུང་།','གསུངས།'], '🛡️ ཁྲིམས་དང་དམ་ཚིག་བསྲུངས་ཟིན།', 'སྲུང་ད་ལྟ་བ། བསྲུངས་འདས་པ། བསྲུང་མ་འོངས་པ། སྲུངས་སྐུལ་ཚིག་ཡིན།'],
+                ['བཟུང་།', ['བཟུང་།','འཛིན།','གཟུང་།','ཟུངས།'], '✊ དམ་པོར་བཟུང་ཟིན། (འདས་ཚིག)', 'འཛིན་ད་ལྟ་བ། བཟུང་འདས་པ། གཟུང་མ་འོངས་པ། ཟུངས་སྐུལ་ཚིག་ཡིན།'],
+                ['བྱས།', ['བྱས།','བྱེད།','བྱ།','བྱོས།'], '🛠️ བྱ་བ་ལེགས་པར་བྱས་ཟིན།', 'བྱེད་ད་ལྟ་བ། བྱས་འདས་པ། བྱ་མ་འོངས་པ། བྱོས་སྐུལ་ཚིག་ཡིན།'],
+                ['བཏབ།', ['བཏབ།','འདེབས།','གདབ།','ཐོབས།'], '🌱 ཞིང་ཁར་ས་བོན་བཏབ་ཟིན།', 'འདེབས་ད་ལྟ་བ། བཏབ་འདས་པ། གདབ་མ་འོངས་པ། ཐོབས་སྐུལ་ཚིག་ཡིན།'],
+                ['བཀོད།', ['བཀོད།','འགོད།','དགོད།','ཁོད།'], '📝 ཡི་གེར་བཀོད་ཟིན།', 'འགོད་ད་ལྟ་བ། བཀོད་འདས་པ། དགོད་མ་འོངས་པ། ཁོད་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྡུས།', ['བསྡུས།','སྡུད།','བསྡུ།','སྡུས།'], '📦 ཕྱོགས་གཅིག་ཏུ་བསྡུས་ཟིན།', 'སྡུད་ད་ལྟ་བ། བསྡུས་འདས་པ། བསྡུ་མ་འོངས་པ། སྡུས་སྐུལ་ཚིག་ཡིན།'],
+                ['བརྗོད།', ['བརྗོད།','རྗོད།','བརྗོདད།','འཇོད།'], '🗣️ གཏམ་དོན་གསལ་བར་བརྗོད།', 'རྗོད་ད་ལྟ་བ། བརྗོད་འདས་པ་དང་མ་འོངས་པ། རྗོད་སྐུལ་ཚིག་ཡིན།'],
+                ['དཔྱད།', ['དཔྱད།','དཔྱོད།','སྤྱད།','འཕྱད།'], '🔍 ཞིབ་ཏུ་བརྟག་ཅིང་དཔྱད་ཟིན།', 'དཔྱོད་ད་ལྟ་བ། དཔྱད་འདས་པ་དང་མ་འོངས་པ། དཔྱོད་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྒྱུར།', ['བསྒྱུར།','སྒྱུར།','བསྒྱུརད།','འགྱུར།'], '🔄 ལེགས་པར་བསྒྱུར་ཟིན།', 'སྒྱུར་ད་ལྟ་བ། བསྒྱུར་འདས་པ་དང་མ་འོངས་པ། སྒྱུར་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྐྲུན།', ['བསྐྲུན།','སྐྲུན།','བསྐྲུནད།','དཀྲུན།'], '🏗️ གསར་དུ་བསྐྲུན་ཟིན།', 'སྐྲུན་ད་ལྟ་བ། བསྐྲུན་འདས་པ་དང་མ་འོངས་པ། སྐྲུན་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྙེན།', ['བསྙེན།','སྙེན།','བསྙེནད།','རྙེན།'], '🙏 བཤེས་གཉེན་བསྟེན་ཅིང་བསྙེན་པ།', 'སྙེན་ད་ལྟ་བ། བསྙེན་འདས་པ་དང་མ་འོངས་པ། སྙེན་སྐུལ་ཚིག་ཡིན།'],
+                ['བསྣམས།', ['བསྣམས།','སྣོམ།','བསྣམ།','སྣོམས།'], '✋ ཕྱག་ཏུ་བསྣམས་ཟིན།', 'སྣོམ་ད་ལྟ་བ། བསྣམས་འདས་པ། བསྣམ་མ་འོངས་པ། སྣོམས་སྐུལ་ཚིག་ཡིན།'],
+                ['བརྩེགས།', ['བརྩེགས།','རྩེག','བརྩེག','སྩེགས།'], '🧱 རྡོ་རྩིག་མཐོན་པོར་བརྩེགས་ཟིན།', 'རྩེག་ད་ལྟ་བ། བརྩེགས་འདས་པ། བརྩེག་མ་འོངས་པ། རྩེགས་སྐུལ་ཚིག་ཡིན།'],
+                ['གཟིགས།', ['གཟིགས།','བཟིགས།','ཟིགས།','གཟིག'], '👁️ སྤྱན་གྱིས་གཟིགས་ཟིན།', 'ཞེ་སའི་གཟིགས་པ་ལ་ག་འཕུལ་དང་ས་ཡང་འཇུག་ཅན་གྱི་「གཟིགས」ཞེས་འབྲི།'],
+                ['མཁྱེན།', ['མཁྱེན།','འཁྱེན།','མཁྱེནད།','བཁྱེན།'], '💡 ཀུན་མཁྱེན་ཡེ་ཤེས།', 'མཁྱེན་པ་ལ་མ་འཕུལ་ཅན་གྱི་「མཁྱེན」ཞེས་འབྲི།'],
+                ['བཞེངས།', ['བཞེངས།','གཞེངས།','ཞེངས།','བཞེང།'], '🏛️ སྐུ་གསུང་ཐུགས་རྟེན་བཞེངས་པ།', 'བཞེངས་པ་ལ་བ་འཕུལ་དང་ས་ཡང་འཇུག་ཅན་གྱི་「བཞེངས」ཞེས་འབྲི།'],
+                ['འཕྲིན་ལས།', ['འཕྲིན་ལས།','ཕྲིན་ལས།','མཕྲིན་ལས།','འཕྲིན་ལད།'], '✨ མཛད་པ་འཕྲིན་ལས།', 'འཕྲིན་ལས་ལ་འ་འཕུལ་ཅན་གྱི་「འཕྲིན་ལས」ཞེས་འབྲི།'],
+                ['གཞུང་ལུགས།', ['གཞུང་ལུགས།','བཞུང་ལུགས།','ཞུང་ལུགས།','གཞུང་ལུག'], '📚 མདོ་སྔགས་གཞུང་ལུགས།', 'གཞུང་ལུགས་ལ་ག་འཕུལ་「གཞུང」དང་ས་ཡང་འཇུག་「ལུགས」འབྲི།'],
+                ['མཚན་ཉིད།', ['མཚན་ཉིད།','ཚན་ཉིད།','འཚན་ཉིད།','མཚན་གཉིད།'], '🔍 ཆོས་ཀྱི་མཚན་ཉིད།', 'མཚན་ཉིད་ལ་མ་འཕུལ་ཅན་གྱི་「མཚན་ཉིད」ཅེས་འབྲི།'],
+                ['རྟེན་འབྲེལ།', ['རྟེན་འབྲེལ།','སྟེན་འབྲེལ།','བརྟེན་འབྲེལ།','རྟེན་སྦྲེལ།'], '🔗 རྟེན་ཅིང་འབྲེལ་བར་འབྱུང་བ།', 'རྟེན་འབྲེལ་ལ་ར་མགོ་「རྟེན」དང་འ་འཕུལ་「འབྲེལ」འབྲི།'],
+                ['འབྲས་བུ།', ['འབྲས་བུ།','སྦྲས་བུ།','བྲས་བུ།','འབྲད་བུ།'], '🍎 རྒྱུ་དང་འབྲས་བུ།', 'འབྲས་བུ་ལ་འ་འཕུལ་ཅན་གྱི་「འབྲས་བུ」ཞེས་འབྲི།'],
+                ['རྒྱུ་རྐྱེན།', ['རྒྱུ་རྐྱེན།','རྒྱུ་སྐྱེན།','བརྒྱུ་རྐྱེན།','རྒྱུ་དཀྱེན།'], '🌱 རྒྱུ་དང་རྐྱེན།', 'རྒྱུ་རྐྱེན་ལ་ར་མགོ་ཅན་གྱི་「རྐྱེན」ཞེས་འབྲི།'],
+                ['དབང་པོ།', ['དབང་པོ།','འབང་པོ།','གབང་པོ།','དབངས་པོ།'], '👁️ མིག་སོགས་དབང་པོ།', 'དབང་པོ་ལ་ད་འཕུལ་ཅན་གྱི་「དབང་པོ」ཞེས་འབྲི།'],
+                ['ཡུལ་ལྗོངས།', ['ཡུལ་ལྗོངས།','ཡུལ་རྗོངས།','གཡུལ་ལྗོངས།','ཡུལ་ལྗོང།'], '🏞️ མཛེས་པའི་ཡུལ་ལྗོངས།', 'ཡུལ་ལྗོངས་ལ་ལ་མགོ་དང་ས་ཡང་འཇུག་ཅན་གྱི་「ལྗོངས」ཞེས་འབྲི།'],
+                ['མཁའ་དབུགས།', ['མཁའ་དབུགས།','འཁའ་དབུགས།','མཁའ་འབུགས།','མཁའ་དབུག'], '🌬️ གཙང་བའི་མཁའ་དབུགས།', 'མཁའ་དབུགས་ལ་མ་འཕུལ་「མཁའ」དང་ད་འཕུལ་ས་ཡང་འཇུག་「དབུགས」འབྲི།'],
+                ['རྩི་ཤིང་།', ['རྩི་ཤིང་།','བརྩི་ཤིང་།','སྩི་ཤིང་།','རྩིས་ཤིང་།'], '🌿 ནགས་ཀྱི་རྩི་ཤིང་།', 'རྩི་ཤིང་ལ་ར་མགོ་ཅན་གྱི་「རྩི་ཤིང་」ཞེས་འབྲི།'],
+                ['འདབ་ཆགས།', ['འདབ་ཆགས།','མདབ་ཆགས།','འདབ་འཆགས།','འདབ་ཆག'], '🕊️ ནམ་མཁའི་འདབ་ཆགས།', 'འདབ་ཆགས་ལ་འ་འཕུལ་「འདབ」དང་ས་ཡང་འཇུག་「ཆགས」འབྲི།'],
+                ['རི་དྭགས།', ['རི་དྭགས།','རི་དགས།','རི་བདགས།','རི་དྭག'], '🦌 ནགས་ཀྱི་རི་དྭགས།', 'རི་དྭགས་ལ་ཝ་ཟུར་དང་ས་ཡང་འཇུག་ཅན་གྱི་「དྭགས」ཞེས་འབྲི།'],
+                ['གཅན་གཟན།', ['གཅན་གཟན།','བཅན་གཟན།','གཅན་བཟན།','ཅན་གཟན།'], '🐅 སྟག་གཟིག་གཅན་གཟན།', 'གཅན་གཟན་ལ་ག་འཕུལ་གཉིས་ཀ་ཡོད་པའི་「གཅན་གཟན」ཞེས་འབྲི།'],
+                ['སྐྱེ་དངོས།', ['སྐྱེ་དངོས།','དཀྱེ་དངོས།','སྐྱེ་ངོས།','བསྐྱེ་དངོས།'], '🌱 རང་བྱུང་སྐྱེ་དངོས།', 'སྐྱེ་དངོས་ལ་ས་མགོ་「སྐྱེ」དང་ད་འཕུལ་「དངོས」འབྲི།'],
+                ['མཚོན་བྱེད།', ['མཚོན་བྱེད།','འཚོན་བྱེད།','ཚོན་བྱེད།','མཚོན་བྱས།'], '🚩 རྟགས་དང་མཚོན་བྱེད།', 'མཚོན་བྱེད་ལ་མ་འཕུལ་ཅན་གྱི་「མཚོན」ཞེས་འབྲི།'],
+                ['སྲོལ་རྒྱུན།', ['སྲོལ་རྒྱུན།','བསྲོལ་རྒྱུན།','སྲོལ་བརྒྱུན།','སྲོལ་རྒྱུནད།'], '🏛️ ཕ་མེས་ཀྱི་སྲོལ་རྒྱུན།', 'སྲོལ་རྒྱུན་ལ་「སྲོལ」དང་ར་མགོ་「རྒྱུན」ཞེས་འབྲི།'],
+                ['གཅེས་སྤྲས།', ['གཅེས་སྤྲས།','བཅེས་སྤྲས།','གཅེས་དཔྲས།','གཅེས་སྤྲད།'], '💎 རིག་གཞུང་གཅེས་སྤྲས།', 'གཅེས་སྤྲས་ལ་ག་འཕུལ་「གཅེས」དང་ས་མགོ་「སྤྲས」འབྲི།'],
+                ['དར་སྤེལ།', ['དར་སྤེལ།','དར་དཔེལ།','གདར་སྤེལ།','དར་སྦེལ།'], '📣 རིག་གནས་དར་སྤེལ།', 'དར་སྤེལ་ལ་「དར」དང་ས་མགོ་「སྤེལ」ཞེས་འབྲི།'],
+                ['རྒྱུན་འཛིན།', ['རྒྱུན་འཛིན།','བརྒྱུན་འཛིན།','རྒྱུན་མཛིན།','རྒྱུན་འཛིནད།'], '🤲 ཕ་མེས་རིག་གནས་རྒྱུན་འཛིན།', 'རྒྱུན་འཛིན་ལ་「རྒྱུན」དང་འ་འཕུལ་「འཛིན」འབྲི།'],
+                ['གཟི་བརྗིད།', ['གཟི་བརྗིད།','བཟི་བརྗིད།','གཟི་རྗིད།','གཟི་འཇིད།'], '👑 དཔལ་དང་གཟི་བརྗིད།', 'གཟི་བརྗིད་ལ་ག་འཕུལ་「གཟི」དང་བ་འཕུལ་ར་མགོ་「བརྗིད」འབྲི།'],
+                ['རླབས་ཆེན།', ['རླབས་ཆེན།','ལབས་ཆེན།','བརླབས་ཆེན།','རླབ་ཆེན།'], '🌊 བྱ་བ་རླབས་ཆེན།', 'རླབས་ཆེན་ལ་ར་མགོ་ལ་བཏགས་དང་ས་ཡང་འཇུག་ཅན་གྱི་「རླབས」ཞེས་འབྲི།'],
+                ['མཐར་ཕྱིན།', ['མཐར་ཕྱིན།','འཐར་ཕྱིན།','མཐར་འཕྱིན།','མཐར་ཕྱིནད།'], '🎓 སློབ་སྦྱོང་མཐར་ཕྱིན།', 'མཐར་ཕྱིན་ལ་མ་འཕུལ་「མཐར」དང་「ཕྱིན」ཞེས་འབྲི།']
+            ].map(([word, opts, sub, exp]) => ['དག་ཡིག་མཐོ་རིམ།', `གཤམ་གྱི་ཚིག་རྣམས་ལས་དག་ཆ་འགྲིག་པ་དེ་འདེམས་རོགས།`, sub, opts, exp])
+        };
+
+        // MODE 4: Proverbs & Sentence Ordering (50 per level = 150)
+        // CRITICAL: Every 'clue' (གོ་དོན།) uses DIFFERENT wording to explain the meaning without giving away exact tiles!
+        // Format: [category, clue (different wording!), wordsArray, explanation]
+        const PROVERB_RAW = {
+            beginner: [
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'བདག་ཉིད་བོད་ཀྱི་ཡི་གེ་སྦྱོང་རྒྱུར་སྤྲོ་བ་ཆེན་པོ་ཡོད།', ['ང་','བོད་ཡིག་','སྦྱོང་རྒྱུར་','དགའ་པོ་','ཡོད།'], 'བོད་སྐད་ཀྱི་བརྗོད་པའི་གོ་རིམ་ནི་བྱེད་པ་པོ་（ང་）སྔོན་དང་བྱ་ཚིག་（ཡོད）མཇུག་ཏུ་འཇུག'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'ཉིན་འདིར་བར་སྣང་སྤྲིན་མེད་གཙང་མ་ཞིག་མཐོང་རྒྱུ་འདུག', ['དེ་རིང་','ནམ་མཁའ་','ཧ་ཅང་','དྭངས་པོ་','འདུག'], 'དུས་སྟོན་པའི་ཚིག་「དེ་རིང」ཐོག་མར་བཞག་ནས་བརྗོད་པ་འགྲུབ།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'ཨ་ཕ་དང་ཨ་མས་བུ་ཕྲུག་བསྐྱངས་པའི་དྲིན་ནི་རི་ཆེན་པོ་ལས་ཀྱང་ཆེ།', ['ཕ་མའི་','བཀའ་དྲིན་','རི་བོ་','ལས་','ལྕི།'], 'ཕ་མས་བུ་ཕྲུག་བསྐྱངས་པའི་བཀའ་དྲིན་ནི་རི་བོ་ལས་ཀྱང་ལྕི་བའི་དོན་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'ནངས་མོ་སྔ་པོ་ཡར་ལངས་ཚེ་གཟུགས་པོ་དང་སེམས་ཁམས་གཉིས་ཀ་སྐྱིད།', ['ཞོགས་པ་','སྔ་པོ་','ལངས་ན་','ལུས་སེམས་','བདེ།'], 'ཞོགས་པ་སྔ་པོ་ལངས་ན་ལུས་སེམས་བདེ་ཐང་ཡོང་།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'ཆུ་ཐིགས་པ་རེ་རེ་བཞིན་འདུས་པ་ལས་མཐར་མཚོ་ཆེན་པོ་ཆགས་ཐུབ།', ['ཆུ་ཐིགས་','བསགས་པས་','རྒྱ་མཚོ་','འགྲུབ།'], 'ཉིན་རེར་ཡོན་ཏན་ཆུང་ངུ་རེ་བསགས་ན་མཐར་མཁས་པ་ཆེན་པོར་འགྱུར།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'ལོ་ན་མཐོ་བའི་མི་རྣམས་ལ་བརྩི་བཀུར་དང་ཞེ་ས་ཞུ་དགོས།', ['རྒན་རབས་','ལ་','གུས་ཞབས་','བྱེད་','དགོས།'], 'རྒན་པར་གུས་ཞབས་བྱེད་པ་ནི་བོད་ཀྱི་ཡ་རབས་སྤྱོད་བཟང་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'ཉིན་ལྟར་སློབ་གྲྭར་སོང་ནས་ཤེས་བྱ་ཡོན་ཏན་སྦྱོང་གི་ཡོད།', ['ཉིན་ལྟར་','སློབ་གྲྭར་','སོང་ནས་','ཡོན་ཏན་','སྦྱོང་།'], 'ཉིན་ལྟར་སློབ་གྲྭར་སོང་ནས་སློབ་སྦྱོང་བྱེད་དགོས།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'དཔེ་དེབ་མང་པོ་བཀླགས་ཚེ་བློ་གྲོས་དང་ཤེས་རྒྱ་ཆེ་རུ་འགྲོ།', ['དཔེ་དེབ་','མང་པོ་','བཀླགས་ན་','ཤེས་རྒྱ་','ཆེ།'], 'དཔེ་ཀློག་མང་པོ་བྱས་ན་ཤེས་བྱའི་མཐོང་རྒྱ་ཡངས་པར་འགྱུར།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'སློབ་གྲོགས་ཕན་ཚུན་བར་མཛའ་བརྩེ་ལྡན་པའི་སྒོ་ནས་རོགས་རེས་བྱེད།', ['སློབ་གྲོགས་','ཕན་ཚུན་','མཛའ་བརྩེས་','རོགས་རམ་','བྱེད།'], 'སློབ་གྲོགས་ནང་ཁུལ་མཐུན་སྒྲིལ་དང་རོགས་རམ་བྱེད་དགོས།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'དབྱར་ཁའི་དུས་སུ་རྩྭ་ཐང་སྟེང་མེ་ཏོག་སྣ་ཚོགས་བཞད་འདུག', ['དབྱར་ཁར་','རྩྭ་ཐང་','སྟེང་','མེ་ཏོག་','བཞད།'], 'དབྱར་དུས་རྩྭ་ཐང་དུ་མེ་ཏོག་མཛེས་པོ་བཞད་པའི་རྣམ་པ་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'དགུན་དུས་གནམ་གཤིས་གྲང་བས་རི་མགོར་ཁ་བ་མཐུག་པོ་བབས་འདུག', ['དགུན་ཁར་','རི་བོའི་','སྟེང་དུ་','ཁ་བ་','བབས།'], 'དགུན་ཁར་གངས་རིར་ཁ་བ་འབབ་པའི་དོན་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'དཔྱིད་དུས་ཞིང་པ་རྣམས་ཀྱིས་ས་ཞིང་ལ་འབྲུ་སོན་འདེབས་བཞིན་འདུག', ['དཔྱིད་ཀར་','ཞིང་པས་','ཞིང་ཁར་','ས་བོན་','འདེབས།'], 'དཔྱིད་ཀ་ནི་ཞིང་ལས་འདེབས་འཛུགས་བྱེད་པའི་དུས་ཚིགས་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'སྟོན་དུས་ཞིང་ཁའི་ལོ་ཏོག་ཐམས་ཅད་སྨིན་ནས་བསྡུ་བར་བྱེད།', ['སྟོན་ཀར་','ཞིང་ཁའི་','ལོ་ཏོག་','ལེགས་པར་','སྨིན།'], 'སྟོན་ཀ་ནི་འབྲས་བུ་དང་ལོ་ཏོག་སྨིན་པའི་དུས་ཚིགས་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'དགེ་རྒན་གྱིས་སློབ་མ་རྣམས་ལ་བོད་ཡིག་གི་དག་ཆ་སློབ་བཞིན་འདུག', ['དགེ་རྒན་','གྱིས་','སློབ་མར་','བོད་ཡིག་','སློབ།'], 'དགེ་རྒན་གྱིས་སློབ་མར་ཤེས་བྱ་སློབ་ཁྲིད་གནང་བའི་དོན་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'ང་ཚོས་རང་བྱུང་ཁོར་ཡུག་གི་རི་ཆུ་ནགས་གསུམ་ལ་སྲུང་སྐྱོང་བྱེད་དགོས།', ['ང་ཚོས་','རང་བྱུང་','ཁོར་ཡུག་','སྲུང་སྐྱོང་','བྱེད་དགོས།'], 'ཁོར་ཡུག་སྲུང་སྐྱོང་ནི་མི་ཚང་མའི་འོས་འགན་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'དུས་ཚོད་ཆུད་ཟོས་སུ་མི་གཏོང་བར་སློབ་སྦྱོང་ལ་འབད་བརྩོན་བྱེད།', ['དུས་ཚོད་','དམ་འཛིན་','བྱས་ནས་','སློབ་སྦྱོང་','བྱེད།'], 'དུས་ཚོད་དམ་འཛིན་བྱས་ན་དོན་ཆེན་འགྲུབ་ཐུབ།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'ལུས་རྩལ་སྦྱོང་བརྡར་མང་པོ་བྱས་ན་ལུས་པོ་བདེ་ཐང་ཡོང་།', ['ལུས་རྩལ་','སྦྱངས་ན་','ལུས་ཁམས་','བདེ་ཐང་','ཡོང་།'], 'ལུས་རྩལ་གྱིས་གཟུགས་པོ་སྟོབས་ལྡན་དང་བདེ་ཐང་བཟོ།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'མི་ཚང་མས་རྟག་ཏུ་དྲང་པོ་དང་བདེན་པའི་གཏམ་བཤད་དགོས།', ['རྟག་ཏུ་','གཡོ་སྒྱུ་','མེད་པར་','བདེན་པ་','བཤད་དགོས།'], 'བདེན་པ་དང་དྲང་པོ་ནི་ཀུན་སྤྱོད་བཟང་པོའི་རྩ་བ་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'གཞན་ལ་ཕན་འདོགས་པའི་བསམ་པ་བཟང་པོ་རྟག་ཏུ་བཅངས་དགོས།', ['སེམས་ཅན་','གཞན་ལ་','ཕན་པའི་','བསམ་པ་','བཅངས་དགོས།'], 'གཞན་ཕན་གྱི་བསམ་པ་ནི་བྱམས་བརྩེའི་རྩ་བ་ཡིན།'],
+                ['རྒྱུན་སྤྱོད་བརྗོད་པ།', 'ཤར་ཕྱོགས་ཀྱི་རི་བོའི་རྩེ་ནས་འོད་གསལ་བའི་ཉི་མ་ཤར་བྱུང་།', ['ཤར་རིའི་','རྩེ་ནས་','འོད་གསལ་','ཉི་མ་','ཤར།'], 'ཞོགས་པ་ཤར་རིའི་རྩེ་ནས་ཉི་མ་ཤར་བའི་སྣང་བརྙན་ཡིན།'],
+                ...([
+                    ['མཚན་མོའི་ནམ་མཁར་དཀར་གསལ་ཟླ་བ་དང་སྐར་མ་མང་པོ་ཤར་འདུག', ['མཚན་མོར་','ཟླ་བ་','དང་','སྐར་མ་','ཤར།']],
+                    ['བོད་ཀྱི་རྩམ་པ་དང་བོད་ཇ་ནི་ཞིམ་པོ་དང་བཅུད་ཆེན་པོ་ཡོད།', ['བོད་ཀྱི་','རྩམ་པ་','དང་','བོད་ཇ་','ཞིམ།']],
+                    ['གངས་རིའི་ལྗོངས་སུ་རི་བོ་མཐོན་པོ་དང་གཙང་པོ་རིང་པོ་མང་པོ་ཡོད།', ['གངས་ལྗོངས་','སུ་','རི་མཐོ་','ཆུ་གཙང་','མང་།']],
+                    ['བུ་ཕྲུག་བཟང་པོས་ཕ་མའི་བསླབ་བྱ་ལ་ཉན་ནས་སློབ་སྦྱོང་བྱེད།', ['བུ་ཕྲུག་','བཟང་པོས་','ཕ་མའི་','བསླབ་བྱར་','ཉན།']],
+                    ['གཞོན་དུས་སློབ་སྦྱོང་ལ་འབད་ན་རྒས་དུས་བདེ་སྐྱིད་འབྱུང་།', ['གཞོན་དུས་','སློབ་སྦྱོང་','བྱས་ན་','རྒས་དུས་','སྐྱིད།']],
+                    ['ཁྱིམ་དུ་མགྲོན་པོ་ཕེབས་སྐབས་ཇ་དྲོན་པོས་སྣེ་ལེན་ཞུ་དགོས།', ['མགྲོན་པོ་','ཕེབས་སྐབས་','ཇ་དྲོན་','པོས་','བསུ་དགོས།']],
+                    ['རི་དྭགས་དང་འདབ་ཆགས་རྣམས་ནགས་ཚལ་ནང་བག་ཕེབས་སུ་འཚོ།', ['རི་དྭགས་','རྣམས་','ནགས་ཚལ་','ནང་དུ་','འཚོ།']],
+                    ['ཞོགས་པ་དང་དགོང་མོ་རྟག་ཏུ་སོ་འཁྲུད་པ་དང་ལག་པ་གཙང་མར་འཁྲུད།', ['རྟག་ཏུ་','ལག་པ་','གཙང་མར་','འཁྲུད་','དགོས།']],
+                    ['རང་གི་སྐད་ཡིག་དང་རིག་གཞུང་ལ་དགའ་ཞེན་དང་སྦྱོང་བརྡར་བྱེད་དགོས།', ['རང་གི་','སྐད་ཡིག་','ལ་','དགའ་ཞེན་','བྱེད་དགོས།']],
+                    ['གྲོགས་པོ་བཟང་པོ་དང་འགྲོགས་ན་ཡོན་ཏན་དང་ཀུན་སྤྱོད་ཇེ་བཟང་དུ་འགྲོ།', ['གྲོགས་བཟང་','དང་','འགྲོགས་ན་','ཡོན་ཏན་','འཕེལ།']],
+                    ['ལས་ཀ་གང་ཞིག་བྱེད་ཀྱང་ཐོག་མར་བསམ་བློ་ཞིབ་ཏུ་གཏོང་དགོས།', ['བྱ་བ་','མ་བྱས་','གོང་དུ་','བསམ་བློ་','གཏོང་དགོས།']],
+                    ['བྱ་རྒོད་མཐོན་པོ་ནམ་མཁའི་དབྱིངས་སུ་གཤོག་པ་བརྐྱངས་ནས་འཕུར།', ['བྱ་རྒོད་','ནམ་མཁའི་','དབྱིངས་སུ་','ལྡིང་ཞིང་','འཕུར།']],
+                    ['ཆུ་བོ་གཙང་མ་རི་བོའི་རྩེ་ནས་རྒྱ་མཚོའི་ཕྱོགས་སུ་འབབ།', ['ཆུ་བོ་','རི་ནས་','རྒྱ་མཚོའི་','ཕྱོགས་སུ་','འབབ།']],
+                    ['སློབ་ཁང་ནང་དུ་ཁུ་སིམ་པོར་བསྡད་ནས་དགེ་རྒན་གྱི་གསུང་ལ་ཉན།', ['སློབ་ཁང་','ནང་དུ་','དགེ་རྒན་','གྱི་','གསུང་ལ་ཉན།']],
+                    ['ལོ་གསར་གྱི་དུས་ཆེན་སྐབས་ཚང་མས་གོས་གསར་པ་གྱོན་ནས་དགའ་སྟོན་བྱེད།', ['ལོ་གསར་','སྐབས་སུ་','ཚང་མས་','དགའ་སྟོན་','བྱེད།']],
+                    ['བདེ་སྐྱིད་ཀྱི་འཚོ་བ་ནི་རང་ཉིད་ཀྱི་བརྩོན་འགྲུས་ལ་བརྟེན་ནས་འབྱུང་།', ['བདེ་སྐྱིད་','ནི་','བརྩོན་འགྲུས་','ལ་','བརྟེན་ནས་འབྱུང་།']],
+                    ['སློབ་གྲྭའི་ལྡུམ་རའི་ནང་དུ་མེ་ཏོག་དམར་སེར་མང་པོ་བཞད་འདུག', ['ལྡུམ་རའི་','ནང་དུ་','མེ་ཏོག་','མཛེས་པོ་','བཞད།']],
+                    ['བྱིས་པ་རྣམས་ཀྱིས་རྩྭ་ཐང་སྟེང་དགའ་སྤྲོའི་ངང་རྩེད་མོ་རྩེ་བཞིན་འདུག', ['བྱིས་པ་','རྣམས་','དགའ་སྤྲོའི་','ངང་','རྩེད་མོ་རྩེ།']],
+                    ['ཤེས་བྱ་ཡོན་ཏན་ནི་མི་ཚེའི་ནང་གི་ནོར་བུ་རྩ་ཆེ་ཤོས་ཡིན།', ['ཡོན་ཏན་','ནི་','མི་ཚེའི་','ནོར་བུ་','མཆོག་ཡིན།']],
+                    ['སེམས་པ་བཟང་པོ་ཡོད་ན་ས་ཆ་གང་དུ་སོང་ཡང་གྲོགས་པོ་མང་པོ་ཡོང་།', ['སེམས་བཟང་','ཡོད་ན་','གང་དུ་','སོང་ཡང་','གྲོགས་མང་།']],
+                    ['ཁ་བ་བབས་རྗེས་རི་བོ་ཐམས་ཅད་དཀར་པོ་དཀར་རྐྱང་དུ་གྱུར་འདུག', ['ཁ་བ་','བབས་པས་','རི་བོ་','དཀར་པོར་','གྱུར།']],
+                    ['སྨན་པ་བཟང་པོས་ནད་པའི་སྡུག་བསྔལ་སེལ་བར་བརྩོན་པ་ཆེན་པོ་བྱེད།', ['སྨན་པས་','ནད་པའི་','ནད་གཞི་','ལེགས་པར་','བཅོས།']],
+                    ['འབྲོག་པ་རྣམས་ཀྱིས་རྩྭ་ཐང་ཆེན་པོར་གཡག་དང་ལུག་མང་པོ་འཚོ།', ['འབྲོག་པས་','རྩྭ་ཐང་','དུ་','ཕྱུགས་ཟོག་','འཚོ།']],
+                    ['གླུ་གཞས་སྙན་པོ་བླངས་ནས་ཚང་མའི་སེམས་ལ་དགའ་སྤྲོ་བསྐྲུན།', ['གླུ་གཞས་','སྙན་པོས་','སེམས་ལ་','དགའ་སྤྲོ་','སྟེར།']],
+                    ['དཔེ་མཛོད་ཁང་ནང་དུ་སྐད་ཅོར་མི་རྒྱག་པར་ཁུ་སིམ་པོར་དེབ་ཀློག་དགོས།', ['དཔེ་མཛོད་','ཁང་དུ་','ཁུ་སིམ་','པོར་','དེབ་ཀློག་དགོས།']],
+                    ['མིག་གིས་ཡི་གེ་ཀློག་སྐབས་འོད་གསལ་བའི་ས་ཆར་བསྡད་ན་མིག་ལ་ཕན།', ['འོད་གསལ་','ས་རུ་','དཔེ་དེབ་','བཀླགས་ན་','བཟང་།']],
+                    ['ཕན་ཚུན་བར་མཐུན་སྒྲིལ་བྱས་ན་དཀའ་ངལ་ཆེན་པོ་ཡང་སེལ་ཐུབ།', ['མཐུན་སྒྲིལ་','བྱས་ན་','དཀའ་ངལ་','ཀུན་ལས་','རྒྱལ།']],
+                    ['སློབ་སྦྱོང་ལ་དཀའ་ལས་བརྒྱབ་ན་མཐར་གྲུབ་འབྲས་བཟང་པོ་ཐོབ་ངེས་ཡིན།', ['འབད་བརྩོན་','བྱས་ན་','གྲུབ་འབྲས་','བཟང་པོ་','ཐོབ།']],
+                    ['རི་བོའི་སྟེང་གི་ཤིང་ནགས་གཅེས་སྤྲས་བྱས་ན་ཆར་ཆུ་དུས་སུ་འབབ།', ['ཤིང་ནགས་','སྲུང་སྐྱོབ་','བྱས་ན་','ཁོར་ཡུག་','མཛེས།']],
+                    ['ཉིན་རེ་བཞིན་བོད་ཡིག་གི་ཚིག་གསར་རེ་སྦྱངས་ན་ཡོན་ཏན་འཕེལ།', ['ཉིན་རེར་','ཚིག་གསར་','རེ་སྦྱངས་','ན་','མཁས་པར་འགྱུར།']]
+                ].map(([clue, words]) => ['རྒྱུན་སྤྱོད་བརྗོད་པ།', clue, words, `བརྗོད་པ་འགྲིག་པ་ནི། 「${words.join(' ')}」ཞེས་པ་འདི་ཡིན།`]))
+            ],
+
+            intermediate: [
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'སེམས་ཤུགས་དང་འབད་བརྩོན་ཆེན་པོ་ཡོད་ན་བྲག་རྡོ་མཁྲེགས་པོ་ལ་ཡང་བུ་ག་འབིགས་ཐུབ།', ['བརྩོན་འགྲུས་','ཅན་གྱིས་','རྡོ་ལ་','ཨི་ཁུང་','འབིགས།'], 'བརྩོན་འགྲུས་ཆེན་པོས་འབད་ན་དཀའ་ངལ་གང་ཡང་སེལ་ཐུབ་པའི་དོན་ཡིན།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'ཅང་ཤེས་མགྱོགས་པོ་ཡིན་མིན་བང་རྩལ་འགྲན་ན་རྟོགས་ཤིང་། མི་ཡོན་ཏན་ཅན་ཡིན་མིན་གཏམ་གླེང་བྱས་ན་རྟོགས།', ['རྟ་མགྱོགས་པ་','རྒྱུགས་ན་ཤེས།','མི་མཁས་པ་','བཤད་ན་','ཤེས།'], 'མི་ཞིག་ལ་ཤེས་ཡོན་ཡོད་མེད་ནི་ཁོང་གི་གཏམ་བཤད་དང་བྱ་སྤྱོད་ལས་རྟོགས་ཐུབ།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'ལོ་འགོར་ཞིང་ཁར་འབྲུ་སོན་མ་བཏབ་ཚེ། ལོ་མཇུག་ཏུ་ལོ་ཏོག་གི་སྟོན་ཐོག་བསྡུ་རྒྱུ་མེད།', ['དཔྱིད་ཀ་','སོན་མ་བཏབ་ན།','སྟོན་ཀ་','འབྲས་བུ་','མི་འབྱུང་།'], 'གཞོན་དུས་སློབ་སྦྱོང་མ་བྱས་ན་རྒས་དུས་ཡོན་ཏན་གྱི་འབྲས་བུ་མི་ཐོབ་པའི་དོན་ཡིན།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'རིན་པོ་ཆེ་ས་འོག་ཏུ་སྦས་ནས་བཞག་ཀྱང་དེའི་འོད་ཟེར་བར་སྣང་དུ་འཕྲོ་བར་བྱེད།', ['གསེར་','ས་འོག་ཏུ་ཡོད་ཀྱང་','འོད་','ནམ་མཁར་','འཕྲོ།'], 'མི་བཟང་པོ་དང་ཡོན་ཏན་ཅན་གང་དུ་བཞུགས་ཀྱང་མཚན་སྙན་ཕྱོགས་ཀུན་ཏུ་ཁྱབ།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'མི་ངན་གྱིས་རང་ཉིད་ཀྱི་ནོར་འཁྲུལ་ཆེན་པོ་མི་མཐོང་བར། མི་གཞན་གྱི་སྐྱོན་ཆུང་ངུ་དེ་འཚོལ་བར་བྱེད།', ['རང་སྐྱོན་','རི་བོ་ཙམ་མི་མཐོང་།','གཞན་སྐྱོན་','ཤིག་ཙམ་','མཐོང་།'], 'རང་སྐྱོན་མི་མཐོང་བར་གཞན་གྱི་སྐྱོན་ཆུང་ངུ་འཚོལ་བ་མི་འོས་པའི་བསླབ་བྱ་ཡིན།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'ཚང་མ་ཕན་ཚུན་སེམས་མཐུན་རྡོག་རྩ་གཅིག་སྒྲིལ་བྱས་ཚེ་བྱ་བ་ཐམས་ཅད་ལེགས་པར་འགྲུབ་ཐུབ།', ['མཐུན་སྒྲིལ་','ཡོད་ན་','བྱ་བ་','ཐམས་ཅད་','འགྲུབ།'], 'མཐུན་སྒྲིལ་རྡོག་རྩ་གཅིག་སྒྲིལ་བྱས་ན་དོན་ཆེན་ཐམས་ཅད་འགྲུབ་ཐུབ།'],
+                ...([
+                    ['ཤེས་བྱ་ཡོན་ཏན་མེད་པའི་མི་ནི་ཉིན་མོར་ཡང་མིག་གིས་ལམ་མི་མཐོང་བའི་ལོང་བ་དང་འདྲ།', ['ཤེས་རིག་','མེད་པའི་','མི་དེ།','ཉིན་མོའི་','ལོང་བ་འདྲ།']],
+                    ['སློབ་སྦྱོང་ལ་དཀའ་ལས་མ་བརྒྱབ་པར་མཁས་པ་ཆགས་རྒྱུ་ནི་ཤིང་སྐམ་པོ་ལས་མེ་ཏོག་རེ་བ་དང་འདྲ།', ['འབད་བརྩོན་','མེད་པར་','མཁས་པ་','འབྱུང་བའི་','ཐབས་མེད།']],
+                    ['མི་གཅིག་གིས་ཇུས་གཏོགས་བྱས་པ་ལས་མི་མང་པོས་གྲོས་བསྡུར་བྱས་ན་ཐབས་ཤེས་བཟང་པོ་རྙེད།', ['མི་གཅིག་','བློ་ལས་','མི་མང་','གྲོས་བསྡུར་','བཟང་།']],
+                    ['ཆུ་བོ་ཆེན་པོ་ལྷོད་པོར་འབབ་ཅིང་། ཡོན་ཏན་ཅན་གྱི་མི་རྣམས་ང་རྒྱལ་མེད་པར་ཞི་དུལ་ལྡན།', ['ཆུ་ཆེན་','ལྷོད་པོར་འབབ།','མཁས་པ་','ང་རྒྱལ་','མེད།']],
+                    ['བྱ་བ་གང་ཞིག་འགོ་བཙུགས་ཟིན་ནས་མཐའ་མ་འཁྱོལ་བར་དུ་བརྩོན་འགྲུས་ལྷོད་མི་རུང་།', ['བྱ་བ་','གང་བརྩམས་','མཐའ་རུ་','འཁྱོལ་བར་','བྱེད་དགོས།']],
+                    ['སྐད་ཆ་མང་པོ་བཤད་པ་ལས་དོན་དངོས་ཀྱི་ཐོག་ནས་ལས་ཀ་གཅིག་བསྒྲུབས་ན་ཕན་ཐོགས་ཆེ།', ['སྟོང་གཏམ་','མང་པོ་','བཤད་པ་ལས་','ལག་ལེན་','གཅིག་བཟང་།']],
+                    ['མེ་ཏོག་ལ་དྲི་བསུང་ཞིམ་པོ་ཡོད་ན་སྦྲང་མ་རྒྱང་རིང་ནས་འཕུར་ཏེ་རང་བཞིན་གྱིས་འདུ་བར་འགྱུར།', ['མེ་ཏོག་','དྲི་ཞིམ་','ཡོད་ན་','བུང་བ་','རང་འདུ།']],
+                    ['རང་གི་ལུང་པར་བསྡད་ན་རྒྱལ་པོ་ཡིན་ཡང་མཐོང་རྒྱ་ཆུང་བས། ཕྱོགས་སུ་བསྐྱོད་ན་མཐོང་ཐོས་མང་།', ['ཕ་ཡུལ་','གཅིག་ཏུ་','བསྡད་པ་ལས་','ཕྱོགས་བསྐྱོད་','མཐོང་རྒྱ་ཆེ།']],
+                    ['ནོར་ལོངས་སྤྱོད་ནི་རྐུན་མས་འཁྱེར་ཐུབ་ཀྱང་། རང་རྒྱུད་ཀྱི་ཤེས་རབ་ནི་སུས་ཀྱང་འཕྲོག་མི་ཐུབ།', ['ནོར་རྫས་','གཞན་གྱིས་','འཕྲོག་ཐུབ་ཀྱང་','ཡོན་ཏན་','འཕྲོག་མི་ཐུབ།']],
+                    ['གཞན་ལ་ཚིག་རྩུབ་པོ་བཤད་ན་རང་ལ་ཡང་ལན་ངན་པ་འཁོར་བ་ནི་བྲག་ཅ་དང་འདྲ།', ['ཚིག་ངན་','གཞན་ལ་','བཤད་ན་','རང་ལ་','བྲག་ཅ་འཁོར།']],
+                    ['བྱ་བ་ཆུང་ངུ་རྣམས་ལ་སྣང་མེད་མི་བྱེད་པར་ཞིབ་ཚགས་པོས་བསྒྲུབས་ན་སྐྱོན་ཆེན་པོ་མི་འབྱུང་།', ['བྱ་བ་','ཆུང་ངུར་','སྣང་མེད་','བྱས་ན་','སྐྱོན་ཆེན་འབྱུང་།']],
+                    ['གྲོགས་པོ་ངན་པ་དང་འགྲོགས་ན་སྦྲུལ་དུག་ཅན་དང་འགྲོགས་པ་ལྟར་རང་ལ་གནོད་པ་སྐྱེལ།', ['གྲོགས་ངན་','བསྟེན་ན་','རང་གི་','སྤྱོད་པ་','ཉམས་པར་འགྱུར།']],
+                    ['དཀའ་ངལ་འཕྲད་སྐབས་སེམས་ཤུགས་མི་ཆག་པར་ཐབས་ཤེས་བཙལ་ན་མཐར་རྒྱལ་ཁ་ཐོབ།', ['དཀའ་ངལ་','འཕྲད་ཀྱང་','སེམས་ཤུགས་','མ་ཆག་ན་','རྒྱལ་ཁ་ཐོབ།']],
+                    ['རི་མཐོན་པོའི་རྩེ་མོར་འཛེགས་ན་གཞི་ནས་འཇིག་རྟེན་གྱི་ཡུལ་ལྗོངས་རྒྱ་ཆེན་པོ་མཐོང་ཐུབ།', ['རི་རྩེར་','འཛེགས་ན་','ཡུལ་ལྗོངས་','རྒྱ་ཆེ་','མཐོང་ཐུབ།']],
+                    ['བློ་གྲོས་དང་བརྩོན་འགྲུས་གཉིས་ཟུང་དུ་འབྲེལ་ན་འཇིག་རྟེན་ན་འགྲུབ་དཀའ་བའི་བྱ་བ་གང་ཡང་མེད།', ['ཤེས་རབ་','བརྩོན་འགྲུས་','འཛོམས་ན་','མི་འགྲུབ་','བྱ་བ་མེད།']],
+                    ['སྐད་ཆ་མ་བཤད་གོང་དུ་བསམ་བློ་ཐེངས་གསུམ་བཏང་ན་ཚིག་ནོར་བ་མི་འབྱུང་།', ['གཏམ་མ་','བཤད་གོང་','བསམ་བློ་','ཞིབ་ཏུ་','གཏོང་དགོས།']],
+                    ['དགེ་རྒན་བཟང་པོའི་ལམ་སྟོན་འོག་སློབ་མ་རྣམས་མཁས་པའི་གོ་འཕང་དུ་སླེབས་ཐུབ།', ['དགེ་རྒན་','བཟང་པོས་','སློབ་མ་','མཁས་པར་','སྐྱེད་སྲིང་བྱེད།']],
+                    ['རང་གིས་མི་ཤེས་པའི་དོན་རྣམས་ངོ་ཚ་མི་བྱེད་པར་གཞན་ལ་དྲིས་ན་ཤེས་པར་འགྱུར།', ['མི་ཤེས་','པ་རྣམས་','གཞན་ལ་','དྲིས་ན་','མཁས་པར་འགྱུར།']],
+                    ['བྱམས་བརྩེ་དང་སྙིང་རྗེ་ནི་མིའི་རིགས་ཀྱི་ཞི་བདེ་དང་བདེ་སྐྱིད་ཀྱི་རྩ་བ་ཡིན།', ['བྱམས་བརྩེ་','ནི་','ཞི་བདེའི་','རྩ་བ་','ཡིན།']],
+                    ['ཕ་མེས་ཀྱི་ཤེས་རིག་དང་ལེགས་བཤད་རྣམས་མི་ཉམས་རྒྱུན་འཛིན་དང་དར་སྤེལ་གཏོང་དགོས།', ['སྲོལ་རྒྱུན་','རིག་གནས་','མི་ཉམས་','རྒྱུན་འཛིན་','བྱེད་དགོས།']],
+                    ['སེམས་ལ་ང་རྒྱལ་ཆེ་ན་ཡོན་ཏན་གསར་པ་སློབ་པའི་སྒོ་མོ་འགག་པར་འགྱུར།', ['ང་རྒྱལ་','ཆེ་ན་','ཡོན་ཏན་','གསར་པ་','མི་འབྱུང་།']],
+                    ['ནགས་ཚལ་སྟུག་པོ་ཡོད་ན་ཆུ་མིག་མི་སྐམ་ཞིང་ས་གཞི་གཤིན་པོར་གནས།', ['ཤིང་ནགས་','རྒྱས་ན་','ཆུ་མིག་','མི་སྐམ་','གནས།']],
+                    ['ཉིན་རེའི་དུས་ཚོད་དམ་འཛིན་བྱས་ན་ལོ་གཅིག་གི་ནང་དུ་ཡོན་ཏན་མང་པོ་སྦྱོང་ཐུབ།', ['ཉིན་རེའི་','དུས་ཚོད་','བཟང་པོར་','བེད་སྤྱོད་','གཏོང་དགོས།']],
+                    ['མི་ཚང་མར་རང་རང་གི་ལེགས་ཆ་རེ་ཡོད་པས་གཞན་ལ་བརྩི་མཐོང་བྱེད་དགོས།', ['མི་ཀུན་','ལ་','ལེགས་ཆ་','རེ་ཡོད་','པས་བཀུར་དགོས།']],
+                    ['བདེན་པའི་ལམ་དུ་བསྐྱོད་ན་ནམ་ཡང་འགྱོད་པ་མི་སྐྱེ་ཞིང་སེམས་པ་བདེ།', ['བདེན་པའི་','ལམ་དུ་','བསྐྱོད་ན་','ནམ་ཡང་','འགྱོད་པ་མེད།']],
+                    ['ཁ་ཟས་ཚོད་ཟིན་པར་ཟོས་ན་ནད་མེད་ཅིང་ལུས་པོ་ཡང་བར་འགྱུར།', ['ཁ་ཟས་','ཚོད་ཟིན་','པར་ཟོས་ན་','ལུས་ཁམས་','བདེ།']],
+                    ['བསམ་བློ་རྒྱ་ཆེན་པོ་བཏང་ན་དཀའ་ངལ་ཆུང་ངུ་རྣམས་ཀྱིས་སེམས་མི་འཁྲུག', ['བློ་རྒྱ་','ཡངས་ན་','དཀའ་ངལ་','ཆུང་ངུས་','སེམས་མི་འཁྲུག']],
+                    ['ལག་ལེན་དངོས་ཀྱི་ཐོག་ནས་ཉམས་མྱོང་བསགས་ན་ཤེས་བྱ་བརྟན་པོར་འགྱུར།', ['ལག་ལེན་','དངོས་ལས་','ཉམས་མྱོང་','ཟབ་མོ་','ཐོབ།']],
+                    ['གཞན་གྱིས་རང་ལ་དྲིན་བཏགས་པ་རྣམས་ནམ་ཡང་མི་བརྗེད་པར་དྲིན་ལན་འཇལ་དགོས།', ['བྱས་པ་','དྲིན་གཟོ་','བྱེད་པ་','ཡ་རབས་','སྤྱོད་པ་ཡིན།']],
+                    ['རི་བོའི་རྩ་བ་བརྟན་པོ་ཡོད་ན་རླུང་འཚུབ་ཆེན་པོས་ཀྱང་གཡོ་མི་ཐུབ།', ['རྩ་བ་','བརྟན་ན་','རླུང་འཚུབ་','ཆེན་པོས་','གཡོ་མི་ཐུབ།']],
+                    ['སློབ་གྲྭ་ནི་མ་འོངས་པའི་ཤེས་ལྡན་མི་སྣ་སྐྱེད་སྲིང་བྱེད་སའི་ཞིང་ས་ཡིན།', ['སློབ་གྲྭ་','ནི་','ཤེས་ལྡན་','སྐྱེད་སྲིང་','བྱེད་ས་ཡིན།']],
+                    ['དཔེ་དེབ་བཟང་པོ་ནི་མི་ཚེའི་ལམ་སྟོན་བྱེད་པའི་གྲོགས་པོ་མཆོག་ཡིན།', ['དཔེ་དེབ་','བཟང་པོ་','ནི་','གྲོགས་པོ་','མཆོག་ཡིན།']],
+                    ['ཞི་བདེ་དང་མཛའ་བརྩེ་ནི་འཛམ་གླིང་མི་དམངས་ཀུན་གྱི་ཐུན་མོང་གི་རེ་བ་ཡིན།', ['ཞི་བདེ་','ནི་','འགྲོ་བ་','ཀུན་གྱི་','རེ་བ་ཡིན།']],
+                    ['རང་གི་ལས་འགན་ལེགས་པར་བསྒྲུབས་ན་སྤྱི་ཚོགས་ལ་ཕན་ཐོགས་ཆེན་པོ་ཡོང་།', ['རང་གི་','ལས་འགན་','ལེགས་པར་','བསྒྲུབ་པར་','བྱ།']],
+                    ['ཆུ་མིག་གཙང་མ་བསྲུངས་ན་གྲོང་ཚོའི་མི་ཕྱུགས་ཀུན་ལ་ཕན་ཐོགས་ཡོད།', ['ཆུ་མིག་','གཙང་མར་','བསྲུངས་ན་','ཀུན་ལ་','ཕན་ཐོགས།']],
+                    ['གསར་གཏོད་ཀྱི་བསམ་བློ་ཡོད་ན་ཤེས་རིག་དང་ཚན་རིག་གོང་འཕེལ་འགྲོ།', ['གསར་གཏོད་','བྱས་ན་','ཤེས་རིག་','གོང་དུ་','འཕེལ།']],
+                    ['སེམས་རྩེ་གཅིག་ཏུ་བསྒྲིམས་ནས་དཔེ་ཆ་བཀླགས་ན་དོན་རྣམས་མྱུར་དུ་རྟོགས།', ['སེམས་རྩེ་','གཅིག་གིས་','སྦྱངས་ན་','དོན་རྣམས་','རྟོགས།']],
+                    ['རྒན་རབས་ཀྱི་ཉམས་མྱོང་དང་གཞོན་ནུའི་སྙིང་སྟོབས་ཟུང་དུ་འབྲེལ་དགོས།', ['རྒན་པའི་','ཉམས་མྱོང་','དང་','གཞོན་པའི་','སྙིང་སྟོབས།']],
+                    ['མི་ཚེ་ཐུང་ངུའི་ནང་དུ་དོན་སྙིང་ལྡན་པའི་བྱ་བ་བཟང་པོ་སྒྲུབ་དགོས།', ['མི་ཚེ་','འདིར་','དོན་ལྡན་','བྱ་བ་','སྒྲུབ་དགོས།']],
+                    ['གནས་ལུགས་བདེན་པ་ལ་བརྟེན་ནས་རྩོད་གཞི་ཐམས་ཅད་ཞི་བའི་ངང་སེལ་དགོས།', ['གནས་ལུགས་','བདེན་པས་','རྩོད་གཞི་','ཞི་བར་','སེལ་དགོས།']],
+                    ['ལོ་གཅིག་གི་འཆར་གཞི་དཔྱིད་ཀ་ནས་འགོ་འཛུགས་ཤིང་ཉིན་གཅིག་གི་འཆར་གཞི་ཞོགས་པ་ནས་འགོ་འཛུགས།', ['ཉིན་གཅིག་','འཆར་གཞི་','ཞོགས་པ་','ནས་','འགོ་འཛུགས།']],
+                    ['མིག་གིས་རྒྱང་རིང་པོར་བལྟས་ན་མདུན་ལམ་ཡངས་པོ་མཐོང་ཐུབ།', ['མིག་རྒྱང་','རིང་ན་','མདུན་ལམ་','ཡངས་པོ་','མཐོང་།']],
+                    ['དཀའ་སྤྱད་འབད་བརྩོན་བྱས་ན་མཐར་རེ་བའི་འབྲས་བུ་སྨིན་ངེས་ཡིན།', ['དཀའ་སྤྱད་','བྱས་ན་','རེ་བའི་','འབྲས་བུ་','སྨིན།']]
+                ].map(([clue, words]) => ['བོད་ཀྱི་གཏམ་དཔེ།', clue, words, `གོ་རིམ་འགྲིག་པ་ནི། 「${words.join(' ')}」ཞེས་པ་འདི་ཡིན།`]))
+            ],
+
+            advanced: [
+                ['ས་སྐྱ་ལེགས་བཤད།', 'ཤེས་བྱ་ཀུན་ལ་མཁས་པའི་སྐྱེས་བུ་དེ་ནི་དུས་རྟག་ཏུ་འགྲོ་བ་གཞན་གྱི་ཕན་བདེའི་དོན་དུ་འབད་བརྩོན་བྱེད།', ['མཁས་པ་','ཡོན་ཏན་ཀུན་ལྡན་དེ།','རྟག་ཏུ་','གཞན་གྱི་དོན་ལ་','བརྩོན།'], 'ས་སྐྱ་པཎྜི་ཏས་མཛད་པའི་ལེགས་བཤད་འཕྲུལ་གྱི་ལྡེ་མིག་ལྟ་བུའི་ཚིགས་བཅད་ཡིན།'],
+                ['ས་སྐྱ་ལེགས་བཤད།', 'ཤེས་བྱ་རིག་པའི་གནས་རྣམས་སང་ཉིན་འཆི་བར་འགྱུར་ཡང་སྐྱེ་བ་ཕྱི་མར་བག་ཆགས་བཟང་པོའི་ཆེད་དུ་སྦྱང་དགོས།', ['རིག་པ་','ནངས་པར་','འཆི་ཡང་','བསླབ།'], 'སྐྱེ་བ་ཕྱི་མར་ཡོན་ཏན་གྱི་བག་ཆགས་འཇོག་པས་སློབ་སྦྱོང་ལ་བརྩོན་དགོས།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'སྟོང་གཏམ་མང་པོ་བཤད་པ་ནི་ཆུ་ཡི་ལྦུ་བ་ལྟར་ཡལ་འགྲོ་ཞིང་། དངོས་སུ་ལས་ཀ་བསྒྲུབས་པ་ནི་གསེར་གྱི་ཐིགས་པ་ལྟར་རྩ་ཆེ།', ['ཁ་བཤད་','ཆུ་ཡི་ལྦུ་བ།','ལག་ལེན་','གསེར་གྱི་','ཐིགས་པ།'], 'སྟོང་གཏམ་མང་པོ་བཤད་པ་ལས་ལག་ལེན་དངོས་ཀྱི་ཐོག་ནས་བྱ་བ་སྒྲུབ་པ་གལ་ཆེ།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'བླང་དོར་འབྱེད་པའི་བློ་གྲོས་མེད་པའི་འབད་བརྩོན་ཙམ་ནི། མིག་མེད་ལོང་བ་ཐང་སྟོང་དུ་འཁྱམས་པ་དང་འདྲ།', ['ཤེས་རབ་','མེད་པའི་','བརྩོན་འགྲུས་ནི།','ལོང་བ་','ཐང་ལ་འཁྱམས་པ་འདྲ།'], 'ཤེས་རབ་དང་བརྩོན་འགྲུས་གཉིས་ཟུང་དུ་འབྲེལ་དགོས་པའི་གདམས་ངག་ཡིན།'],
+                ['ས་སྐྱ་ལེགས་བཤད།', 'མི་ཞིག་ལ་ཡོན་ཏན་ཕུན་སུམ་ཚོགས་པ་ཡོད་ན་སྐྱེ་བོ་ཐམས་ཅད་མ་བོས་པར་ཡང་རང་བཞིན་གྱིས་འཁོར་བར་འགྱུར།', ['ཡོན་ཏན་ལྡན་ན་','སྐྱེ་བོ་ཀུན།','མ་བསྡུས་པར་ཡང་','རང་ཉིད་','འདུ།'], 'མེ་ཏོག་རྒྱང་རིང་ན་ཡོད་ཀྱང་བུང་བ་འདུ་བ་ལྟར་ཡོན་ཏན་ཅན་ལ་ཀུན་གྱིས་བཀུར།'],
+                ['བོད་ཀྱི་གཏམ་དཔེ།', 'དྲང་པོའི་སྐད་ཆ་བཤད་ན་མི་མང་པོའི་རྣ་བར་མི་འགྲོ་ཞིང་། ཤིང་དྲང་པོར་སྐྱེས་ན་མེ་ཤིང་ལ་མི་གཏོང་།', ['གཏམ་དྲང་པོར་','བཤད་ན་','མི་ལ་','མི་','འགྲོ།'], 'བདེན་པའི་གཏམ་དེ་རྣ་བར་སྙན་པོ་མེད་ཀྱང་དོན་ལ་ཕན་ཐོགས་ཆེ།'],
+                ...([
+                    ['མཁས་པ་རང་གི་ཡུལ་ལས་གཞན་དུ་ཕེབས་ན་ཀུན་གྱིས་བཀུར་ཞིང་། ནོར་བུ་རིན་པོ་ཆེ་གཞན་དུ་བྲིན་པ་དང་འདྲ།', ['མཁས་པ་','རང་གི་','ཡུལ་བས་','གཞན་དུ་','བྲིན།']],
+                    ['བླུན་པོས་ཡོན་ཏན་སྦྱོང་རྒྱུར་དཀའ་བར་མཐོང་ནས་སྤོང་ཞིང་། མཁས་པས་དཀའ་བ་ཁྱད་དུ་བསད་ནས་སྦྱོང་བར་བྱེད།', ['བླུན་པོས་','རིག་པ་','སློབ་པ་','སྤོང་།','མཁས་པས་འབད།']],
+                    ['ཆུ་བོ་གཙང་མ་རྒྱ་མཚོར་འདྲེས་ན་དེའི་རོ་ནི་ལན་ཚྭའི་རོ་གཅིག་ཏུ་འགྱུར་བ་ཡིན།', ['ཆུ་བོ་','རྒྱ་མཚོར་','འདྲེས་པ་','ལས་','རོ་གཅིག་འགྱུར།']],
+                    ['ཤིང་སྡོང་ལོ་འབྲས་ཕུན་སུམ་ཚོགས་པ་རྣམས་རྩེ་མོ་དུད་དེ་གུས་པའི་ཚུལ་དུ་གནས་པ་ཡིན།', ['འབྲས་བུ་','ལྡན་པའི་','ཤིང་རྣམས་','རྩེ་མོ་','དུད།']],
+                    ['ཡོན་ཏན་ཆུང་ངུ་ཙམ་ལ་ང་རྒྱལ་བྱེད་པ་ནི་ཆུ་ཕྲན་ཆུང་ངུ་སྒྲ་ཆེན་པོས་འབབ་པ་དང་འདྲ།', ['ཡོན་ཏན་','ཆུང་རྣམས་','ང་རྒྱལ་','ཆེ།','ཆུ་ཕྲན་སྒྲ་ཆེ།']],
+                    ['གཞན་གྱི་སྐྱོན་ཆ་འཚོལ་བ་ལས་རང་གི་སྐྱོན་ལ་བརྟག་དཔྱད་བྱས་ན་ཡར་རྒྱས་འགྲོ།', ['གཞན་སྐྱོན་','འཚོལ་བ་','ལས་','རང་སྐྱོན་','བརྟག་པ་བཟང་།']],
+                    ['བདེན་པ་དང་གནས་ལུགས་ལ་རྒྱབ་རྟེན་བཅོལ་ན་དཔའ་བོ་སྟོང་གི་སྟོབས་དང་མཚུངས།', ['བདེན་པའི་','གནས་ལུགས་','ནི་','སྟོབས་ཤུགས་','མཆོག་ཡིན།']],
+                    ['མེ་ལོང་གཙང་མའི་ནང་དུ་གཟུགས་བརྙན་གསལ་བ་ལྟར་སེམས་དྭངས་ན་ཤེས་རབ་འཆར།', ['སེམས་ཉིད་','དྭངས་ན་','ཤེས་རབ་','གསལ་བར་','འཆར།']],
+                    ['རི་བོ་མཐོན་པོའི་རྩེ་མོར་ཁ་བ་ཆགས་ཀྱང་ཉི་མའི་འོད་ཟེར་གྱིས་བཞུ་བར་བྱེད།', ['ཉི་མའི་','འོད་ཟེར་','གྱིས་','གངས་རི་','བཞུ་བར་བྱེད།']],
+                    ['བསམ་བློ་བཟང་པོས་ཀུན་ནས་བསླངས་པའི་བྱ་བ་ཐམས་ཅད་ལ་བཀྲ་ཤིས་པའི་འབྲས་བུ་འབྱུང་།', ['ཀུན་སློང་','བཟང་ན་','འབྲས་བུ་','བཟང་པོ་','འབྱུང་།']],
+                    ['མཁས་པ་རྣམས་ཀྱིས་དོན་གྱི་སྙིང་པོ་ལེན་ཞིང་བླུན་པོ་རྣམས་ཀྱིས་ཕྱི་ཚུལ་ཙམ་ལ་ཆགས།', ['མཁས་པས་','དོན་གྱི་','སྙིང་པོ་','ལེན་པར་','བྱེད།']],
+                    ['དུས་ཚོད་འདས་ཟིན་པ་རྣམས་གསེར་སྲང་སྟོང་གིས་ཀྱང་ཕྱིར་ཉོ་ཐུབ་པའི་ཐབས་མེད།', ['འདས་པའི་','དུས་ཚོད་','གསེར་གྱིས་','ཉོ་བའི་','ཐབས་མེད།']],
+                    ['རང་གི་སེམས་རྒྱུད་འདུལ་བ་ནི་ཕྱི་རོལ་གྱི་དགྲ་བོ་བཏུལ་བ་ལས་ཀྱང་དཔའ་བོ་མཆོག་ཡིན།', ['རང་སེམས་','འདུལ་བ་','ནི་','དཔའ་བོ་','མཆོག་ཡིན།']],
+                    ['སྐད་ཆ་ཉུང་ཞིང་དོན་ཟབ་པ་ནི་མཁས་པའི་ཁྱད་ཆོས་བླ་ན་མེད་པ་ཡིན།', ['ཚིག་ཉུང་','དོན་ཟབ་','ནི་','མཁས་པའི་','ཁྱད་ཆོས་ཡིན།']],
+                    ['ཆོས་རྣམས་རྒྱུ་དང་རྐྱེན་ལ་བརྟེན་ནས་འབྱུང་བས་རྟེན་ཅིང་འབྲེལ་བར་འབྱུང་བ་ཟེར།', ['ཆོས་ཀུན་','རྒྱུ་རྐྱེན་','ལ་','བརྟེན་ནས་','འབྱུང་།']],
+                    ['བློ་གྲོས་ཀྱི་མིག་དང་ལྡན་ན་འཇིག་རྟེན་གྱི་བླང་དོར་མ་ནོར་བར་གསལ་པོར་མཐོང་།', ['བློ་གྲོས་','མིག་གིས་','བླང་དོར་','གསལ་པོར་','མཐོང་།']],
+                    ['དཀའ་བ་སྤྱད་ནས་བསྒྲུབས་པའི་ཡོན་ཏན་ནི་ནམ་ཡང་མི་ཉམས་པར་བརྟན་པོར་གནས།', ['དཀའ་སྤྱད་','ལས་བྱུང་','ཡོན་ཏན་','བརྟན་པོར་','གནས།']],
+                    ['གཞན་ལ་ཕན་པའི་གཏམ་བཤད་པ་ནི་སྨན་མཆོག་སྦྱིན་པ་དང་ཀུན་ནས་མཚུངས།', ['ཕན་པའི་','གཏམ་ནི་','སྨན་མཆོག་','སྦྱིན་པ་','དང་མཚུངས།']],
+                    ['མཐོང་ཐོས་མང་བའི་མཁས་པ་ལ་འཇིག་རྟེན་གྱི་བྱ་བ་གང་ལ་ཡང་རྨོངས་པ་མེད།', ['མཐོང་ཐོས་','མང་བས་','བྱ་བ་','ཀུན་ལ་','མཁས།']],
+                    ['རང་གཞན་གཉིས་ཀར་ཕན་པའི་ལས་ལ་འཇུག་པ་ནི་སྐྱེས་བུ་དམ་པའི་ལུགས་སྲོལ་ཡིན།', ['རང་གཞན་','གཉིས་ཕན་','བྱ་བ་','དམ་པའི་','ལུགས་ཡིན།']],
+                    ['སྙན་ངག་གི་ཚིག་སྦྱོར་ཕུན་སུམ་ཚོགས་པས་ཀློག་པ་པོའི་ཡིད་དབང་རབ་ཏུ་འཕྲོག', ['སྙན་ངག་','ཚིག་སྦྱོར་','གྱིས་','ཡིད་དབང་','འཕྲོག']],
+                    ['རིག་པའི་གནས་ལྔ་ལ་སྦྱངས་པ་མཐར་ཕྱིན་ན་མཁས་པའི་གོ་འཕང་ཐོབ་པར་འགྱུར།', ['རིག་གནས་','ལྔ་ལ་','སྦྱངས་ན་','མཁས་པར་','འགྱུར།']],
+                    ['སེམས་ཀྱི་ཞི་བདེ་ནི་ཕྱི་རོལ་གྱི་དངོས་པོ་ཁོ་ན་ལས་འབྱུང་བ་མ་ཡིན་པར་ནང་སེམས་ལས་འབྱུང་།', ['སེམས་ཀྱི་','ཞི་བདེ་','ནི་','ནང་སེམས་','ལས་འབྱུང་།']],
+                    ['མི་ཚེའི་རིན་ཐང་ནི་ལོ་གྲངས་མང་ཉུང་ལ་མི་ལྟ་བར་བྱ་བ་བཟང་པོ་བསྒྲུབས་པར་ལྟ།', ['མི་ཚེའི་','རིན་ཐང་','བྱ་བ་','བཟང་པོར་','ལྟ།']],
+                    ['གྲོགས་པོ་དམ་པ་དང་འགྲོགས་ན་རང་ཉིད་ཀྱང་ཡོན་ཏན་ཅན་དུ་འགྱུར་བར་ཐེ་ཚོམ་མེད།', ['དམ་པ་','བསྟེན་ན་','རང་ཡང་','ཡོན་ཏན་','ཅན་དུ་འགྱུར།']],
+                    ['བརྩོན་འགྲུས་ཀྱི་རྟ་ཕོ་ལ་ཞོན་ན་ཤེས་རབ་ཀྱི་གླིང་དུ་མྱུར་དུ་སླེབས་ཐུབ།', ['བརྩོན་འགྲུས་','རྟ་ཡིས་','ཤེས་རབ་','གླིང་དུ་','སླེབས།']],
+                    ['ལེགས་བཤད་རིན་པོ་ཆེའི་གཏེར་ནི་བོད་ཀྱི་རྩོམ་རིག་ལོ་རྒྱུས་ནང་གི་ནོར་བུ་ཡིན།', ['ལེགས་བཤད་','གཏེར་ནི་','རྩོམ་རིག་','ནོར་བུ་','མཆོག་ཡིན།']],
+                    ['སུམ་ཅུ་པ་དང་རྟགས་ཀྱི་འཇུག་པ་ནི་བོད་ཀྱི་བརྡ་སྤྲོད་རིག་པའི་གཞུང་ལུགས་རྩ་བ་ཡིན།', ['སུམ་རྟགས་','གཞུང་ནི་','བརྡ་སྤྲོད་','རིག་པའི་','རྩ་བ་ཡིན།']],
+                    ['ཐོས་པ་མང་དུ་བསགས་པས་བློ་གྲོས་རྒྱས་ཤིང་བསམ་པས་དོན་གྱི་གནད་རྣམས་ངེས།', ['ཐོས་པས་','བློ་རྒྱས་','བསམ་པས་','དོན་གནད་','ངེས།']],
+                    ['བསྒོམས་པས་ཉམས་མྱོང་སྐྱེ་ཞིང་རང་རྒྱུད་ཀྱི་ཉོན་མོངས་ཞི་བར་བྱེད།', ['བསྒོམས་པས་','ཉམས་མྱོང་','སྐྱེ་ཞིང་','སེམས་རྒྱུད་','ཞི།']],
+                    ['རྒྱལ་ཁབ་དང་མི་རིགས་ཀྱི་དར་རྒུད་ནི་སློབ་གསོ་དང་རིག་གནས་ལ་རག་ལས་ཡོད།', ['མི་རིགས་','དར་རྒུད་','ནི་','སློབ་གསོར་','རག་ལས་ཡོད།']],
+                    ['དྲང་བདེན་གྱི་ལམ་ནས་འཚོ་བ་བསྐྱལ་ན་སེམས་ལ་ཞི་བདེ་དང་བག་ཕེབས་འབྱུང་།', ['དྲང་བདེན་','འཚོ་བས་','སེམས་ལ་','ཞི་བདེ་','འབྱུང་།']],
+                    ['ཕ་མེས་ཀྱི་བཀའ་དྲིན་དྲན་པའི་སྒོ་ནས་རང་གི་ཕ་སྐད་གཙང་མ་བཤད་པར་འབད་དགོས།', ['ཕ་སྐད་','གཙང་མ་','བཤད་པར་','འབད་བརྩོན་','བྱེད་དགོས།']],
+                    ['རང་བྱུང་ཁམས་དང་མཐུན་པར་གནས་ན་འགྲོ་བ་མིའི་རིགས་ལ་བདེ་སྐྱིད་རྒྱུན་དུ་གནས།', ['རང་བྱུང་','ཁམས་དང་','མཐུན་ན་','བདེ་སྐྱིད་','རྒྱུན་གནས།']],
+                    ['ཤེས་བྱའི་གནས་ལ་མཐའ་མེད་པས་ཚེ་གང་པོར་སློབ་སྦྱོང་བྱེད་རྒྱུ་ནི་གལ་ཆེ།', ['ཤེས་བྱར་','མཐའ་མེད་','པས་ཚེ་','གང་པོར་','སློབ་སྦྱོང་བྱ།']],
+                    ['བློ་གྲོས་དང་ལྡན་པའི་མི་ཡིས་དུས་དང་རྣམ་པ་ཀུན་ཏུ་བཟང་པོའི་ལས་ལ་བརྩོན།', ['བློ་ལྡན་','མི་ཡིས་','རྟག་ཏུ་','བཟང་པོའི་','ལས་ལ་བརྩོན།']],
+                    ['འབྲས་བུ་བཟང་པོ་འདོད་ན་ཐོག་མར་རྒྱུ་བཟང་པོ་བསགས་དགོས་པ་ཆོས་ཉིད་ཡིན།', ['འབྲས་བུ་','བཟང་པོ་','འདོད་ན་','རྒྱུ་བཟང་','བསགས་དགོས།']],
+                    ['སེམས་ཅན་ཐམས་ཅད་བདེ་བ་འདོད་ཅིང་སྡུག་བསྔལ་མི་འདོད་པ་གཅིག་མཚུངས་ཡིན།', ['འགྲོ་བ་','ཀུན་གྱིས་','བདེ་བ་','འདོད་པ་','གཅིག་མཚུངས་ཡིན།']],
+                    ['མཁས་པའི་གསུང་ལ་ཉན་ན་རྨོངས་པའི་མུན་པ་སེལ་ཞིང་ཤེས་རབ་ཀྱི་སྣང་བ་འཆར།', ['མཁས་པའི་','གསུང་གིས་','རྨོངས་པའི་','མུན་པ་','སེལ་བར་བྱེད།']],
+                    ['ཕན་ཚུན་བཟོད་བསྲན་དང་བསམ་ཤེས་བྱས་ན་ཁྱིམ་ཚང་དང་སྤྱི་ཚོགས་འཆམ་མཐུན་ཡོང་།', ['བཟོད་བསྲན་','བྱས་ན་','སྤྱི་ཚོགས་','འཆམ་མཐུན་','ཡོང་།']],
+                    ['ཉིན་མོའི་བྱ་བ་རྣམས་མཚན་མོ་ཉལ་ཁར་ཕྱིར་དྲན་བྱས་ན་ལེགས་ཉེས་གསལ་པོར་རྟོགས།', ['ཉིན་རེའི་','བྱ་བར་','ཕྱིར་དྲན་','བྱས་ན་','ལེགས་ཉེས་རྟོགས།']],
+                    ['སྤོབས་པ་དང་བརྩོན་འགྲུས་ཡོད་ན་རི་བོ་མཐོན་པོའི་རྩེ་མོར་ཡང་འཛེགས་ཐུབ།', ['སྤོབས་པ་','ཡོད་ན་','རི་རྩེ་','མཐོན་པོར་','འཛེགས་ཐུབ།']],
+                    ['དཔྱོད་ཤེས་ཀྱི་བློ་གྲོས་ལྡན་ན་བདེན་རྫུན་གྱི་དབྱེ་བ་མ་ནོར་བར་འབྱེད་ཐུབ།', ['དཔྱོད་ཤེས་','ལྡན་ན་','བདེན་རྫུན་','དབྱེ་བ་','འབྱེད་ཐུབ།']],
+                    ['རིག་གཞུང་གི་གཏེར་མཛོད་སྲུང་སྐྱོབ་བྱེད་རྒྱུ་ནི་མི་རབས་གསར་པའི་འགན་འཁྲི་ཡིན།', ['རིག་གཞུང་','སྲུང་སྐྱོབ་','མི་རབས་','གསར་པའི་','འགན་འཁྲི་ཡིན།']]
+                ].map(([clue, words]) => ['བོད་ཀྱི་ལེགས་བཤད།', clue, words, `གོ་རིམ་འགྲིག་པ་ནི། 「${words.join(' ')}」ཞེས་པ་འདི་ཡིན།`]))
+            ]
+        };
+
+        /* Build unified QUESTION_BANK dynamically from compact definitions (50 per mode × level = 600) */
+        const QUESTION_BANK = { syllable: {}, vocab: {}, spelling: {}, proverb: {} };
+
+        ['beginner', 'intermediate', 'advanced'].forEach(lvl => {
+            QUESTION_BANK.syllable[lvl] = SYLLABLE_RAW[lvl].map((item, idx) => {
+                if (Array.isArray(item[2])) {
+                    // Assembly question
+                    const [category, clue, slots, answerSequence, extra, resultWord, explanation] = item;
+                    return {
+                        id: idx,
+                        type: 'assembly',
+                        category,
+                        prompt: `གཤམ་གྱི་ཡི་གེའི་ཆ་ཤས་རྣམས་གོ་རིམ་ལྟར་བསྒྲིགས་ནས་「${resultWord}」ཞེས་པའི་ཚིག་འབྲུ་བཟོས་དང་།`,
+                        clue,
+                        slots,
+                        pieces: [...answerSequence, ...extra],
+                        answerSequence,
+                        resultWord,
+                        explanation
+                    };
+                } else {
+                    // Choice question
+                    const [category, prompt, subprompt, options, ansIdx, explanation] = item;
+                    return {
+                        id: idx,
+                        type: 'choice',
+                        category,
+                        prompt,
+                        subprompt,
+                        options,
+                        answer: options[ansIdx],
+                        explanation
+                    };
+                }
+            });
+
+            QUESTION_BANK.vocab[lvl] = VOCAB_RAW[lvl].map(([category, prompt, subprompt, options, explanation], idx) => ({
+                id: idx,
+                type: 'choice',
+                category,
+                prompt,
+                subprompt,
+                options,
+                answer: options[0],
+                explanation
+            }));
+
+            QUESTION_BANK.spelling[lvl] = SPELLING_RAW[lvl].map(([category, prompt, subprompt, options, explanation], idx) => ({
+                id: idx,
+                type: 'choice',
+                category,
+                prompt,
+                subprompt,
+                options,
+                answer: options[0],
+                explanation
+            }));
+
+            QUESTION_BANK.proverb[lvl] = PROVERB_RAW[lvl].map(([category, clue, words, explanation], idx) => ({
+                id: idx,
+                type: 'proverb',
+                category,
+                prompt: 'གོ་དོན་འགྲེལ་བཤད་ལ་གཞིགས་ནས་ཚིག་དུམ་རྣམས་གོ་རིམ་ལྟར་སྒྲིགས་དང་།',
+                clue: `གོ་དོན། ${clue}`,
+                words,
+                explanation
+            }));
+        });
+
+        /* -------------------------------------------------------------------------- */
+        /* 2. APPLICATION STATE & LOCAL STORAGE PERSISTENCE                           */
+        /* -------------------------------------------------------------------------- */
+
+        const STORAGE_KEY = 'tibetan_game_state_v2';
+        const QUESTIONS_PER_SESSION = 20;
+
+        let appState = {
+            difficulty: 'beginner',      // 'beginner' | 'intermediate' | 'advanced'
+            theme: 'dark',               // 'dark' (མཚན་མོ།) | 'light' (ཉིན་མོ།)
+            fontSize: 'normal',          // 'normal' | 'large' | 'xlarge'
+            fontFamily: 'modern',        // 'modern' | 'traditional' | 'monlam'
+            soundEnabled: true,
+            totalScore: 0,
+            highScore: 0,
+            totalStars: 0,
+            seenQuestions: {}            // e.g. { "syllable_beginner": [0, 1, 2...] }
+        };
+
+        let session = {
+            mode: null,
+            questions: [],
+            currentIndex: 0,
+            roundScore: 0,
+            correctCount: 0,
+            streak: 0,
+            maxStreak: 0,
+            answered: false,
+            selectedItems: [],
+            shuffledPool: []
+        };
+
+        function loadState() {
+            try {
+                const saved = localStorage.getItem(STORAGE_KEY);
+                if (saved) {
+                    const parsed = JSON.parse(saved);
+                    appState = {
+                        ...appState,
+                        ...parsed,
+                        seenQuestions: parsed.seenQuestions || {}
+                    };
+                }
+            } catch (e) {
+                console.warn('Could not load saved progress:', e);
+            }
+            applyVisualSettings();
+            updateGlobalStatsUI();
+        }
+
+        function saveState() {
+            try {
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+            } catch (e) {
+                console.warn('Could not save progress:', e);
+            }
+            updateGlobalStatsUI();
+        }
+
+        function resetProgress() {
+            appState.totalScore = 0;
+            appState.highScore = 0;
+            appState.totalStars = 0;
+            appState.seenQuestions = {};
+            saveState();
+            closeModal('settings-modal');
+            playTone('click');
+        }
+
+        function getSeenKey(mode, difficulty) {
+            return `${mode}_${difficulty}`;
+        }
+
+        function getSeenList(mode, difficulty) {
+            const key = getSeenKey(mode, difficulty);
+            if (!Array.isArray(appState.seenQuestions[key])) {
+                appState.seenQuestions[key] = [];
+            }
+            return appState.seenQuestions[key];
+        }
+
+        function markQuestionsSeen(mode, difficulty, questionIds) {
+            const key = getSeenKey(mode, difficulty);
+            const existing = new Set(getSeenList(mode, difficulty));
+            questionIds.forEach(id => existing.add(id));
+            appState.seenQuestions[key] = Array.from(existing);
+            saveState();
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 3. WEB AUDIO API SYNTHESIZED SOUND EFFECTS                                 */
+        /* -------------------------------------------------------------------------- */
+
+        let audioCtx = null;
+
+        function getAudioContext() {
+            if (!audioCtx) {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                if (AudioContext) {
+                    audioCtx = new AudioContext();
+                }
+            }
+            if (audioCtx && audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+            return audioCtx;
+        }
+
+        function playTone(type) {
+            if (!appState.soundEnabled) return;
+            try {
+                const ctx = getAudioContext();
+                if (!ctx) return;
+
+                const now = ctx.currentTime;
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+
+                if (type === 'click') {
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(520, now);
+                    osc.frequency.exponentialRampToValueAtTime(680, now + 0.06);
+                    gain.gain.setValueAtTime(0.08, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
+                    osc.start(now);
+                    osc.stop(now + 0.07);
+                } else if (type === 'correct') {
+                    const freqs = [523.25, 659.25, 783.99];
+                    freqs.forEach((f, idx) => {
+                        const o = ctx.createOscillator();
+                        const g = ctx.createGain();
+                        o.type = 'triangle';
+                        o.frequency.setValueAtTime(f, now + idx * 0.06);
+                        g.gain.setValueAtTime(0.11, now + idx * 0.06);
+                        g.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.06 + 0.35);
+                        o.connect(g);
+                        g.connect(ctx.destination);
+                        o.start(now + idx * 0.06);
+                        o.stop(now + idx * 0.06 + 0.36);
+                    });
+                } else if (type === 'wrong') {
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(220, now);
+                    osc.frequency.linearRampToValueAtTime(165, now + 0.25);
+                    gain.gain.setValueAtTime(0.09, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+                    osc.start(now);
+                    osc.stop(now + 0.26);
+                } else if (type === 'fanfare') {
+                    const notes = [523.25, 659.25, 783.99, 1046.50];
+                    notes.forEach((f, i) => {
+                        const o = ctx.createOscillator();
+                        const g = ctx.createGain();
+                        o.type = 'triangle';
+                        o.frequency.setValueAtTime(f, now + i * 0.09);
+                        g.gain.setValueAtTime(0.12, now + i * 0.09);
+                        g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.09 + 0.45);
+                        o.connect(g);
+                        g.connect(ctx.destination);
+                        o.start(now + i * 0.09);
+                        o.stop(now + i * 0.09 + 0.46);
+                    });
+                }
+            } catch (e) {
+                // Fail silently if audio blocked
+            }
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 4. UI & SETTINGS MANAGEMENT                                                */
+        /* -------------------------------------------------------------------------- */
+
+        function applyVisualSettings() {
+            const htmlEl = document.documentElement;
+            htmlEl.classList.remove('theme-light', 'theme-dark');
+            htmlEl.classList.add(`theme-${appState.theme || 'dark'}`);
+
+            htmlEl.classList.remove('text-scale-normal', 'text-scale-large', 'text-scale-xlarge');
+            htmlEl.classList.add(`text-scale-${appState.fontSize}`);
+
+            document.body.classList.remove('font-traditional-mode', 'font-monlam-mode');
+            if (appState.fontFamily === 'traditional') {
+                document.body.classList.add('font-traditional-mode');
+            } else if (appState.fontFamily === 'monlam') {
+                document.body.classList.add('font-monlam-mode');
+            }
+
+            // Update Day / Night Theme Buttons
+            const isLight = appState.theme === 'light';
+            const headerThemeIcon = document.getElementById('header-theme-icon');
+            const headerThemeLabel = document.getElementById('header-theme-label');
+            if (headerThemeIcon && headerThemeLabel) {
+                headerThemeIcon.textContent = isLight ? '🌙' : '☀️';
+                headerThemeLabel.textContent = isLight ? 'མཚན་མོ།' : 'ཉིན་མོ།';
+            }
+
+            ['light', 'dark'].forEach(th => {
+                const btn = document.getElementById(`theme-btn-${th}`);
+                if (!btn) return;
+                btn.className = (appState.theme || 'dark') === th
+                    ? 'theme-btn py-2 px-3 rounded-xl border border-saffron-400 bg-saffron-400/20 text-saffron-300 text-xs sm:text-sm font-bold transition flex items-center justify-center gap-1.5'
+                    : 'theme-btn py-2 px-3 rounded-xl border border-white/15 bg-lapis-950/60 text-parchment-200/80 text-xs sm:text-sm font-medium transition flex items-center justify-center gap-1.5';
+            });
+
+            // Update Difficulty Buttons
+            ['beginner', 'intermediate', 'advanced'].forEach(diff => {
+                const btn = document.getElementById(`diff-btn-${diff}`);
+                if (!btn) return;
+                if (appState.difficulty === diff) {
+                    btn.className = 'diff-btn py-2.5 px-2 rounded-xl border border-saffron-400 bg-saffron-400/20 text-saffron-300 text-center transition font-bold text-sm sm:text-base flex flex-col items-center justify-center gap-0.5 shadow-sm';
+                } else {
+                    btn.className = 'diff-btn py-2.5 px-2 rounded-xl border border-white/10 bg-lapis-950/60 text-parchment-200/75 hover:border-white/25 text-center transition font-semibold text-sm sm:text-base flex flex-col items-center justify-center gap-0.5';
+                }
+            });
+
+            // Update Font Size Buttons
+            ['normal', 'large', 'xlarge'].forEach(sz => {
+                const btn = document.getElementById(`font-size-${sz}`);
+                if (!btn) return;
+                btn.className = appState.fontSize === sz
+                    ? 'font-size-btn py-2 px-3 rounded-xl border border-saffron-400 bg-saffron-400/20 text-saffron-300 text-xs sm:text-sm font-bold transition'
+                    : 'font-size-btn py-2 px-3 rounded-xl border border-white/15 bg-lapis-950/60 text-parchment-200/80 text-xs sm:text-sm font-medium transition';
+            });
+
+            // Update Font Style Buttons
+            ['modern', 'traditional', 'monlam'].forEach(st => {
+                const btn = document.getElementById(`font-style-${st}`);
+                if (!btn) return;
+                const extra = st === 'traditional' ? ' font-traditional' : st === 'monlam' ? ' font-monlam' : '';
+                btn.className = appState.fontFamily === st
+                    ? `font-style-btn py-2 px-2 rounded-xl border border-saffron-400 bg-saffron-400/20 text-saffron-300 text-xs font-bold transition${extra}`
+                    : `font-style-btn py-2 px-2 rounded-xl border border-white/15 bg-lapis-950/60 text-parchment-200/80 text-xs font-medium transition${extra}`;
+            });
+
+            // Update Sound Toggle Button
+            const soundBtn = document.getElementById('sound-toggle-btn');
+            if (soundBtn) {
+                if (appState.soundEnabled) {
+                    soundBtn.textContent = 'སྒྲ་ཡོད། 🔊';
+                    soundBtn.className = 'px-4 py-1.5 rounded-xl font-bold text-xs sm:text-sm bg-jade-500/20 border border-jade-400/40 text-jade-300 transition';
+                } else {
+                    soundBtn.textContent = 'སྒྲ་མེད། 🔇';
+                    soundBtn.className = 'px-4 py-1.5 rounded-xl font-bold text-xs sm:text-sm bg-white/10 border border-white/15 text-parchment-200/70 transition';
+                }
+            }
+
+            updateSeenBadges();
+        }
+
+        function updateSeenBadges() {
+            ['syllable', 'vocab', 'spelling', 'proverb'].forEach(mode => {
+                const badge = document.getElementById(`seen-badge-${mode}`);
+                if (!badge) return;
+                const total = QUESTION_BANK[mode][appState.difficulty].length;
+                const seenCount = Math.min(getSeenList(mode, appState.difficulty).length, total);
+                badge.textContent = `${toTibetanNum(seenCount)} / ${toTibetanNum(total)} རྩེད་ཟིན།`;
+            });
+        }
+
+        function setDifficulty(level) {
+            appState.difficulty = level;
+            playTone('click');
+            saveState();
+            applyVisualSettings();
+        }
+
+        function setTheme(themeMode) {
+            appState.theme = themeMode;
+            playTone('click');
+            saveState();
+            applyVisualSettings();
+        }
+
+        function toggleTheme() {
+            setTheme(appState.theme === 'light' ? 'dark' : 'light');
+        }
+
+        function setFontSize(size) {
+            appState.fontSize = size;
+            playTone('click');
+            saveState();
+            applyVisualSettings();
+        }
+
+        function setFontFamily(family) {
+            appState.fontFamily = family;
+            playTone('click');
+            saveState();
+            applyVisualSettings();
+        }
+
+        function toggleSound() {
+            appState.soundEnabled = !appState.soundEnabled;
+            if (appState.soundEnabled) playTone('click');
+            saveState();
+            applyVisualSettings();
+        }
+
+        function updateGlobalStatsUI() {
+            document.getElementById('global-score-display').textContent = appState.totalScore;
+            document.getElementById('home-high-score').textContent = appState.highScore;
+            document.getElementById('home-total-stars').textContent = `${appState.totalStars} ★`;
+            updateSeenBadges();
+        }
+
+        function openModal(id) {
+            playTone('click');
+            document.getElementById(id).classList.remove('hidden');
+        }
+
+        function closeModal(id) {
+            playTone('click');
+            document.getElementById(id).classList.add('hidden');
+        }
+
+        function populateConsonantChart() {
+            const grid = document.getElementById('consonant-grid');
+            if (!grid) return;
+            grid.innerHTML = CONSONANTS_30.map(item => `
+                <div class="bg-lapis-950/75 border border-white/10 rounded-xl p-2 text-center hover:border-saffron-400/40 transition">
+                    <div class="text-2xl font-bold text-parchment-50">${item.char}</div>
+                    <div class="text-xs text-saffron-300/90 font-mono mt-0.5">${item.wylie}</div>
+                </div>
+            `).join('');
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 5. GAMEPLAY ENGINE & UNSEEN 20/50 QUESTION SELECTION                       */
+        /* -------------------------------------------------------------------------- */
+
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        const MODE_LABELS = {
+            syllable: 'གསལ་བྱེད་དང་དབྱངས།',
+            vocab: 'ཚིག་མཛོད་དོན་སྦྱོར།',
+            spelling: 'དག་ཡིག་འགྲན་བསྡུར།',
+            proverb: 'གཏམ་དཔེ་སྒྲིག་པ།'
+        };
+
+        function switchView(viewId) {
+            ['home-view', 'game-view', 'summary-view'].forEach(id => {
+                document.getElementById(id).classList.add('hidden');
+            });
+            document.getElementById(viewId).classList.remove('hidden');
+        }
+
+        function goHome() {
+            playTone('click');
+            switchView('home-view');
+            updateGlobalStatsUI();
+        }
+
+        function selectSessionQuestions(mode, difficulty) {
+            const fullPool = QUESTION_BANK[mode][difficulty];
+            const seenSet = new Set(getSeenList(mode, difficulty));
+
+            const unseen = fullPool.filter(q => !seenSet.has(q.id));
+            const seen = fullPool.filter(q => seenSet.has(q.id));
+
+            let selected = [];
+            if (unseen.length >= QUESTIONS_PER_SESSION) {
+                selected = shuffleArray(unseen).slice(0, QUESTIONS_PER_SESSION);
+            } else {
+                // Take all remaining unseen first, then fill remainder from shuffled seen
+                const needed = QUESTIONS_PER_SESSION - unseen.length;
+                selected = [...shuffleArray(unseen), ...shuffleArray(seen).slice(0, needed)];
+            }
+            return selected;
+        }
+
+        function startGame(mode) {
+            playTone('click');
+            const chosenQuestions = selectSessionQuestions(mode, appState.difficulty);
+            
+            session = {
+                mode: mode,
+                questions: chosenQuestions,
+                currentIndex: 0,
+                roundScore: 0,
+                correctCount: 0,
+                streak: 0,
+                maxStreak: 0,
+                answered: false,
+                selectedItems: [],
+                shuffledPool: []
+            };
+
+            document.getElementById('game-mode-badge').textContent = MODE_LABELS[mode];
+            updateRoundHeader();
+            switchView('game-view');
+            renderCurrentQuestion();
+        }
+
+        function restartCurrentGame() {
+            if (session.mode) {
+                startGame(session.mode);
+            } else {
+                goHome();
+            }
+        }
+
+        function resetCurrentPoolAndPlay() {
+            if (!session.mode) return goHome();
+            const key = getSeenKey(session.mode, appState.difficulty);
+            appState.seenQuestions[key] = [];
+            saveState();
+            startGame(session.mode);
+        }
+
+        function updateRoundHeader() {
+            const total = session.questions.length;
+            const current = Math.min(session.currentIndex + 1, total);
+            document.getElementById('question-counter').textContent = `${toTibetanNum(current)} / ${toTibetanNum(total)}`;
+            document.getElementById('progress-bar').style.width = `${(current / total) * 100}%`;
+            document.getElementById('round-score').textContent = session.roundScore;
+
+            const streakBadge = document.getElementById('streak-badge');
+            if (session.streak >= 2) {
+                streakBadge.classList.remove('hidden');
+                document.getElementById('streak-count').textContent = toTibetanNum(session.streak);
+            } else {
+                streakBadge.classList.add('hidden');
+            }
+        }
+
+        function renderCurrentQuestion() {
+            const q = session.questions[session.currentIndex];
+            session.answered = false;
+            session.selectedItems = [];
+
+            const fbBox = document.getElementById('feedback-box');
+            fbBox.classList.add('hidden');
+
+            document.getElementById('question-category-tag').textContent = q.category;
+            document.getElementById('question-prompt').textContent = q.prompt;
+
+            const subEl = document.getElementById('question-subprompt');
+            if (q.subprompt) {
+                subEl.innerHTML = `<div class="inline-block px-4 py-2 rounded-2xl bg-lapis-950/80 border border-saffron-400/25 text-xl sm:text-2xl font-bold text-saffron-300 mt-1">${q.subprompt}</div>`;
+                subEl.classList.remove('hidden');
+            } else if (q.clue) {
+                subEl.innerHTML = `<div class="inline-block px-4 py-2 rounded-xl bg-lapis-950/75 border border-sky-400/25 text-sm sm:text-base text-saffron-200/95 mt-1 leading-relaxed">${q.clue}</div>`;
+                subEl.classList.remove('hidden');
+            } else {
+                subEl.classList.add('hidden');
+            }
+
+            const workspace = document.getElementById('game-workspace');
+            workspace.innerHTML = '';
+
+            if (q.type === 'assembly') {
+                session.shuffledPool = shuffleArray(q.pieces.map((char, idx) => ({ id: idx, char })));
+                renderSyllableBuilder(q, workspace);
+            } else if (q.type === 'proverb') {
+                session.shuffledPool = shuffleArray(q.words.map((word, idx) => ({ id: idx, word })));
+                renderProverbBuilder(q, workspace);
+            } else {
+                renderMultipleChoice(q, workspace);
+            }
+        }
+
+        /* --- RENDERER A: MULTIPLE CHOICE --- */
+        function renderMultipleChoice(q, container) {
+            const shuffledOptions = shuffleArray(q.options);
+            const grid = document.createElement('div');
+            grid.className = 'grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 pt-1';
+
+            shuffledOptions.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'option-btn tile-btn w-full p-3.5 sm:p-4 rounded-xl bg-lapis-950/75 hover:bg-lapis-800 border border-white/15 hover:border-saffron-400/50 text-left sm:text-center font-semibold text-base sm:text-lg text-parchment-50 tibetan-text shadow-sm';
+                btn.textContent = opt;
+                btn.dataset.value = opt;
+                btn.onclick = () => handleMultipleChoiceAnswer(opt, q.answer, q.explanation);
+                grid.appendChild(btn);
+            });
+
+            container.appendChild(grid);
+        }
+
+        function handleMultipleChoiceAnswer(selected, correct, explanation) {
+            if (session.answered) return;
+            session.answered = true;
+
+            const isCorrect = selected === correct;
+            const buttons = document.querySelectorAll('.option-btn');
+
+            buttons.forEach(btn => {
+                btn.disabled = true;
+                const val = btn.dataset.value;
+                if (val === correct) {
+                    btn.className = 'option-btn w-full p-3.5 sm:p-4 rounded-xl bg-jade-500/25 border-2 border-jade-400 text-jade-200 text-left sm:text-center font-bold text-base sm:text-lg tibetan-text';
+                } else if (val === selected && !isCorrect) {
+                    btn.className = 'option-btn w-full p-3.5 sm:p-4 rounded-xl bg-coral-500/25 border-2 border-coral-400 text-coral-200 text-left sm:text-center font-bold text-base sm:text-lg tibetan-text animate-shake';
+                } else {
+                    btn.className = 'option-btn w-full p-3.5 sm:p-4 rounded-xl bg-lapis-950/40 border border-white/5 text-parchment-200/40 text-left sm:text-center font-medium text-base sm:text-lg tibetan-text';
+                }
+            });
+
+            finalizeQuestionResult(isCorrect, explanation);
+        }
+
+        /* --- RENDERER B: SYLLABLE COMPONENT BUILDER --- */
+        function renderSyllableBuilder(q, container) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'space-y-4';
+
+            const slotsRow = document.createElement('div');
+            slotsRow.className = 'flex flex-wrap items-center justify-center gap-2 sm:gap-3 bg-lapis-950/80 p-3.5 rounded-2xl border border-saffron-400/25';
+
+            q.slots.forEach((slotLabel, idx) => {
+                const picked = session.selectedItems[idx];
+                const slotBox = document.createElement('button');
+                slotBox.type = 'button';
+                slotBox.disabled = session.answered || !picked;
+                slotBox.onclick = () => {
+                    if (session.answered || !picked) return;
+                    playTone('click');
+                    session.selectedItems.splice(idx, 1);
+                    renderSyllableBuilder(q, container);
+                };
+
+                slotBox.className = picked
+                    ? 'min-w-[66px] sm:min-w-[76px] p-2 rounded-xl bg-saffron-400/20 border-2 border-saffron-400 flex flex-col items-center justify-center transition'
+                    : 'min-w-[66px] sm:min-w-[76px] p-2 rounded-xl bg-lapis-900/70 border border-dashed border-white/25 flex flex-col items-center justify-center';
+
+                slotBox.innerHTML = `
+                    <span class="text-2xl sm:text-3xl font-bold ${picked ? 'text-saffron-300' : 'text-white/20'} leading-normal">
+                        ${picked ? picked.char : '◌'}
+                    </span>
+                    <span class="text-[11px] text-parchment-200/75 mt-0.5">${slotLabel}</span>
+                `;
+                slotsRow.appendChild(slotBox);
+            });
+
+            wrapper.appendChild(slotsRow);
+
+            if (session.selectedItems.length === q.slots.length) {
+                const combined = session.selectedItems.map(i => i.char).join('');
+                const preview = document.createElement('div');
+                preview.className = 'text-center py-1 animate-pop-in';
+                preview.innerHTML = `
+                    <span class="text-xs text-parchment-200/70 block">བསྒྲིགས་ཟིན་པའི་ཚིག་འབྲུ།</span>
+                    <span class="inline-block mt-1 px-6 py-2 rounded-2xl bg-saffron-400/15 border border-saffron-400/40 text-3xl sm:text-4xl font-bold text-saffron-300">${combined}</span>
+                `;
+                wrapper.appendChild(preview);
+            }
+
+            const poolRow = document.createElement('div');
+            poolRow.className = 'flex flex-wrap items-center justify-center gap-2.5 pt-1';
+
+            session.shuffledPool.forEach(item => {
+                const isUsed = session.selectedItems.some(sel => sel.id === item.id);
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.disabled = session.answered || isUsed || session.selectedItems.length >= q.slots.length;
+                btn.className = isUsed
+                    ? 'w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-lapis-950/30 border border-white/5 text-white/15 text-2xl sm:text-3xl font-bold'
+                    : 'tile-btn w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-lapis-800 hover:bg-lapis-700 border border-saffron-400/35 text-parchment-50 text-2xl sm:text-3xl font-bold shadow-md';
+                btn.textContent = item.char;
+                btn.onclick = () => {
+                    if (session.answered || isUsed) return;
+                    playTone('click');
+                    session.selectedItems.push(item);
+                    renderSyllableBuilder(q, container);
+                };
+                poolRow.appendChild(btn);
+            });
+
+            wrapper.appendChild(poolRow);
+
+            if (!session.answered) {
+                const controls = document.createElement('div');
+                controls.className = 'flex items-center justify-center gap-3 pt-2';
+
+                const clearBtn = document.createElement('button');
+                clearBtn.type = 'button';
+                clearBtn.disabled = session.selectedItems.length === 0;
+                clearBtn.className = 'px-4 py-2.5 rounded-xl bg-lapis-900 hover:bg-lapis-800 disabled:opacity-40 border border-white/15 text-parchment-200 text-xs sm:text-sm font-semibold transition';
+                clearBtn.textContent = 'བསྐྱར་སྒྲིག';
+                clearBtn.onclick = () => {
+                    playTone('click');
+                    session.selectedItems = [];
+                    renderSyllableBuilder(q, container);
+                };
+
+                const checkBtn = document.createElement('button');
+                checkBtn.type = 'button';
+                checkBtn.disabled = session.selectedItems.length !== q.slots.length;
+                checkBtn.className = 'px-6 py-2.5 rounded-xl bg-gradient-to-r from-saffron-400 to-saffron-500 disabled:opacity-40 text-lapis-950 font-bold text-sm sm:text-base shadow-md transition';
+                checkBtn.textContent = 'བརྟག་དཔྱད་བྱེད། ✓';
+                checkBtn.onclick = () => {
+                    if (session.answered) return;
+                    session.answered = true;
+                    const userSeq = session.selectedItems.map(i => i.char);
+                    const isCorrect = JSON.stringify(userSeq) === JSON.stringify(q.answerSequence);
+                    renderSyllableBuilder(q, container);
+                    finalizeQuestionResult(
+                        isCorrect,
+                        isCorrect
+                            ? q.explanation
+                            : `ལན་འགྲིག་པ་ནི་「${q.resultWord}」(${q.answerSequence.join(' + ')}) ཡིན། ${q.explanation}`
+                    );
+                };
+
+                controls.appendChild(clearBtn);
+                controls.appendChild(checkBtn);
+                wrapper.appendChild(controls);
+            }
+
+            container.innerHTML = '';
+            container.appendChild(wrapper);
+        }
+
+        /* --- RENDERER C: PROVERB & SENTENCE ORDERING --- */
+        function renderProverbBuilder(q, container) {
+            const wrapper = document.createElement('div');
+            wrapper.className = 'space-y-4';
+
+            const tray = document.createElement('div');
+            tray.className = 'min-h-[72px] p-3.5 rounded-2xl bg-lapis-950/85 border-2 border-dashed border-sky-400/35 flex flex-wrap items-center justify-center gap-2';
+
+            if (session.selectedItems.length === 0) {
+                tray.innerHTML = `<span class="text-xs sm:text-sm text-parchment-200/45">གཤམ་གྱི་ཚིག་དུམ་རྣམས་རིམ་པ་བཞིན་མནན་ནས་འདིར་སྒྲིགས་རོགས།</span>`;
+            } else {
+                session.selectedItems.forEach((item, idx) => {
+                    const chip = document.createElement('button');
+                    chip.type = 'button';
+                    chip.disabled = session.answered;
+                    chip.className = 'tile-btn px-3.5 py-2 rounded-xl bg-sky-500/20 border border-sky-400/50 text-sky-200 font-bold text-base sm:text-lg tibetan-text shadow-sm';
+                    chip.textContent = item.word;
+                    chip.onclick = () => {
+                        if (session.answered) return;
+                        playTone('click');
+                        session.selectedItems.splice(idx, 1);
+                        renderProverbBuilder(q, container);
+                    };
+                    tray.appendChild(chip);
+                });
+            }
+
+            wrapper.appendChild(tray);
+
+            const poolRow = document.createElement('div');
+            poolRow.className = 'flex flex-wrap items-center justify-center gap-2.5 pt-1';
+
+            session.shuffledPool.forEach(item => {
+                const isUsed = session.selectedItems.some(sel => sel.id === item.id);
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.disabled = session.answered || isUsed;
+                btn.className = isUsed
+                    ? 'px-3.5 py-2 rounded-xl bg-lapis-950/30 border border-white/5 text-white/15 text-base sm:text-lg font-medium tibetan-text'
+                    : 'tile-btn px-4 py-2.5 rounded-xl bg-lapis-800 hover:bg-lapis-700 border border-white/20 hover:border-sky-400/50 text-parchment-50 text-base sm:text-lg font-semibold tibetan-text shadow-md';
+                btn.textContent = item.word;
+                btn.onclick = () => {
+                    if (session.answered || isUsed) return;
+                    playTone('click');
+                    session.selectedItems.push(item);
+                    renderProverbBuilder(q, container);
+                };
+                poolRow.appendChild(btn);
+            });
+
+            wrapper.appendChild(poolRow);
+
+            if (!session.answered) {
+                const controls = document.createElement('div');
+                controls.className = 'flex items-center justify-center gap-3 pt-2';
+
+                const clearBtn = document.createElement('button');
+                clearBtn.type = 'button';
+                clearBtn.disabled = session.selectedItems.length === 0;
+                clearBtn.className = 'px-4 py-2.5 rounded-xl bg-lapis-900 hover:bg-lapis-800 disabled:opacity-40 border border-white/15 text-parchment-200 text-xs sm:text-sm font-semibold transition';
+                clearBtn.textContent = 'བསྐྱར་སྒྲིག';
+                clearBtn.onclick = () => {
+                    playTone('click');
+                    session.selectedItems = [];
+                    renderProverbBuilder(q, container);
+                };
+
+                const checkBtn = document.createElement('button');
+                checkBtn.type = 'button';
+                checkBtn.disabled = session.selectedItems.length !== q.words.length;
+                checkBtn.className = 'px-6 py-2.5 rounded-xl bg-gradient-to-r from-saffron-400 to-saffron-500 disabled:opacity-40 text-lapis-950 font-bold text-sm sm:text-base shadow-md transition';
+                checkBtn.textContent = 'བརྟག་དཔྱད་བྱེད། ✓';
+                checkBtn.onclick = () => {
+                    if (session.answered) return;
+                    session.answered = true;
+                    const userSentence = session.selectedItems.map(i => i.word).join('');
+                    const targetSentence = q.words.join('');
+                    const isCorrect = userSentence === targetSentence;
+                    renderProverbBuilder(q, container);
+                    finalizeQuestionResult(
+                        isCorrect,
+                        isCorrect
+                            ? q.explanation
+                            : `གོ་རིམ་འགྲིག་པ་ནི། 「${q.words.join(' ')}」ཞེས་པ་འདི་ཡིན། ${q.explanation}`
+                    );
+                };
+
+                controls.appendChild(clearBtn);
+                controls.appendChild(checkBtn);
+                wrapper.appendChild(controls);
+            }
+
+            container.innerHTML = '';
+            container.appendChild(wrapper);
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 6. SCORING, STREAK BONUSES, FEEDBACK & ROUND SUMMARY                       */
+        /* -------------------------------------------------------------------------- */
+
+        function finalizeQuestionResult(isCorrect, explanation) {
+            const fbBox = document.getElementById('feedback-box');
+            const fbIcon = document.getElementById('feedback-icon');
+            const fbTitle = document.getElementById('feedback-title');
+            const fbExp = document.getElementById('feedback-explanation');
+            const nextBtn = document.getElementById('next-btn');
+
+            if (isCorrect) {
+                playTone('correct');
+                session.correctCount += 1;
+                session.streak += 1;
+                if (session.streak > session.maxStreak) {
+                    session.maxStreak = session.streak;
+                }
+
+                const basePoints = appState.difficulty === 'advanced' ? 20 : appState.difficulty === 'intermediate' ? 15 : 10;
+                const streakBonus = session.streak >= 2 ? (session.streak - 1) * 5 : 0;
+                const earned = basePoints + streakBonus;
+                session.roundScore += earned;
+
+                fbBox.className = 'rounded-xl p-3.5 sm:p-4 border border-jade-400/50 bg-jade-500/15 text-jade-100 transition-all animate-pop-in';
+                fbIcon.className = 'w-8 h-8 rounded-full bg-jade-500 text-lapis-950 flex items-center justify-center text-lg font-bold shrink-0 mt-0.5';
+                fbIcon.textContent = '✓';
+                fbTitle.textContent = streakBonus > 0
+                    ? `ལེགས་སོ། འགྲིག་སོང་། (+${earned} སྐར། • མཐུད་མར་འགྲིག་པའི་གཟེངས་བསྟོད།)`
+                    : `ལེགས་སོ། འགྲིག་སོང་། (+${earned} སྐར།)`;
+            } else {
+                playTone('wrong');
+                session.streak = 0;
+
+                fbBox.className = 'rounded-xl p-3.5 sm:p-4 border border-coral-400/50 bg-coral-500/15 text-coral-100 transition-all animate-pop-in';
+                fbIcon.className = 'w-8 h-8 rounded-full bg-coral-500 text-white flex items-center justify-center text-lg font-bold shrink-0 mt-0.5';
+                fbIcon.textContent = '!';
+                fbTitle.textContent = 'མ་འགྲིག་པར་འདུག གཤམ་གྱི་འགྲེལ་བཤད་ལ་གཟིགས་རོགས།';
+            }
+
+            fbExp.textContent = explanation;
+            nextBtn.textContent = session.currentIndex + 1 >= session.questions.length
+                ? 'གྲུབ་འབྲས་ལྟ་བ། ★'
+                : 'རྗེས་མ་དེར་འགྲོ། →';
+
+            fbBox.classList.remove('hidden');
+            updateRoundHeader();
+        }
+
+        function nextQuestion() {
+            playTone('click');
+            if (session.currentIndex + 1 < session.questions.length) {
+                session.currentIndex += 1;
+                updateRoundHeader();
+                renderCurrentQuestion();
+            } else {
+                finishRound();
+            }
+        }
+
+        function finishRound() {
+            playTone('fanfare');
+            const total = session.questions.length;
+            const accuracy = Math.round((session.correctCount / total) * 100);
+
+            // Mark all 20 played questions as seen in persistent storage
+            markQuestionsSeen(
+                session.mode,
+                appState.difficulty,
+                session.questions.map(q => q.id)
+            );
+
+            // Calculate Stars (1 to 3)
+            let stars = 1;
+            if (accuracy >= 85) stars = 3;
+            else if (accuracy >= 50) stars = 2;
+
+            appState.totalScore += session.roundScore;
+            appState.totalStars += stars;
+            if (session.roundScore > appState.highScore) {
+                appState.highScore = session.roundScore;
+            }
+            saveState();
+
+            // Populate Summary UI
+            document.getElementById('summary-score').textContent = session.roundScore;
+            document.getElementById('summary-accuracy').textContent = `${accuracy}%`;
+            document.getElementById('summary-max-streak').textContent = session.maxStreak;
+
+            const starsEl = document.getElementById('summary-stars');
+            starsEl.innerHTML = [1, 2, 3].map(i =>
+                i <= stars
+                    ? `<span class="text-saffron-400 drop-shadow">★</span>`
+                    : `<span class="text-white/15">★</span>`
+            ).join('');
+
+            // Pool 50 progress tracking UI
+            const poolTotal = QUESTION_BANK[session.mode][appState.difficulty].length;
+            const seenCount = Math.min(getSeenList(session.mode, appState.difficulty).length, poolTotal);
+            const remaining = Math.max(0, poolTotal - seenCount);
+            const pct = Math.round((seenCount / poolTotal) * 100);
+
+            document.getElementById('pool-progress-text').textContent = `${toTibetanNum(seenCount)} / ${toTibetanNum(poolTotal)}`;
+            document.getElementById('pool-progress-bar').style.width = `${pct}%`;
+
+            const continueBtn = document.getElementById('continue-new-btn');
+            const resetPoolBtn = document.getElementById('reset-pool-btn');
+            const poolHint = document.getElementById('pool-progress-hint');
+
+            if (remaining > 0) {
+                poolHint.textContent = `ད་དུང་སྔར་མ་མཐོང་བའི་དྲི་བ་གསར་པ་ ${toTibetanNum(remaining)} ལྷག་ཡོད།`;
+                continueBtn.classList.remove('hidden');
+                resetPoolBtn.classList.add('hidden');
+            } else {
+                poolHint.textContent = `ངོ་མཚར་ཆེ། རིམ་པ་འདིའི་དྲི་བ་ ༥༠ ཆ་ཚང་རྩེད་ཟིན་སོང་།`;
+                continueBtn.classList.add('hidden');
+                resetPoolBtn.classList.remove('hidden');
+            }
+
+            const titleEl = document.getElementById('summary-title');
+            const msgEl = document.getElementById('summary-message');
+
+            if (stars === 3) {
+                titleEl.textContent = 'ངོ་མཚར་ཆེ། རྩེར་སོན་བྱུང་སོང་།';
+                msgEl.textContent = 'ཁྱེད་ཀྱི་བོད་ཡིག་གི་ཤེས་ཚད་ཧ་ཅང་བཟང་པོ་འདུག མུ་མཐུད་ནས་དྲི་བ་གསར་པ་རྣམས་ལ་འགྲན་བསྡུར་གནང་རོགས།';
+            } else if (stars === 2) {
+                titleEl.textContent = 'ཡག་པོ་འདུག ལེགས་སོ།';
+                msgEl.textContent = 'སྦྱོང་བརྡར་ཡག་པོ་བྱུང་འདུག དྲི་བ་གསར་པ་རྣམས་མུ་མཐུད་རྩེད་ནས་སྐར་མ་གསུམ་ཆ་ཚང་ལེན་ཐུབ་པར་ཤོག';
+            } else {
+                titleEl.textContent = 'སྦྱོང་བརྡར་བྱས་པར་བཀའ་དྲིན་ཆེ།';
+                msgEl.textContent = 'ཆུ་ཐིགས་བསགས་པས་རྒྱ་མཚོ་འགྲུབ་ཟེར་བ་ལྟར། མུ་མཐུད་སྦྱོང་བརྡར་གནང་དང་ཡར་རྒྱས་འགྲོ་ངེས་ཡིན།';
+            }
+
+            switchView('summary-view');
+        }
+
+        /* -------------------------------------------------------------------------- */
+        /* 7. INITIALIZATION                                                          */
+        /* -------------------------------------------------------------------------- */
+
+        window.addEventListener('DOMContentLoaded', () => {
+            populateConsonantChart();
+            loadState();
+        });
+    </script>
+</body>
+</html>
